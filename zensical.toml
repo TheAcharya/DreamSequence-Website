@@ -165,5 +165,5 @@ auto_caption = true
 # Open Graph / Twitter link-preview cards
 # Default site card; override per page/folder via social.cards_layout_options
 [project.plugins.social]
-cards_layout = "default/only/image"
+cards_layout = "branded-image"
 cards_layout_options.background_image = "docs/static/shot-data-social-card.png"
