@@ -79,35 +79,40 @@ def convert_admonitions(text: str) -> str:
 
 
 def convert_tabs(text: str) -> str:
-    """Convert ReType ==- / === tab blocks to pymdownx.tabbed."""
+    """Convert ReType ==- / +++ tab blocks to pymdownx.tabbed (=== \"Title\")."""
     lines = text.splitlines(keepends=True)
     out: list[str] = []
     i = 0
+
+    def consume(marker: str) -> bool:
+        nonlocal i
+        # marker is "==-" or "+++"
+        start = re.compile(rf"^{re.escape(marker)}\s+")
+        bare = re.compile(rf"^{re.escape(marker)}\s*$")
+        if not start.match(lines[i]):
+            return False
+        tabs: list[tuple[str, list[str]]] = []
+        while i < len(lines) and start.match(lines[i]):
+            title = re.sub(rf"^{re.escape(marker)}\s+", "", lines[i]).rstrip("\n")
+            i += 1
+            body_lines: list[str] = []
+            while i < len(lines) and not bare.match(lines[i]) and not start.match(lines[i]):
+                body_lines.append(lines[i])
+                i += 1
+            tabs.append((title, body_lines))
+        if i < len(lines) and bare.match(lines[i]):
+            i += 1
+        for title, body_lines in tabs:
+            out.append(f'=== "{title}"\n')
+            body = "".join(body_lines).rstrip("\n")
+            out.append(indent_block(body) + "\n")
+            out.append("\n")
+        return True
+
     while i < len(lines):
-        line = lines[i]
-        if re.match(r"^==-\s+", line):
-            tabs: list[tuple[str, list[str]]] = []
-            while i < len(lines) and re.match(r"^==-\s+", lines[i]):
-                title = re.sub(r"^==-\s+", "", lines[i]).rstrip("\n")
-                i += 1
-                body_lines: list[str] = []
-                while i < len(lines) and not re.match(r"^(==-|===)\s*$", lines[i]) and not re.match(
-                    r"^==-\s+", lines[i]
-                ):
-                    if lines[i].strip() == "===":
-                        break
-                    body_lines.append(lines[i])
-                    i += 1
-                tabs.append((title, body_lines))
-            if i < len(lines) and lines[i].strip() == "===":
-                i += 1
-            for title, body_lines in tabs:
-                out.append(f'=== "{title}"\n')
-                body = "".join(body_lines).rstrip("\n")
-                out.append(indent_block(body) + "\n")
-                out.append("\n")
+        if consume("==-") or consume("+++"):
             continue
-        out.append(line)
+        out.append(lines[i])
         i += 1
     return "".join(out)
 
