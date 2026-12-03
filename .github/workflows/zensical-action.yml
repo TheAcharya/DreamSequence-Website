@@ -38,3 +38,4 @@ jobs:
           publish_dir: ./site
           publish_branch: zensical
           force_orphan: true
+          cname: dreamsequence.theacharya.co
