@@ -1,6 +1,10 @@
 ---
 title: "Extract a Shot List"
 icon: octicons/video-24
+social:
+  cards_layout: default/only/image
+  cards_layout_options:
+    background_image: docs/assets/content-banner-notion.png
 ---
 # Extract a Shot List
 
