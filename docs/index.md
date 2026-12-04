@@ -41,21 +41,6 @@ Main Window
 Sequence Detail
 ///
 
-![General Settings](/assets/ds-general-settings.png)
-/// caption
-General Settings
-///
-
-![Database Settings](/assets/ds-database-settings.png)
-/// caption
-Database Settings
-///
-
-![Notifications Settings](/assets/ds-notifications-settings.png)
-/// caption
-Notifications Settings
-///
-
 ![Workflow Extension](/assets/ds-workflow-extension.png)
 /// caption
 Workflow Extension

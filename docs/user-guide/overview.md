@@ -10,9 +10,6 @@ The application is designed to feel intuitive — clear enough to navigate witho
 
 That said, this website is ready when you need it: answers to common questions, and guidance for the main window, detail editor, Settings, and the Workflow Extension.
 
-!!! info "Info"
-    Screenshots and recordings on this documentation site are temporary placeholders until Dream Sequence captures are ready.
-
 ## Install
 
 ![Dream Sequence's Mac App Store Page](/assets/ds-install.png)
