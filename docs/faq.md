@@ -6,14 +6,14 @@ icon: octicons/question-24
 
 ## What does Dream Sequence do?
 
-**Dream Sequence** manages Final Cut Pro sequence presets on your Mac. You can browse a built-in library, create and organise your own sequences, and [Send to Final Cut Pro](/user-guide/send-to-final-cut-pro) to create empty Custom projects ready for your media.
+**Dream Sequence** manages Final Cut Pro sequence presets on your Mac. You can browse a built-in library, create and organise your own sequences, and [send them to Final Cut Pro](/user-guide/send-sequence) to create empty Custom projects ready for your media.
 
 ## Do I need Final Cut Pro installed?
 
 No for browsing, creating, and editing sequences. Yes for Send.
 
 !!! info "Info"
-    Without Final Cut Pro, **Send to Final Cut Pro** stays unavailable. The rest of the app continues to work.
+    Without Final Cut Pro, **Send Sequence** stays unavailable. The rest of the app continues to work.
 
 ## What does Send create in Final Cut Pro?
 
@@ -22,7 +22,7 @@ Each selected sequence becomes an empty Custom project inside one Final Cut Pro 
 !!! info "Info"
     Send is powered by [OpenFCPXMLKit](https://github.com/TheAcharya/OpenFCPXMLKit), a free and open-source, experimental FCPXML engine.
 
-See also [Send to Final Cut Pro](/user-guide/send-to-final-cut-pro).
+See also [Send Sequence](/user-guide/send-sequence).
 
 ## Why is the timeline empty after Send?
 

@@ -14,7 +14,7 @@ You can use keyboard shortcuts to quickly accomplish common tasks in **Dream Seq
 | Action | Shortcut |
 |---|---|
 | [New Sequence](/user-guide/sequence-detail/#new-sequence) | `⌘` `N` |
-| [Send to Final Cut Pro](/user-guide/send-to-final-cut-pro) | `⌥` `⌘` `S` |
+| [Send Sequence](/user-guide/send-sequence) | `⌥` `⌘` `S` |
 | Save (while editing) | `⌘` `S` |
 | Close | `⌘` `W` |
 

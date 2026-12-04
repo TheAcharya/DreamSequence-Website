@@ -32,7 +32,7 @@ nav = [
     "user-guide/overview.md",
     "user-guide/main-window.md",
     "user-guide/sequence-detail.md",
-    "user-guide/send-to-final-cut-pro.md",
+    "user-guide/send-sequence.md",
     "user-guide/settings.md",
     "user-guide/keyboard-shortcuts.md",
     "user-guide/workflow-extension.md",

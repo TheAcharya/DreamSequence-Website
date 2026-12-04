@@ -14,9 +14,9 @@ social:
 
 ## Before you send
 
-![Send to Final Cut Pro](/assets/ds-main.png)
+![Send Sequence](/assets/ds-main.png)
 /// caption
-Send to Final Cut Pro
+Send Sequence
 ///
 
 1. Install [Final Cut Pro](https://www.apple.com/final-cut-pro/).
@@ -29,13 +29,13 @@ Send to Final Cut Pro
 
 ## Main app to Final Cut Pro
 
-1. With your sequences selected, press **Send to Final Cut Pro** in the detail footer, or `⌥` `⌘` `S`.
+1. With your sequences selected, press **Send Sequence** in the detail footer, or `⌥` `⌘` `S`.
 2. **Dream Sequence** prepares empty Custom projects for the selection.
 3. Final Cut Pro opens them inside one event named **Dream Sequence**.
 4. If [Allow Notifications](/user-guide/settings/#notifications) is on, a macOS banner appears after a successful Send.
 
 !!! info "Info"
-    With several sequences selected, the button reads **Send N to Final Cut Pro**.
+    With several sequences selected, the button reads **Send N Sequences**.
 
 !!! info "Info"
     Each project matches the sequence’s width, height, and frame rate, with an empty timeline ready for your media.
@@ -47,7 +47,7 @@ Send to Final Cut Pro
 3. Add your media and start editing.
 
 !!! info "Info"
-    See also [Send to Final Cut Pro](/user-guide/send-to-final-cut-pro) for requirements and what Send creates.
+    See also [Send Sequence](/user-guide/send-sequence) for requirements and what Send creates.
 
 ## Afterthoughts
 

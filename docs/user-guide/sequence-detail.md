@@ -9,7 +9,7 @@ icon: octicons/note-24
 Sequence Detail
 ///
 
-The detail column shows the sequence you have selected. With nothing selected, or with more than one sequence selected, it shows a short empty state. Select several sequences when you want to [Send](/user-guide/send-to-final-cut-pro), Duplicate, or Delete. Editing needs a single sequence of your own.
+The detail column shows the sequence you have selected. With nothing selected, or with more than one sequence selected, it shows a short empty state. Select several sequences when you want to [Send Sequence](/user-guide/send-sequence), Duplicate, or Delete. Editing needs a single sequence of your own.
 
 ## Viewer
 

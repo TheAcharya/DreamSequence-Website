@@ -86,7 +86,7 @@ Notifications Settings
 
 By <span class="md-badge">Default</span>, notifications are on.
 
-When enabled, a macOS banner appears after a successful [Send to Final Cut Pro](/user-guide/send-to-final-cut-pro).
+When enabled, a macOS banner appears after a successful [Send Sequence](/user-guide/send-sequence).
 
 ### Open macOS Notification Settings
 

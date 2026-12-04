@@ -47,7 +47,7 @@ Dream Sequence's Workflow Extension
 ## Send from Final Cut Pro
 
 1. Select one or more sequences in the extension.
-2. Press **Send to Final Cut Pro** (or **Send N to Final Cut Pro**).
+2. Press **Send Sequence** (or **Send N Sequences**).
 3. Empty Custom projects open in the **Dream Sequence** event, the same way as a Send from the main app.
 
 !!! info "Info"

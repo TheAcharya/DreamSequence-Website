@@ -1,15 +1,15 @@
 ---
-title: "Send to Final Cut Pro"
+title: "Send Sequence"
 icon: octicons/paper-airplane-24
 ---
-# Send to Final Cut Pro
+# Send Sequence
 
-![Send to Final Cut Pro](/assets/ds-main.png)
+![Send Sequence](/assets/ds-main.png)
 /// caption
-Send to Final Cut Pro
+Send Sequence
 ///
 
-**Send to Final Cut Pro** creates empty Custom projects from the selected sequence(s) and opens them in Final Cut Pro.
+**Send Sequence** creates empty Custom projects from the selected sequence(s) and opens them in Final Cut Pro.
 
 ## Requirements
 
@@ -18,10 +18,10 @@ Send to Final Cut Pro
 - Not currently editing
 - Not viewing Recently Deleted
 
-Press **Send to Final Cut Pro** in the detail footer, or `⌥` `⌘` `S` from the File menu.
+Press **Send Sequence** in the detail footer, or `⌥` `⌘` `S` from the File menu.
 
 !!! info "Info"
-    With several sequences selected, the button reads **Send N to Final Cut Pro**.
+    With several sequences selected, the button reads **Send N Sequences**.
 
 ## What you get
 

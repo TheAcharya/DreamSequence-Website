@@ -21,16 +21,16 @@ See also [Open Preference Folder](/user-guide/settings/#open-preference-folder).
 
 ## Send Failed — Final Cut Pro is not installed
 
-**Send to Final Cut Pro** needs Final Cut Pro on this Mac. If it is missing, **Dream Sequence** shows **Send Failed** with the message `Final Cut Pro is not installed.`
+**Send Sequence** needs Final Cut Pro on this Mac. If it is missing, **Dream Sequence** shows **Send Failed** with the message `Final Cut Pro is not installed.`
 
 Install Final Cut Pro (Lifetime / Perpetual, Creator Studio, or Trial), launch it once if prompted, then try Send again.
 
 !!! info "Info"
     You can still browse, create, and edit sequences without Final Cut Pro. Only Send stays unavailable.
 
-See also [Send to Final Cut Pro](/user-guide/send-to-final-cut-pro).
+See also [Send Sequence](/user-guide/send-sequence).
 
-## Send to Final Cut Pro is disabled or greyed out
+## Send Sequence is disabled or greyed out
 
 Send stays disabled when:
 
@@ -39,10 +39,10 @@ Send stays disabled when:
 - You are editing a sequence
 - You are viewing **Recently Deleted**
 
-Select one or more sequences in a live list, finish or cancel any edit, and confirm Final Cut Pro is installed. Then press **Send to Final Cut Pro** or `⌥` `⌘` `S`.
+Select one or more sequences in a live list, finish or cancel any edit, and confirm Final Cut Pro is installed. Then press **Send Sequence** or `⌥` `⌘` `S`.
 
 !!! info "Info"
-    With several sequences selected, the button reads **Send N to Final Cut Pro**.
+    With several sequences selected, the button reads **Send N Sequences**.
 
 ## Invalid Frame Size when saving
 

@@ -20,7 +20,7 @@ Dream Sequence's Mac App Store Page
 1. Download **Dream Sequence** from the [Mac App Store](https://tech.theacharya.co).
 2. Launch **Dream Sequence**.
 3. Browse the built-in sequences, or create your first [user sequence](/user-guide/sequence-detail/#new-sequence).
-4. Select one or more sequences and [Send to Final Cut Pro](/user-guide/send-to-final-cut-pro).
+4. Select one or more sequences and [send them to Final Cut Pro](/user-guide/send-sequence).
 5. Start using **Dream Sequence** and have fun!
 
 !!! info "Info"
