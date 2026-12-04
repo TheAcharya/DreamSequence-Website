@@ -48,9 +48,9 @@ Workflow Extension
 
 ## System Requirements
 
-macOS 26.0 or later
-Final Cut Pro 12.0 (Lifetime / Perpetual Version) or later for Send
-Final Cut Pro Creator Studio 12.0 (Subscription Version) or later for Send
+macOS 26.0 or later<br>
+Final Cut Pro 12.0 (Lifetime / Perpetual Version) or later for Send<br>
+Final Cut Pro Creator Studio 12.0 (Subscription Version) or later for Send<br>
 Runs only on Apple silicon Macs
 
 ## Use Cases
