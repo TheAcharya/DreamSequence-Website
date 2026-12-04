@@ -46,7 +46,7 @@ Database Settings
 
 Your sequences live in the Dream Sequence library folder, which is also used by the [Workflow Extension](/user-guide/workflow-extension). Built-in sequences ship with the app. The folder holds your own sequences, favourites, tags, and Recently Deleted.
 
-### Import CSV…
+### Import CSV
 
 Import your own sequences from a CSV file.
 
@@ -64,7 +64,7 @@ Import your own sequences from a CSV file.
 !!! info "Info"
     If the file itself cannot be read — for example a missing header or a file larger than 5 MB — nothing is imported.
 
-### Export CSV…
+### Export CSV
 
 Export every live sequence of yours to a CSV file. Built-in sequences and Recently Deleted are left out. Oldest sequences are listed first.
 

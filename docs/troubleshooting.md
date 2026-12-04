@@ -82,7 +82,7 @@ Select a progressive Custom-style sequence, or create a new one with **New Seque
 
 ## Couldn’t Import CSV / rows were skipped
 
-Settings › Database › **Import CSV…** reports the outcome in an alert.
+Settings › Database › **Import CSV** reports the outcome in an alert.
 
 - File problems (missing header, unreadable text, file larger than 5 MB, and similar) import nothing
 - Individual rows that fail validation are skipped and listed in the result
@@ -93,18 +93,18 @@ Check that Width, Height, and Rate are present, that sizes are at least **11 × 
 !!! info "Info"
     Valid rows become new sequences tagged `Imported yyMMdd-HHmm`. Press `⌘` `Z` once to undo the whole import.
 
-See also [Import CSV…](/user-guide/settings/#import-csv).
+See also [Import CSV](/user-guide/settings/#import-csv).
 
 ## Couldn’t Export CSV / Export is disabled
 
-**Export CSV…** is disabled when you have no live user sequences to export. Built-in sequences and Recently Deleted are never included.
+**Export CSV** is disabled when you have no live user sequences to export. Built-in sequences and Recently Deleted are never included.
 
 Create or import at least one sequence of your own, then try again.
 
 !!! info "Info"
     If export fails after you choose a location, read the alert message and open the logs (`Help` → `Open Logs`) if you need more detail.
 
-See also [Export CSV…](/user-guide/settings/#export-csv).
+See also [Export CSV](/user-guide/settings/#export-csv).
 
 ## An Error alert appears when the library loads or saves
 

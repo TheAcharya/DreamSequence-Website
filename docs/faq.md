@@ -39,7 +39,7 @@ Built-in sequences ship with the app. You can favourite them and add tags, but y
 
 ## What is the purpose of Import CSV and Export CSV?
 
-[Import CSV…](/user-guide/settings/#import-csv) and [Export CSV…](/user-guide/settings/#export-csv) move **your** sequences between **Dream Sequence** and a spreadsheet or another Mac.
+[Import CSV](/user-guide/settings/#import-csv) and [Export CSV](/user-guide/settings/#export-csv) move **your** sequences between **Dream Sequence** and a spreadsheet or another Mac.
 
 !!! info "Info"
     Built-in sequences and Recently Deleted are never included in an export. Import creates new user sequences with fresh identities and an `Imported yyMMdd-HHmm` tag.
