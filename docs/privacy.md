@@ -4,13 +4,13 @@ icon: octicons/law-24
 ---
 # Privacy Policy
 
-## Shot Data
+## Dream Sequence
 
-The Acharya ("We", "Us", or "Our") built Shot Data (the "App") as a simple, private tool, available on the Mac App Store and through TestFlight. This Privacy Policy explains how We handle your information when you use the App, regardless of how you installed it.
+The Acharya ("We", "Us", or "Our") built Dream Sequence (the "App") as a simple, private tool, available on the Mac App Store and through TestFlight. This Privacy Policy explains how We handle your information when you use the App, regardless of how you installed it.
 
 ## Summary
 
-**Shot Data does not collect, store, transmit, or track any personal data or usage data on servers operated by Us.** Extraction runs on your Mac. The App does not connect to any server operated by Us. If you choose to upload a shot list, the App sends that content to Notion using the Integration Token and Database URL you provide; Notion’s own privacy practices then apply.
+**Dream Sequence does not collect, store, transmit, or track any personal data or usage data on servers operated by Us.** The App works on your Mac and does not connect to any server operated by Us. Optional ShotOnWhat links open in your system browser; the App does not contact ShotOnWhat itself.
 
 ## Data Collection
 
@@ -28,9 +28,9 @@ The App does not use tracking technologies of any kind. We do not use cookies, a
 
 ## Third-Party Services
 
-The App does not integrate any third-party analytics, advertising, or crash-reporting software development kits (SDKs). Optional Notion upload uses Notion’s public API at your request; it is not used for analytics or advertising. If a future version of the App includes any other third-party service that processes data, We will update this Privacy Policy beforehand.
+The App does not integrate any third-party analytics, advertising, or crash-reporting software development kits (SDKs). If a future version of the App includes any third-party service that processes data, We will update this Privacy Policy beforehand.
 
-Our support and documentation [site](https://shotdata.theacharya.co) is hosted independently of the App and may collect standard technical data (such as IP address or browser type) as part of normal website hosting. This is separate from the App itself.
+Our support and documentation [site](https://dreamsequence.theacharya.co) is hosted independently of the App and may collect standard technical data (such as IP address or browser type) as part of normal website hosting. This is separate from the App itself, which does not transmit any data.
 
 We also use GitHub to host documentation and, where applicable, source code related to the App. If you visit our GitHub repository, GitHub's own privacy practices will apply to that visit. You can read GitHub's Privacy Statement at [here](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement).
 
@@ -40,9 +40,9 @@ Apple may collect and use certain usage and performance data from apps available
 
 If you install the App through TestFlight, Apple's TestFlight service may separately collect certain data, such as crash logs and feedback you choose to submit, in accordance with Apple's TestFlight terms. This collection is also carried out by Apple, not by Us.
 
-## Notion
+## ShotOnWhat
 
-Notion’s handling of data is governed by Notion’s own privacy practices, not by Us. You can read Notion’s privacy documentation at [here](https://www.notion.com/help/privacy).
+The App may show a link to [ShotOnWhat](https://shotonwhat.com) for films that use a similar aspect ratio. That link opens in your system browser. The App keeps a local catalog of aspect-ratio pages and does not contact ShotOnWhat or send it any data. If you follow the link, ShotOnWhat’s own privacy practices apply to that visit.
 
 ## Children's Privacy
 
@@ -62,4 +62,4 @@ If you have any questions about this Privacy Policy, feel free to reach out [her
 
 ---
 
-Last updated: 14th September 2026
+Last updated: 4th December 2026

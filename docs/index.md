@@ -1,107 +1,84 @@
 ---
 title: "Welcome"
 icon: octicons/home-24
-description: "Shot Data creates a Shot List Notion Database from Final Cut Pro still-image timelines."
+description: "Dream Sequence manages Final Cut Pro sequence presets and sends empty Custom projects ready for your media."
 ---
 
-# Shot Data
+# Dream Sequence
 
-Shot Data creates a Shot List Notion Database from Final Cut Pro still-image timelines.
+Dream Sequence manages Final Cut Pro sequence presets and sends empty Custom projects ready for your media.
 
-> [:octicons-desktop-download-24: Available on the Mac App Store for USD $59.99.](https://apps.apple.com/app/shot-data/id6746703981)
+> [:octicons-desktop-download-24: Available on the Mac App Store for USD $59.99.](https://tech.theacharya.co)
 
-![](/static/shot-data-social-card.png)
+![](/static/dream-sequence-social-card.png)
 /// caption
 ///
 
-The shot list database creation application crafted for [Final Cut Pro](https://www.apple.com/final-cut-pro/). It serves as a native macOS frontend for storytellers who pre-cut a project as a stills timeline, turning that intention into ordered PNG stills and a shot list designed for [Notion](https://www.notion.com) Database before cameras roll, powered by [OpenFCPXMLKit](https://github.com/TheAcharya/OpenFCPXMLKit), a free and open-source, experimental FCPXML parsing engine.
+The sequence preset application crafted for [Final Cut Pro](https://www.apple.com/final-cut-pro/). It serves as a native macOS frontend for browsing a built-in library, creating and organising your own sequences, and sending empty Custom projects with matching frame size and rate — powered by [OpenFCPXMLKit](https://github.com/TheAcharya/OpenFCPXMLKit), a free and open-source, experimental FCPXML engine.
 
 ## Core Features
 
-- Create a Shot List Database for Notion from Final Cut Pro still-image timelines.
-- Built for pre-cut stills timelines on the primary timeline.
-- Extract as Notion or CSV, with upload to Notion when you choose a Database Profile.
-- Notion Queue for extract first, batch upload later.
-- Scene Number and Folder Format controls, plus a quick Scene Number badge on Extract.
-- Drag and drop `.fcpxml` / `.fcpxmld` files, or timelines from Final Cut Pro.
-- Each extract is saved to a uniquely named folder in your Export Folder.
+- Browse a built-in library of Final Cut Pro sequence presets.
+- Create, edit, favourite, tag, and delete your own sequences.
+- Send one or more sequences to Final Cut Pro as empty Custom projects in a **Dream Sequence** event.
+- Final Cut Pro Workflow Extension for browsing and Send without leaving the editor.
+- Import and export your sequences as CSV for spreadsheets or another Mac.
+- Recently Deleted with Put Back, plus Hide Default Sequences when you want only your library.
+- ShotOnWhat link when a sequence’s aspect ratio is close to a known cinema format.
 - Written in Apple Swift language and SwiftUI framework.
 - No hidden costs, no subscriptions, no in-app purchases.
 - Available on the Mac App Store.
 
-## Available Extraction Formats
-
-- Notion (upload via Database Profile)
-- Comma-separated values (CSV)
-
-## Demo
-
-??? video "Extract a Shot List"
-
-    <video controls playsinline preload="metadata" poster="/assets/sd-extract-a-shot-list-01.gif" width="1920">
-      <source src="/assets/sd-extract-a-shot-list-02.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-    </video>
-
-??? video "Notion Queue"
-
-    <video controls playsinline preload="metadata" poster="/assets/sd-notion-queue-in-action-01.gif" width="1920">
-      <source src="/assets/sd-notion-queue-in-action-02.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-    </video>
-
-
 ## Screenshot
 
-![Main Extract Window](/assets/sd-main.png)
+![Main Window](/assets/ds-main.png)
 /// caption
-Main Extract Window
+Main Window
 ///
 
-![Notion Queue Window](/assets/sd-notion-queue.png)
+![Sequence Detail](/assets/ds-main-02.png)
 /// caption
-Notion Queue Window
+Sequence Detail
 ///
 
-![General Settings](/assets/sd-general-settings.png)
+![General Settings](/assets/ds-general-settings.png)
 /// caption
 General Settings
 ///
 
-![Configuration Settings](/assets/sd-configuration-settings.png)
-/// caption
-Configuration Settings
-///
-
-![Database Settings](/assets/sd-database-settings.png)
+![Database Settings](/assets/ds-database-settings.png)
 /// caption
 Database Settings
 ///
 
-![Notion Template Demo](/assets/sd-notion-template-demo.gif)
+![Notifications Settings](/assets/ds-notifications-settings.png)
 /// caption
-Notion Template Demo
+Notifications Settings
+///
+
+![Workflow Extension](/assets/ds-workflow-extension.png)
+/// caption
+Workflow Extension
 ///
 
 ## System Requirements
 
 macOS 26.0 or later
-Final Cut Pro 12.0 (Lifetime / Perpetual Version) or later
-Final Cut Pro Creator Studio 12.0 (Subscription Version) or later
+Final Cut Pro 12.0 (Lifetime / Perpetual Version) or later for Send
+Final Cut Pro Creator Studio 12.0 (Subscription Version) or later for Send
 Runs only on Apple silicon Macs
-Internet connection is necessary for Notion upload
 
 ## Use Cases
 
-- Pre-cut shot lists from storyboard stills
-- Shot List Database before the shoot
-- Director and cinematographer shooting-sequence visualisation
-- Scene-locked stills timelines in Final Cut Pro
-- Sound-locked timelines for picture and audio alignment before the shoot
-- Collaborative Notion databases for locked pre-shoot intention
+- Empty Custom projects at a chosen frame size and rate
+- Reusable house sequence presets across shows
+- Browsing cinema and broadcast formats before you start
+- Sending several formats to Final Cut Pro in one go
+- Workflow Extension browsing while you edit
+- Moving your sequences between Macs with CSV
 
 ## Support
 
-There is currently no dedicated trial version of **Shot Data**. However, prospective users are warmly welcome to download the latest CLI build from [OpenFCPXMLKit](https://github.com/TheAcharya/OpenFCPXMLKit), the open-source engine that powers the application, with full documentation provided within the repository. We would encourage you to test your own `.fcpxml` or `.fcpxmld` still-image timelines with the CLI first, and to proceed with purchasing **Shot Data** only once you are happy with the results, for the graphical workflow and in-app Notion upload.
+There is currently no dedicated trial version of **Dream Sequence**. You can browse, create, and organise sequences without Final Cut Pro installed, and you can always create Custom projects directly in Final Cut Pro without the application.
 
-Do note that OpenFCPXMLKit is offered as-is, as an open-source project, and does not come with official support. That said, if you have any questions or run into issues specifically with the downloaded **Shot Data** software, please do not hesitate to reach out. You can contact us [here](https://tech.theacharya.co).
+That said, if you have any questions or run into issues specifically with the downloaded **Dream Sequence** software, please do not hesitate to reach out. You can contact us [here](https://tech.theacharya.co).

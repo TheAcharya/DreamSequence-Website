@@ -4,7 +4,7 @@
 [project]
 site_name = "Dream Sequence"
 site_url = "http://dreamsequence.theacharya.co"
-site_description = "Shot Data creates a Shot List Notion Database from Final Cut Pro still-image timelines."
+site_description = "Dream Sequence manages sequence presets for Final Cut Pro and sends empty Custom projects as FCPXML."
 site_author = "The Acharya"
 copyright = '&copy; Copyright 2027 <a href="https://tech.theacharya.co">The Acharya</a>. All rights reserved. · <a href="/license/">License</a>'
 docs_dir = "docs"
@@ -30,20 +30,16 @@ nav = [
   { "Prologue" = "prologue.md" },
   { "User Guide" = [
     "user-guide/overview.md",
-    "user-guide/extract.md",
-    "user-guide/notion-queue.md",
-    "user-guide/general.md",
-    "user-guide/configurations.md",
-    "user-guide/databases.md",
+    "user-guide/main-window.md",
+    "user-guide/sequence-detail.md",
+    "user-guide/send-to-final-cut-pro.md",
+    "user-guide/settings.md",
     "user-guide/keyboard-shortcuts.md",
-  ] },
-  { "Database" = [
-    "database/database-platform.md",
-    "database/notion-prerequisite.md",
+    "user-guide/workflow-extension.md",
   ] },
   { "In Action" = [
-    "in-action/extract-a-shot-list.md",
-    "in-action/notion-queue.md",
+    "in-action/sending-to-final-cut-pro.md",
+    "in-action/using-workflow-extension.md",
   ] },
   { "FAQ" = "faq.md" },
   { "Troubleshooting" = "troubleshooting.md" },
@@ -159,4 +155,4 @@ auto_caption = true
 # Default site card; override per page/folder via social.cards_layout_options
 [project.plugins.social]
 cards_layout = "branded-image"
-cards_layout_options.background_image = "docs/static/shot-data-social-card.png"
+cards_layout_options.background_image = "docs/static/dream-sequence-social-card.png"

@@ -8,243 +8,201 @@ Below, you will find a comprehensive list of common issues users may encounter, 
 
 If you are still stuck after following these steps, open the logs (`Help` → `Open Logs`) and retain the log files from the Logs folder when seeking further help.
 
-## How to access the logs in Shot Data?
+## How to access the logs in Dream Sequence?
 
-To access the logs for **Shot Data**, navigate to the `Help` menu and select `Open Logs`.
+To access the logs for **Dream Sequence**, navigate to the `Help` menu and select `Open Logs`.
 
-This opens the Logs folder in Finder and writes a current snapshot of application activity to `shotdata_log.txt`. During parse and extraction, **Shot Data** also writes `openfcpxmlkit_log.txt` in the same folder.
-
-!!! info "Info"
-    Both files live under Application Support for **Shot Data**. Share them only if you are comfortable doing so when requesting support — they may include project and file names from your machine. Notion upload messages appear in `shotdata_log.txt` (there is no separate Notion upload log file).
-
-## Failed to extract completely — please select a valid export folder
-
-![Failed to extract completely](/assets/sd-troubleshooting_01.png)
-/// caption
-Failed to extract completely
-///
-
-**Shot Data** cannot write shot PNGs or a manifest until you choose an export destination.
+This opens the Logs folder in Finder. Application activity is written to `dreamsequence_log.txt`. When Send prepares projects for Final Cut Pro, **Dream Sequence** may also write `openfcpxmlkit_log.txt` in the same folder.
 
 !!! info "Info"
-    It is important to create your first [Configuration](/user-guide/configurations) with a valid `Export Folder` before exporting. Select a destination under `General` Settings, then press `⌘` `S` to `Update Active Configuration`.
+    Both files live in the Dream Sequence library folder. Share them only if you are comfortable doing so when requesting support — they may include sequence names from your machine.
 
-You will see this when:
+See also [Open Preference Folder](/user-guide/settings/#open-preference-folder).
 
-- The Extract footer shows `Please select!` next to `Export Folder`
-- You start an extraction (drop, `Choose File`, or `File → Open…`) without a folder selected
-- The alert reads `Failed to extract completely` with the message `Please select a valid export folder.`
+## Send Failed — Final Cut Pro is not installed
 
-On [Extract](/user-guide/extract), click the folder control in the footer, or open [General Settings](/user-guide/general) → `File` and choose a destination under `Export Destination`. Select a folder you can write to (for example on your Mac, an external drive, or a mounted network volume). Confirm the footer no longer shows `Please select!` — it should display the folder name — then provide your timeline again.
+**Send to Final Cut Pro** needs Final Cut Pro on this Mac. If it is missing, **Dream Sequence** shows **Send Failed** with the message `Final Cut Pro is not installed.`
 
-!!! info "Info"
-    The export folder is remembered with a security-scoped bookmark. **Shot Data** does not store a plain file path as the source of truth. If the volume is disconnected later, see [Missing Folder!](#export-folder-shows-missing-folder).
-
-## Export Folder shows “Missing Folder!”
-
-The footer (and General → File) shows `Missing Folder!` when a previously chosen destination can no longer be resolved — for example the drive was ejected, the network volume is offline, or the folder was moved or deleted.
-
-Reconnect the drive or volume if it was disconnected, then click the folder control and choose the destination again (or a new one). Right-click the folder control and choose `Clear Path` if you need to remove the old selection first, then pick a folder again.
-
-## Scene Number must not be empty
-
-Extraction aborts if `Scene Number` is blank. The alert message reads `Scene Number must not be empty. Set one under General → File.`
-
-Set a Scene Number under [General → File](/user-guide/general/#scene-number), or use the ruby Scene Number badge at the top-right of [Extract](/user-guide/extract). Alphanumeric values are allowed (for example `50A` produces shot IDs such as `50A-001`).
-
-## The extraction fails with an alert
-
-When an extraction does not finish successfully, **Shot Data** shows `Failed to extract completely`.
-
-- Press `Show Error Details` on the alert, **or**
-- Press `Show Error Details` in the progress footer on Extract
-
-This opens the `Failed Tasks` window with the file path and the error message for each failure. Hover a truncated cell to see the full text. Use that message when searching this page or when contacting support.
-
-Press `Close` on the progress footer when you are finished reviewing the result.
-
-## Prompted to choose a media folder / stills cannot be read
-
-After planning shots, **Shot Data** may show `Choose Media Folder` when it cannot open the planned stills. That happens under App Sandbox — for example after dragging a timeline from Final Cut Pro (staged in Cache), when stills live on another volume, or when stills sit inside a Final Cut Pro library (`.fcpbundle`).
-
-The panel title is `Choose Media Folder`. The message is `Original media, a Final Cut Pro library, or an enclosing folder.` Press `Grant Access` after you select one of those.
-
-You will see this when:
-
-- The progress phase on [Extract](/user-guide/extract) reads `Choose Media Folder`
-- Stills are stored inside a Final Cut Pro library package (`.fcpbundle`)
-- The export destination is set, but the source images are on a different volume or folder
-
-What to choose:
-
-- The folder that holds your original stills
-- The Final Cut Pro library (`.fcpbundle`) itself — pick the library, not only a parent folder, when stills live inside it
-- A parent folder that contains the library or the stills
-
-If the first choice does not unlock every still, **Shot Data** shows the same `Choose Media Folder` message with `Choose Another Folder` or `Cancel Extract`.
-
-- Press `Choose Another Folder` to pick again
-- Press `Cancel Extract`, or close the panel, to stop the extraction cleanly (it is not treated as a hard failure)
+Install Final Cut Pro (Lifetime / Perpetual, Creator Studio, or Trial), launch it once if prompted, then try Send again.
 
 !!! info "Info"
-    The [Export Folder](/user-guide/general/#export-folder) bookmark does not automatically cover source media. A media-folder grant is session-only for that extract and is not saved as a setting. **Shot Data** will not skip unreadable stills.
+    You can still browse, create, and edit sequences without Final Cut Pro. Only Send stays unavailable.
 
-See also [Choose Media Folder](/user-guide/extract#choose-media-folder) on Extract, and [Shot Data does not appear under Files and Folders privacy](#shot-data-does-not-appear-under-files-and-folders-privacy).
+See also [Send to Final Cut Pro](/user-guide/send-to-final-cut-pro).
 
-## Extraction fails on video, Motion templates, titles, or other non-stills
+## Send to Final Cut Pro is disabled or greyed out
 
-![Failed to extract completely](/assets/sd-troubleshooting_02.png)
-/// caption
-Failed to extract completely
-///
+Send stays disabled when:
 
-**Shot Data** only extracts the FCPXML **primary timeline** (primary spine). Connected clips and secondary lanes are ignored.
+- Final Cut Pro is not installed
+- Nothing is selected
+- You are editing a sequence
+- You are viewing **Recently Deleted**
 
-Only **still images** on that primary timeline are supported. Extraction will fail (or skip unsupported items by throwing) when the primary spine includes things such as:
-
-- Video clips
-- Motion templates / titles / generators
-- Primary-spine audio
-
-Use a stills-based shot timeline on the primary spine, then extract again. If the error text is unclear, open the logs (`Help` → `Open Logs`) and check `openfcpxmlkit_log.txt`.
-
-## Only one timeline is accepted when I drop several files
-
-This is intentional. **Shot Data** processes one FCPXML timeline per action. If multiple items are offered at once, only the first item is used.
-
-Provide one timeline at a time.
-
-## Test Connection shows a red status
-
-On [Databases](/user-guide/databases), after you enter an Integration Token and Database URL, click `Test Connection` before you save or extract.
-
-A **green** tick means **Shot Data** can reach the database and the title (key) property is named `Shot ID`. A **red** status means the profile is not ready yet — read the message beside the icon.
-
-Typical error messages:
-
-| Message | What to do |
-|---------|------------|
-| `Could not parse a Notion database ID from the URL.` | Paste the full Database URL from your duplicated Notion database — see [Notion Prerequisite](/database/notion-prerequisite#obtain-your-database-url). |
-| `Notion database must have a title property named "Shot ID". Use the Shot Data Notion template, or rename the title column to "Shot ID".` | Duplicate the [Shot Data Notion Template](/user-guide/databases/#notion-template), or rename the database’s title (key) column to `Shot ID`. **Shot Data** will not create that column. |
-| `Notion database column "Shot ID" exists but is not the title (key) property. Rename the database title column to "Shot ID".` | In Notion, make sure `Shot ID` is the **Title** property — not a text, select, or other type. |
-| `Notion API 401: …` / `Notion API 403: …` (or similar) | Check the Integration Token and that the integration is connected to the database in Notion (Connections). See [Notion Prerequisite](/database/notion-prerequisite#obtain-your-integration-token). |
-| `Notion API 404: …` (or similar) | The Database URL may point at the wrong page, or the integration cannot see that database yet — reconnect Connections and copy the URL again. |
-| `Database has no data_sources — reconnect the integration and retry` | Open the database in Notion, reconnect the integration under Connections, then run `Test Connection` again. |
-
-Also check:
-
-1. Outbound HTTPS is allowed for **Shot Data** (for example if you use Little Snitch).
-2. [Notion’s status](https://status.notion.so/) if Notion itself is degraded.
-
-`Test Connection` only reads from Notion. It does not create pages, upload images, or change columns. Editing the token or Database URL clears the previous status — run the test again after you fix the issue.
-
-See also [Databases](/user-guide/databases) and [Notion upload fails / Shot ID errors](#notion-upload-fails-shot-id-errors).
-
-## Notion upload fails / Shot ID errors
-
-When uploading to Notion (during extract or from [Notion Queue](/user-guide/notion-queue)), check:
-
-1. Open your [Database Profile](/user-guide/databases), confirm the Integration Token and Database URL, then click `Test Connection` — fix any red status before you extract or queue an upload. See [Notion Prerequisite](/database/notion-prerequisite) and [Test Connection shows a red status](#test-connection-shows-a-red-status).
-2. The Notion database title (key) column is named `Shot ID` and uses Notion’s **Title** property type. **Shot Data** will not create that column. Typical messages:
-   - `Could not parse a Notion database ID from the URL.`
-   - `Notion database must have a title property named "Shot ID". Use the Shot Data Notion template, or rename the title column to "Shot ID".`
-   - `Notion database column "Shot ID" exists but is not the title (key) property. Rename the database title column to "Shot ID".`
-   - `Notion API 401: …` / `Notion API 403: …` / `Notion API 404: …` (token, Connections, or wrong URL)
-   - `Database has no data_sources — reconnect the integration and retry`
-3. The integration is connected to the database in Notion (Connections).
-4. If you use a firewall such as Little Snitch, allow outbound HTTPS for **Shot Data**.
-
-Open `Help` → `Open Logs` and review recent lines in `shotdata_log.txt`. Manifest fields that are missing from the live Notion schema are skipped (logged once); they are not created automatically.
-
-See also [Databases](/user-guide/databases).
-
-## Experiencing slow uploads in Notion
-
-Notion enforces variable rate limits on its API. Upload speed also depends on your network and Notion’s servers. Check [Notion’s status](https://status.notion.so/) if uploads suddenly stall.
-
-You can lower parallel uploads under [Databases](/user-guide/databases) → `Upload Threads` (`5`, `10`, or `15`; default `5`). For large shot lists, prefer smaller batches via [Notion Queue](/user-guide/notion-queue) rather than one very large upload.
-
-For Notion’s current limits, see their [request limits documentation](https://developers.notion.com/reference/request-limits).
-
-## My CSV extract does not appear in Notion Queue
-
-Only **Notion** extracts are listed in [Notion Queue](/user-guide/notion-queue). CSV extracts are local only. Use `Notion` or `Notion (No Upload)` as the Extraction Format when you want Queue support.
-
-## Install Location Warning
-
-macOS may show `Install Location Warning` if **Shot Data** is not running from the Applications folder.
-
-Move the application into `/Applications`, then launch it again. Choose `Don't show again` only if you intentionally run it from another location and accept the risk of sandbox or bookmark quirks.
-
-## Couldn’t create or rename a configuration
-
-Named configurations must be unique. If a configuration with the same name already exists (in the list or as a file on disk), **Shot Data** refuses to overwrite it and shows an alert such as `Couldn't create configuration`.
-
-Choose a different name. The built-in `Default` configuration cannot be saved as a named file, renamed, or deleted.
-
-See [Configurations](/user-guide/configurations).
-
-## Configurations shows a “Changed” badge
-
-The orange `Changed` badge means the active non-default configuration has unsaved edits compared with its saved preset.
-
-- Press `Update Active Configuration` (`⌘` `S`) to save, **or**
-- Discard changes from the Configurations panel or menu (`⌘` `Z`)
-
-Extractions still use your current in-memory settings even when `Changed` is visible — the badge is a reminder to save the preset if you want those settings kept for next time.
-
-## Notifications do not appear
-
-Under General → Notifications:
-
-1. Confirm `Notification Frequency` is not set to `Never`.
-2. Press `Open macOS Notification Settings` and allow notifications for **Shot Data**.
-3. Remember that **Shot Data** may only appear in Notification Settings after the first authorisation prompt.
-4. When **Shot Data** is the frontmost app, banners may be silent or less obvious — check Notification Centre.
-
-`Each Report Step` sends intermediate banners without sound; the final completion notification uses the default sound.
-
-## Dock progress ring does not show
-
-Enable `Show Progress on Dock Icon` under General → Notifications. Progress appears only while an extraction (or upload) is running.
-
-## Clean Cache — when should I use it?
-
-`File` → `Show Cache` reveals the temporary FCPXML staging folder. `File` → `Clean Cache` (`⌘` `K`) empties that folder only.
-
-Use Clean Cache if staging files have accumulated after many Final Cut Pro drags or text clippings. It does **not** delete preferences, Configurations, Database Profiles, Logs, or your export folder.
-
-Clean Cache is disabled while an extraction is in progress. Wait until the run finishes, then clean.
+Select one or more sequences in a live list, finish or cancel any edit, and confirm Final Cut Pro is installed. Then press **Send to Final Cut Pro** or `⌥` `⌘` `S`.
 
 !!! info "Info"
-    Cache files may be named like `FCP Drop-…`. Export folders and shot-list names still use the timeline name from the project — not the Cache staging name.
+    With several sequences selected, the button reads **Send N to Final Cut Pro**.
 
-## Open Notion Database does not appear
+## Invalid Frame Size when saving
 
-`Open Notion Database` is shown on the [Extract](/user-guide/extract) completion card only after an extract that used a Notion [Database Profile](/user-guide/databases), when that profile’s Database URL can be opened. It is not shown for `Notion (No Upload)` or CSV extracts, and it is not available on [Notion Queue](/user-guide/notion-queue).
+Save is refused when width or height is empty, or below Final Cut Pro’s smallest Custom frame of **11 × 1**. An **Invalid Frame Size** alert appears and you stay in edit mode.
 
-If Notion Desktop App is not installed, the same button opens the database in your default browser. Option-click `Open Notion Database` to open the database in your default browser even when Notion Desktop App is installed.
+Enter a valid width and height, then press **Save**, `⌘` `S`, or `⌘` `↩`.
 
-## Open Notion Database does not show the uploaded database
+!!! info "Info"
+    Clearing a dimension field leaves it empty. Empty fields cannot be saved.
 
-If Notion Desktop App is already running, it may come to the front without switching to the uploaded database. Option-click `Open Notion Database` on the [Extract](/user-guide/extract) completion card to open the database in your default browser.
+See also [Edit](/user-guide/sequence-detail/#edit).
 
-## Option-click Open Notion Database still opens Notion Desktop
+## Discard Changes? appears when I leave an edit
 
-Option-click `Open Notion Database` on the [Extract](/user-guide/extract) completion card opens the database in your default browser. If that browser is Safari, Safari may still open Notion Desktop App when it is installed. That is normal. Choose a different browser if you want the database to stay in the browser.
+If you leave an edit with unsaved changes — Cancel, clicking another row, Edit on another row, or Duplicate — **Dream Sequence** asks **Discard Changes?**
 
-## Drag and drop from Final Cut Pro does not start an extraction
+- **Discard** cancels the edit and continues with the action you started
+- **Keep Editing** returns you to the draft
 
-Set a valid [Export Folder](#failed-to-extract-completely-please-select-a-valid-export-folder) and a non-empty [Scene Number](#scene-number-must-not-be-empty) first. Drop onto Extract (or the Dock icon), or use `Choose File` / `File → Open…`. Finder text clippings are accepted only when they contain FCPXML content, and only one timeline is processed per action.
+!!! info "Info"
+    Clicking the row you are already editing does not ask to discard.
 
-If nothing happens, try File → Export XML from Final Cut Pro and open the `.fcpxml` / `.fcpxmld` file instead.
+## I cannot edit or delete a built-in sequence
 
-## Library folders failed to initialise
+Built-in sequences ship with the app. You can favourite them and add tags, but you cannot edit their frame size, rate, or notes, and you cannot delete them.
 
-On first launch, **Shot Data** creates its Application Support folders (preferences, Configurations, Logs, Cache). If you see `Failed to initialize Library folders`, free disk space, ensure the app may write inside its sandbox container, then quit and reopen **Shot Data**.
+To customise a frame size, [Duplicate](/user-guide/sequence-detail/#duplicate) a sequence that allows it, then edit the copy — or press **New Sequence**.
 
-If the alert persists, contact support with a description of your macOS version and install location.
+!!! info "Info"
+    Some built-in formats (interlaced, DV, or Anamorphic) are send-only. Duplicate is unavailable for those rows.
 
-## Shot Data does not appear under Files and Folders privacy
+## Duplicate skips some sequences
 
-Sandboxed open-panel grants often do **not** list the app under System Settings → Privacy & Security → Files and Folders. That is normal. Access comes from the folders you choose in **Shot Data** (export folder, media folder, or a Final Cut Pro library), not from a Full Disk Access toggle.
+When several sequences are selected, Duplicate copies only those that allow it. Locked built-in formats are skipped.
+
+Select a progressive Custom-style sequence, or create a new one with **New Sequence**.
+
+## Couldn’t Import CSV / rows were skipped
+
+Settings › Database › **Import CSV…** reports the outcome in an alert.
+
+- File problems (missing header, unreadable text, file larger than 5 MB, and similar) import nothing
+- Individual rows that fail validation are skipped and listed in the result
+- The first few skipped rows appear in the alert; the full list is written to the log
+
+Check that Width, Height, and Rate are present, that sizes are at least **11 × 1**, and that Rate is one of the rates listed under [Default Rate](/user-guide/settings/#general).
+
+!!! info "Info"
+    Valid rows become new sequences tagged `Imported yyMMdd-HHmm`. Press `⌘` `Z` once to undo the whole import.
+
+See also [Import CSV…](/user-guide/settings/#import-csv).
+
+## Couldn’t Export CSV / Export is disabled
+
+**Export CSV…** is disabled when you have no live user sequences to export. Built-in sequences and Recently Deleted are never included.
+
+Create or import at least one sequence of your own, then try again.
+
+!!! info "Info"
+    If export fails after you choose a location, read the alert message and open the logs (`Help` → `Open Logs`) if you need more detail.
+
+See also [Export CSV…](/user-guide/settings/#export-csv).
+
+## An Error alert appears when the library loads or saves
+
+If the library cannot be read or written, **Dream Sequence** shows an **Error** alert with the message from the failure.
+
+1. Press **OK** on the alert.
+2. Open [Settings › Database](/user-guide/settings/#database) → **Open Preference Folder** and confirm the library folder is reachable.
+3. Open the logs (`Help` → `Open Logs`) and keep `dreamsequence_log.txt` if you contact support.
+
+!!! info "Info"
+    Built-in sequences still load from the app. Your own sequences live in the Dream Sequence library folder shared with the Workflow Extension.
+
+## The Workflow Extension list is empty or out of date
+
+The extension is a read-only browser of the same library as the main app.
+
+1. Create, edit, or favourite sequences in **Dream Sequence**.
+2. In the extension, press **Refresh**.
+3. Check the tab — **All Sequences**, **Favourites**, or **User**.
+
+!!! info "Info"
+    Favourites and User only show sequences that already exist in the shared library. Star or create them in the main app first.
+
+See also [Workflow Extension](/user-guide/workflow-extension).
+
+## Dream Sequence does not appear in Final Cut Pro Workflow Extensions
+
+1. Confirm **Dream Sequence** is installed in `/Applications`.
+2. Quit and reopen Final Cut Pro.
+3. Open Workflow Extensions again and look for **Dream Sequence**.
+
+!!! info "Info"
+    The Workflow Extension is embedded inside the app. Reinstalling **Dream Sequence** from the Mac App Store refreshes it.
+
+## Notifications do not appear after Send
+
+1. Open Settings › [Notifications](/user-guide/settings/#notifications) and confirm **Allow Notifications** is on.
+2. Press **Open macOS Notification Settings** and allow banners for **Dream Sequence**.
+3. Send again from the main app.
+
+!!! info "Info"
+    The [Workflow Extension](/user-guide/workflow-extension) never shows a notification banner after Send. That is expected.
+
+!!! info "Info"
+    **Dream Sequence** only appears in macOS Notification Settings after the first authorisation prompt.
+
+## Search returns no results
+
+Every word in the search field must match. Short codes only search one field.
+
+- Clear the field and try a simpler query, such as `1920` or `24p`
+- Check the sidebar selection — Favourites, User, or a tag may hide what you expect
+- Review the short-code examples under [Search](/user-guide/main-window/#search)
+
+!!! info "Info"
+    Prefix a word or code with `-` to exclude matches. An exclude-only query can leave the list empty.
+
+## Favourites is empty
+
+Favourites only lists sequences you have starred. Select a sequence and press `⌘` `F`, or use the star in the list / detail.
+
+!!! info "Info"
+    Built-in and user sequences can both be favourited.
+
+## I cannot find built-in sequences
+
+If **View › Hide Default Sequences** (`⌘` `⇧` `H`) is on, built-in sequences are hidden from live lists.
+
+Turn **Hide Default Sequences** off, or switch the sidebar to **All Sequences**.
+
+## Recently Deleted does not show a sequence I deleted
+
+Delete moves only **your** sequences to Recently Deleted. Built-in sequences cannot be deleted.
+
+If you emptied Recently Deleted or used **Delete Permanently…**, those sequences cannot be restored.
+
+!!! info "Info"
+    In a live list, Delete (`⌘` `⌫`) asks for no confirmation. Press `⌘` `Z` immediately to put the sequences back.
+
+See also [Recently Deleted](/user-guide/sequence-detail/#recently-deleted).
+
+## ⌘Z does not undo what I expected
+
+`⌘` `Z` undoes the last registered library change from Delete or Import CSV.
+
+- After Delete, Undo puts the sequences back
+- After Import CSV, Undo removes that import
+
+Editing Cancel / Discard, Favourite, Rename Tag, and similar actions are not undone with `⌘` `Z`.
+
+!!! info "Info"
+    `⌘` `⌫` is disabled while the search field is focused, so the keystroke keeps its text meaning in the field.
+
+## My selection disappeared after changing sidebar or search
+
+Changing sidebar, search, or Hide Default Sequences keeps selections that are still in the library. Rows hidden by the current filter are dropped from the selection.
+
+Select the sequences again in the list you are viewing.
+
+!!! info "Info"
+    Send and Edit use the current selection. If the detail pane looks empty, check that at least one visible row is selected.

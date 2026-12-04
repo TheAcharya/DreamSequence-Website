@@ -4,7 +4,7 @@ icon: octicons/law-24
 ---
 # Disclaimers
 
-The author(s) have no affiliation with Apple or Notion in any capacity. All product names, logos, and brands are property of their respective owners.
+The author(s) have no affiliation with Apple or ShotOnWhat in any capacity. All product names, logos, and brands are property of their respective owners.
 
 ## Fair Use Statement
 
@@ -16,6 +16,6 @@ Apple® is a registered trademark of Apple Inc. References to Apple in this soft
 
 Final Cut Pro® is a registered trademark of Apple Inc. References to Final Cut Pro in this software application are for compatibility and identification purposes only and do not imply any affiliation with or endorsement by Apple Inc.
 
-### Notion
+### ShotOnWhat
 
-Notion® is a registered trademark of Notion Labs, Inc. References to Notion in this software application are for compatibility and identification purposes only and do not imply any affiliation with or endorsement by Notion Labs, Inc.
+ShotOnWhat is an independent third-party website. References to ShotOnWhat in this software application are for identification and convenience purposes only and do not imply any affiliation with, endorsement by, or sponsorship from ShotOnWhat or its operators. Links open in the system browser; **Dream Sequence** does not collect data from ShotOnWhat.

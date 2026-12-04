@@ -1,0 +1,99 @@
+---
+title: "Main Window"
+icon: octicons/browser-24
+---
+# Main Window
+
+![Main Window](/assets/ds-main.png)
+/// caption
+Main Window
+///
+
+**Dream Sequence** opens in three columns: **Sidebar**, **List**, and **Detail**. The window stays dark. The menu bar shows the app name.
+
+## Sidebar
+
+The sidebar pins four rows at the top:
+
+| Row | Shows |
+|---|---|
+| **All Sequences** | Every visible sequence |
+| **Favourites** | Sequences you have starred |
+| **User** | Your own sequences only |
+| **Recently Deleted** | Sequences you have deleted |
+
+Below that, **Tags** and **Aspect Ratio** list the groups in your library.
+
+- Press `+` beside Tags to create a tag.
+- Right-click a tag to **Rename…** or **Delete…**.
+- Drag a sequence onto a tag to apply it.
+
+!!! info "Info"
+    Tag names can be up to 28 characters.
+
+!!! info "Info"
+    Built-in sequences can be favourited and tagged. Their frame size, rate, and notes cannot be edited, and they cannot be deleted.
+
+## List
+
+The middle column shows the sequences for the current sidebar selection.
+
+- Use the search field at the top to narrow the list. Short codes are covered under [Search](#search).
+- Press the ↑↓ control for **Sort By**, **Group By**, and **Order**.
+- Click a row to select it. `⌘`-click adds or removes a row. `⇧`-click selects a range.
+- Right-click a row for Edit, Duplicate, Favourite, or Delete — or Put Back / Delete Permanently… in Recently Deleted.
+
+!!! info "Info"
+    Recently Deleted remembers its own sort order and can sort by Date Deleted.
+
+!!! info "Info"
+    Delete moves your sequences to Recently Deleted without asking. Press `⌘` `Z` to put them back. Delete Permanently and Empty always ask first.
+
+### Empty states
+
+When the list has nothing to show, **Dream Sequence** explains why — for example no favourites yet, no user sequences, or no search matches.
+
+## Search
+
+Type freely to match name, size, rate, aspect ratio, tags, and notes. Every word you type must match.
+
+Short codes narrow the search to one field:
+
+| Code | Matches | Example |
+|---|---|---|
+| `nm:` | Name | `nm:1920` |
+| `wd:` | Width | `wd:4096` |
+| `ht:` | Height | `ht:1080` |
+| `tg:` | Tag | `tg:Full HD` |
+| `ar:` | Aspect ratio | `ar:1.78` |
+| `nt:` | Notes | `nt:hero` |
+| `rt:` | Rate | `rt:24p` |
+
+### Examples
+
+| Query | What you get |
+|---|---|
+| `1920 24p` | Sequences that mention both `1920` and `24p` |
+| `wd:1920` | Sequences whose width includes `1920` |
+| `ht:1080 rt:24p` | Height `1080` and rate `24p` |
+| `tg:Film` | Sequences with a tag that includes `Film` |
+| `tg:Full HD` | Tag search across more than one word |
+| `tg:"Full HD"` | The same tag search, written in quotes |
+| `ar:1.78` | Sequences around 1.78:1 (16:9) |
+| `rt:24p` | Sequences at 24p |
+| `rt:i` | Interlaced rates such as `25i` or `29.97i` |
+| `nt:plate` | Sequences whose notes mention `plate` |
+| `tg:IMAX ar:1.78 rt:24p` | Must match all three |
+| `-tg:IMAX` | Hide sequences tagged with `IMAX` |
+| `1920 -60p` | Keep `1920`, leave out `60p` |
+| `"Hero plate"` | Match that exact phrase |
+
+!!! info "Info"
+    You can combine short codes in one search. Use quotes when a value has spaces. Search ignores capital letters.
+
+!!! info "Info"
+    Press the `i` button beside the search field for a quick reminder of these codes.
+
+## Hide Default Sequences
+
+Choose **View › Hide Default Sequences** (`⌘` `⇧` `H`) to hide the built-in library from the list. Your own sequences and Recently Deleted stay available.

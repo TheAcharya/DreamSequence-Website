@@ -1,0 +1,54 @@
+---
+title: "Sending to Final Cut Pro"
+icon: octicons/video-24
+social:
+  cards_layout: branded-image
+  cards_layout_options:
+    background_image: docs/assets/content-banner-notion.png
+---
+# Sending to Final Cut Pro
+
+![](/assets/content-banner-notion.png)
+/// caption
+///
+
+## Before you send
+
+![Send to Final Cut Pro](/assets/ds-main.png)
+/// caption
+Send to Final Cut Pro
+///
+
+1. Install [Final Cut Pro](https://www.apple.com/final-cut-pro/).
+2. Open **Dream Sequence** and browse the [main window](/user-guide/main-window).
+3. Optionally create or edit a [user sequence](/user-guide/sequence-detail/#new-sequence) if you need a custom frame size or rate.
+4. Select one or more sequences. Stay out of [Recently Deleted](/user-guide/sequence-detail/#recently-deleted).
+
+!!! info "Info"
+    You can browse and organise sequences without Final Cut Pro. Send needs Final Cut Pro installed.
+
+## Main app to Final Cut Pro
+
+1. With your sequences selected, press **Send to Final Cut Pro** in the detail footer, or `⌥` `⌘` `S`.
+2. **Dream Sequence** prepares empty Custom projects for the selection.
+3. Final Cut Pro opens them inside one event named **Dream Sequence**.
+4. If [Allow Notifications](/user-guide/settings/#notifications) is on, a macOS banner appears after a successful Send.
+
+!!! info "Info"
+    With several sequences selected, the button reads **Send N to Final Cut Pro**.
+
+!!! info "Info"
+    Each project matches the sequence’s width, height, and frame rate, with an empty timeline ready for your media.
+
+## After Send
+
+1. In Final Cut Pro, open the new project in the **Dream Sequence** event.
+2. For render codec, colour space, or audio settings, select the project and click **Modify** in the Inspector.
+3. Add your media and start editing.
+
+!!! info "Info"
+    See also [Send to Final Cut Pro](/user-guide/send-to-final-cut-pro) for requirements and what Send creates.
+
+## Afterthoughts
+
+Send is meant to be a short path from a chosen preset to a blank Custom project. The sequence library holds the formats you care about; Final Cut Pro holds the edit. Once the empty project is open, the rest of the work — media, structure, delivery — stays where it belongs.

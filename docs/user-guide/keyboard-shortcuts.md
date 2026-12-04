@@ -4,7 +4,7 @@ icon: octicons/key-asterisk-24
 ---
 # Keyboard Shortcuts
 
-You can use keyboard shortcuts to quickly accomplish common tasks in **Shot Data**. To use a keyboard shortcut, press all the keys in the shortcut at the same time.
+You can use keyboard shortcuts to quickly accomplish common tasks in **Dream Sequence**. To use a keyboard shortcut, press all the keys in the shortcut at the same time.
 
 !!! info "Info"
     Some keyboard shortcuts can be changed in System Settings (or System Preferences) and may not match what is listed here.
@@ -13,24 +13,33 @@ You can use keyboard shortcuts to quickly accomplish common tasks in **Shot Data
 
 | Action | Shortcut |
 |---|---|
-| Open | `⌘` `O` |
-| Clean Cache | `⌘` `K` |
+| [New Sequence](/user-guide/sequence-detail/#new-sequence) | `⌘` `N` |
+| [Send to Final Cut Pro](/user-guide/send-to-final-cut-pro) | `⌥` `⌘` `S` |
+| Save (while editing) | `⌘` `S` |
+| Close | `⌘` `W` |
 
-## Main Application
-
-| Action | Shortcut |
-|---|---|
-| [Extract](/user-guide/extract) | `E` |
-| [Notion Queue](/user-guide/notion-queue) | `Q` |
-| [General](/user-guide/general) | `G` |
-| [Configurations](/user-guide/configurations) | `C` |
-| [Databases](/user-guide/databases) | `D` |
-
-## Configuration
+## Edit Menu
 
 | Action | Shortcut |
 |---|---|
-| [Make Active Configuration](/user-guide/configurations/#make-active-configuration) | `⌘` `1` ... `⌘` `9` |
-| [Duplicate Configuration](/user-guide/configurations/#duplicate-configuration) | `⌘` `D` |
-| [Update Active Configuration](/user-guide/configurations/#update-active-configuration) | `⌘` `S` |
-| Discard Changes | `⌘` `Z` |
+| [Edit](/user-guide/sequence-detail/#edit) | `⌘` `E` |
+| [Duplicate](/user-guide/sequence-detail/#duplicate) | `⌘` `D` |
+| [Add to / Remove from Favourite](/user-guide/sequence-detail/#favourite) | `⌘` `F` |
+| Delete / Delete Permanently… | `⌘` `⌫` |
+| Undo (Delete or Import CSV) | `⌘` `Z` |
+
+## View Menu
+
+| Action | Shortcut |
+|---|---|
+| [Hide Default Sequences](/user-guide/main-window/#hide-default-sequences) | `⌘` `⇧` `H` |
+
+## While Editing
+
+| Action | Shortcut |
+|---|---|
+| Save | `⌘` `S` or `⌘` `↩` |
+| Cancel | `Esc` |
+
+!!! info "Info"
+    `⌘` `⌫` is disabled while the search field is focused, so the keystroke keeps its text meaning.
