@@ -8,7 +8,7 @@ description: "Dream Sequence is a Final Cut Pro sequence preset library you can 
 
 Dream Sequence is a Final Cut Pro sequence preset library you can organise and send straight to Final Cut Pro as timelines.
 
-> [:octicons-desktop-download-24: Available on the Mac App Store for USD $59.99.](https://tech.theacharya.co)
+!!! download "[Available on the Mac App Store for USD $59.99.](https://tech.theacharya.co)"
 
 ![](/static/dream-sequence-social-card.png)
 /// caption
