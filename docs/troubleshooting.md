@@ -188,15 +188,28 @@ See also [Recently Deleted](/user-guide/sequence-detail/#recently-deleted).
 
 ## ++cmd+z++ does not undo what I expected
 
-++cmd+z++ undoes the last registered library change from Delete or Import CSV.
+++cmd+z++ undoes the last library change. That includes New Sequence (after Save), Edit, Duplicate, Favourite, Delete, Put Back, tag changes, and Import CSV. ++cmd+shift+z++ redoes.
 
 - After Delete, Undo puts the sequences back
 - After Import CSV, Undo removes that import
+- Abandoning an unsaved [New Sequence](/user-guide/sequence-detail/#new-sequence) draft leaves nothing to undo
+- **Delete Permanently…** and **Empty** clear undo history
 
-Editing Cancel / Discard, Favourite, Rename Tag, and similar actions are not undone with ++cmd+z++.
+Discarding unsaved edits with Cancel / **Discard Changes?** does not use ++cmd+z++. That only throws away the in-progress edit.
 
 !!! info "Info"
     ++cmd+backspace++ is disabled while the search field is focused, so the keystroke keeps its text meaning in the field.
+
+## I saw a Library Couldn’t Be Read / Some Sequences Couldn’t Be Read alert
+
+**Dream Sequence** keeps a copy of your library file in the preference folder when it cannot fully read the file (for example after data from a newer version).
+
+1. Read the alert message.
+2. Open [Settings › Database](/user-guide/settings/#database) and press **Open Preference Folder** to find the `database-backup-…` copy.
+3. If the library stayed empty or some sequences are missing, restore from that backup only if you know you need it, or contact [support](https://tech.theacharya.co).
+
+!!! info "Info"
+    The same alert is shown once for a given set of unreadable data. A successful backup is never overwritten; later backups get `-2`, `-3`, and so on in the same second.
 
 ## My selection disappeared after changing sidebar or search
 

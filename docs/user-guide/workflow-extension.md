@@ -63,10 +63,12 @@ Press **Refresh** after you create or edit sequences in the main app, so the ext
 
 ## Send to Final Cut Pro
 
-Press **Send to Final Cut Pro** (or **Send N to Final Cut Pro**) to create empty Custom projects from your selection, the same way as the main app.
+Press **Send to Final Cut Pro** (or **Send N to Final Cut Pro**) to create empty Custom projects from your selection, the same way as the main app, including a new **Dream Sequence - yyMMdd-HHmmss** event for each Send.
 
 !!! info "Info"
     The extension does not show a notification banner after Send.
+
+See also [Send Sequence](/user-guide/send-sequence).
 
 ## Open Dream Sequence
 

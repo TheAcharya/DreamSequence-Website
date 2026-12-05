@@ -48,7 +48,7 @@ Dream Sequence's Workflow Extension
 
 1. Select one or more sequences in the extension.
 2. Press **Send Sequence** (or **Send N Sequences**).
-3. Empty Custom projects open in the **Dream Sequence** event, the same way as a Send from the main app.
+3. Empty Custom projects open in a new **Dream Sequence - yyMMdd-HHmmss** event, the same way as a Send from the main app.
 
 !!! info "Info"
     The extension does not show a notification banner after Send.

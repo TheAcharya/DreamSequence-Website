@@ -26,7 +26,9 @@ You can use keyboard shortcuts to quickly accomplish common tasks in **Dream Seq
 | [Duplicate](/user-guide/sequence-detail/#duplicate) | ++cmd+d++ |
 | [Add to / Remove from Favourite](/user-guide/sequence-detail/#favourite) | ++cmd+f++ |
 | Delete / Delete Permanently… | ++cmd+backspace++ |
-| Undo (Delete or Import CSV) | ++cmd+z++ |
+| Undo | ++cmd+z++ |
+| Redo | ++cmd+shift+z++ |
+| Select All (in the list) | ++cmd+a++ |
 
 ## View Menu
 
@@ -34,12 +36,22 @@ You can use keyboard shortcuts to quickly accomplish common tasks in **Dream Seq
 |---|---|
 | [Hide Default Sequences](/user-guide/main-window/#hide-default-sequences) | ++cmd+shift+h++ |
 
+## Sequence List
+
+| Action | Shortcut |
+|---|---|
+| Move selection up / down | ++up++ / ++down++ |
+| Extend selection up / down | ++shift+up++ / ++shift+down++ |
+
 ## While Editing
 
 | Action | Shortcut |
 |---|---|
 | Save | ++cmd+s++ or ++cmd+enter++ |
 | Cancel | ++esc++ |
+
+!!! info "Info"
+    Undo covers library changes such as New Sequence (after Save), Edit, Duplicate, Favourite, Delete, Put Back, tag changes, and Import CSV. **Delete Permanently…** and **Empty** clear undo history. Abandoning an unsaved New Sequence draft does not create an undo step.
 
 !!! info "Info"
     ++cmd+backspace++ is disabled while the search field is focused, so the keystroke keeps its text meaning.

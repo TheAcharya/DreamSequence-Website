@@ -17,7 +17,7 @@ No for browsing, creating, and editing sequences. Yes for Send.
 
 ## What does Send create in Final Cut Pro?
 
-Each selected sequence becomes an empty Custom project inside one Final Cut Pro event named **Dream Sequence**, with matching width, height, and frame rate, and an empty timeline.
+Each selected sequence becomes an empty Custom project inside a new Final Cut Pro event named **Dream Sequence - yyMMdd-HHmmss**, with matching width, height, and frame rate, and an empty timeline. Every Send creates a fresh event.
 
 !!! info "Info"
     Send is powered by [OpenFCPXMLKit](https://github.com/TheAcharya/OpenFCPXMLKit), a free and open-source, experimental FCPXML engine.

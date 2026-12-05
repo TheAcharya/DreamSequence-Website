@@ -36,9 +36,12 @@ When one sequence is selected, the detail column shows:
 
 Press **New Sequence** in the footer, or ++cmd+n++.
 
-- Creates a **1920 × 1080** sequence at the [Default Rate](/user-guide/settings/#general) from Settings › General
-- Places it at the top of your User list
+- Starts a **1920 × 1080** draft at the [Default Rate](/user-guide/settings/#general) from Settings › General
 - Opens the editor straight away
+- Stays unsaved until you press **Save** (or ++cmd+s++ / ++cmd+enter++)
+
+!!! info "Info"
+    Until you Save, the new sequence is not in your library or on disk. Cancel, click away, or switch to another sequence without saving abandons the draft. It does not appear in Recently Deleted, and there is nothing to undo.
 
 ## Edit
 
@@ -115,11 +118,14 @@ Built-in and user sequences can both be favourited. Favourites appear under the 
 Select **Recently Deleted** in the sidebar to review sequences you have deleted.
 
 - **Put Back** restores a sequence to your library
-- **Delete Permanently…** and **Empty** ask first — these cannot be undone
+- **Delete Permanently…** and **Empty** ask first; those sequences cannot be restored
 - Edit, Duplicate, Favourite, and Send are unavailable here
 
 !!! info "Info"
     Items stay until you put them back, delete them, or empty the list. There is no automatic clean-up.
 
 !!! info "Info"
-    Delete (++cmd+backspace++) moves your sequences here without asking. Press ++cmd+z++ to undo.
+    Delete (++cmd+backspace++) moves your sequences here without asking. Press ++cmd+z++ to undo. **Delete Permanently…** and **Empty** also clear the undo history for library changes.
+
+!!! info "Info"
+    An unsaved New Sequence draft never lands here. Only sequences that were saved to your library can be deleted.

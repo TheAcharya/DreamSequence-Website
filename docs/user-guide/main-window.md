@@ -69,13 +69,14 @@ The middle column shows the sequences for the current sidebar selection.
 - Use the search field at the top to narrow the list. Short codes are covered under [Search](#search).
 - Press the ↑↓ control for **Sort By**, **Group By**, and **Order**.
 - Click a row to select it. ++cmd++-click adds or removes a row. ++shift++-click selects a range.
+- Use ++up++ / ++down++ to move the selection, and ++shift+up++ / ++shift+down++ to extend it. ++cmd+a++ selects every sequence in the current list.
 - Right-click a row for Edit, Duplicate, Favourite, or Delete — or Put Back / Delete Permanently… in Recently Deleted.
 
 !!! info "Info"
     Recently Deleted remembers its own sort order and can sort by Date Deleted.
 
 !!! info "Info"
-    Delete moves your sequences to Recently Deleted without asking. Press ++cmd+z++ to put them back. Delete Permanently and Empty always ask first.
+    Delete moves your sequences to Recently Deleted without asking. Press ++cmd+z++ to put them back. Delete Permanently and Empty always ask first, and they clear undo history.
 
 ### Empty States
 

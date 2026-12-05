@@ -25,10 +25,13 @@ Press **Send Sequence** in the detail footer, or ++option+cmd+s++ from the File 
 
 ## What You Get
 
-Each selected sequence becomes an empty Custom project inside one Final Cut Pro event named **Dream Sequence**.
+Each selected sequence becomes an empty Custom project inside a new Final Cut Pro event named **Dream Sequence - yyMMdd-HHmmss** (your Mac’s local time).
 
 - Matching width, height, and frame rate
 - An empty timeline ready for your media
+
+!!! info "Info"
+    Every Send creates a fresh event.
 
 !!! info "Info"
     Built-in DV, Anamorphic, and interlaced formats keep their Final Cut Pro naming where needed.
