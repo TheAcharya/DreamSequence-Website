@@ -30,7 +30,7 @@ Send Sequence
 ## Main App to Final Cut Pro
 
 <video
-  class="ds-videojs"
+  class="docs-videojs"
   controls
   playsinline
   preload="auto"
