@@ -23,7 +23,7 @@ Press **Send Sequence** in the detail footer, or ++option+cmd+s++ from the File 
 !!! info "Info"
     With several sequences selected, the button reads **Send N Sequences**.
 
-## What you get
+## What You Get
 
 Each selected sequence becomes an empty Custom project inside one Final Cut Pro event named **Dream Sequence**.
 
@@ -36,7 +36,7 @@ Each selected sequence becomes an empty Custom project inside one Final Cut Pro 
 !!! info "Info"
     Send is powered by [OpenFCPXMLKit](https://github.com/TheAcharya/OpenFCPXMLKit), the open-source engine behind **Dream Sequence**.
 
-## How Send works
+## How Send Works
 
 1. **Dream Sequence** prepares the projects for your selection.
 2. Final Cut Pro opens them.

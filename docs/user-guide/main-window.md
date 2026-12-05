@@ -77,7 +77,7 @@ The middle column shows the sequences for the current sidebar selection.
 !!! info "Info"
     Delete moves your sequences to Recently Deleted without asking. Press ++cmd+z++ to put them back. Delete Permanently and Empty always ask first.
 
-### Empty states
+### Empty States
 
 When the list has nothing to show, **Dream Sequence** explains why — for example no favourites yet, no user sequences, or no search matches.
 
@@ -119,8 +119,22 @@ Short codes narrow the search to one field:
 !!! info "Info"
     You can combine short codes in one search. Use quotes when a value has spaces. Search ignores capital letters.
 
+### Search Help
+
+![Search Help](/assets/ds-main-02.png)
+/// caption
+Search Help
+///
+
+Press the **i** (info) button beside the search field to open the search help popover. It stays open while you browse and covers:
+
+- Free text matching
+- The short-code table
+- How width, height, aspect ratio, and rate values are read
+- Tips for multi-word values, combining filters, and excluding matches with `-`
+
 !!! info "Info"
-    Press the `i` button beside the search field for a quick reminder of these codes.
+    The popover is a quick in-app reminder of the same codes and tips documented on this page.
 
 ## Hide Default Sequences
 

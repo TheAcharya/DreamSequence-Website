@@ -12,7 +12,7 @@ social:
 /// caption
 ///
 
-## Before you send
+## Before You Send
 
 ![Send Sequence](/assets/ds-main.png)
 /// caption
@@ -27,7 +27,7 @@ Send Sequence
 !!! info "Info"
     You can browse and organise sequences without Final Cut Pro. Send needs Final Cut Pro installed.
 
-## Main app to Final Cut Pro
+## Main App to Final Cut Pro
 
 1. With your sequences selected, press **Send Sequence** in the detail footer, or ++option+cmd+s++.
 2. **Dream Sequence** prepares empty Custom projects for the selection.

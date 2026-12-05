@@ -11,7 +11,7 @@ Dream Sequence's Workflow Extension
 
 **Dream Sequence** includes a Final Cut Pro Workflow Extension. It is a read-only browser of the same library you use in the main app — built-in sequences plus your favourites and user sequences.
 
-## Open the extension
+## Open the Extension
 
 1. Install **Dream Sequence**.
 2. In Final Cut Pro, open Workflow Extensions and choose **Dream Sequence**.
@@ -45,7 +45,7 @@ Shows sequences you have created, duplicated, or imported.
 !!! info "Info"
     The extension does not include the Tags, Aspect Ratio, or Recently Deleted rows from the main-app sidebar.
 
-## Browse and select
+## Browse and Select
 
 - Search uses the same short codes as the [main window](/user-guide/main-window/#search).
 - Sort / Group / Order use the same ↑↓ control.

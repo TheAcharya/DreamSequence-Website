@@ -12,7 +12,7 @@ social:
 /// caption
 ///
 
-## Before you begin
+## Before You Begin
 
 ![Workflow Extension](/assets/ds-workflow-extension.png)
 /// caption
@@ -26,7 +26,7 @@ Dream Sequence's Workflow Extension
 !!! info "Info"
     Create, Edit, Delete, and CSV import / export stay in the main app. The extension is a read-only browser plus Send.
 
-## Open the extension
+## Open the Extension
 
 1. In Final Cut Pro, open Workflow Extensions and choose **Dream Sequence**.
 2. Choose a tab: **All Sequences**, **Favourites**, or **User**.
@@ -35,7 +35,7 @@ Dream Sequence's Workflow Extension
 !!! info "Info"
     Search uses the same short codes as the [main window](/user-guide/main-window/#search). Sort / Group / Order use the same ↑↓ control.
 
-## Refresh after changes
+## Refresh After Changes
 
 1. In the main app, create, edit, favourite, or import sequences as needed.
 2. Return to the extension and press **Refresh**.
@@ -53,7 +53,7 @@ Dream Sequence's Workflow Extension
 !!! info "Info"
     The extension does not show a notification banner after Send.
 
-## When you need the main app
+## When You Need the Main App
 
 Press **Open Dream Sequence** in the extension to launch the main app for creating sequences, editing details, managing tags, or CSV import / export.
 
