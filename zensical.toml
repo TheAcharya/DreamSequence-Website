@@ -100,7 +100,7 @@ toggle.name = "Switch to dark mode"
 generator = false
 
 [[project.extra.social]]
-icon = "fontawesome/brands/apple"
+icon = "fontawesome/brands/app-store"
 link = "https://apps.apple.com/app/shot-data/id6746703981"
 name = "Mac App Store"
 
