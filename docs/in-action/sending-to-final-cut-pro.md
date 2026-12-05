@@ -29,6 +29,19 @@ Send Sequence
 
 ## Main App to Final Cut Pro
 
+<video
+  class="ds-videojs"
+  controls
+  playsinline
+  preload="auto"
+  width="1920"
+>
+  <source src="/assets/ds-videojs-test.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+<br>
+
 1. With your sequences selected, press **Send Sequence** in the detail footer, or ++option+cmd+s++.
 2. **Dream Sequence** prepares empty Custom projects for the selection.
 3. Final Cut Pro opens them inside one event named **Dream Sequence**.
