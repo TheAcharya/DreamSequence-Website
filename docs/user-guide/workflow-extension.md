@@ -49,7 +49,7 @@ Shows sequences you have created, duplicated, or imported.
 
 - Search uses the same short codes as the [main window](/user-guide/main-window/#search).
 - Sort / Group / Order use the same ↑↓ control.
-- Click, `⌘`-click, and `⇧`-click work as they do in the main app.
+- Click, ++cmd++-click, and ++shift++-click work as they do in the main app.
 
 !!! info "Info"
     The extension remembers its own sort order, separate from the main app.

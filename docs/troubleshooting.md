@@ -39,7 +39,7 @@ Send stays disabled when:
 - You are editing a sequence
 - You are viewing **Recently Deleted**
 
-Select one or more sequences in a live list, finish or cancel any edit, and confirm Final Cut Pro is installed. Then press **Send Sequence** or `⌥` `⌘` `S`.
+Select one or more sequences in a live list, finish or cancel any edit, and confirm Final Cut Pro is installed. Then press **Send Sequence** or ++option+cmd+s++.
 
 !!! info "Info"
     With several sequences selected, the button reads **Send N Sequences**.
@@ -48,7 +48,7 @@ Select one or more sequences in a live list, finish or cancel any edit, and conf
 
 Save is refused when width or height is empty, or below Final Cut Pro’s smallest Custom frame of **11 × 1**. An **Invalid Frame Size** alert appears and you stay in edit mode.
 
-Enter a valid width and height, then press **Save**, `⌘` `S`, or `⌘` `↩`.
+Enter a valid width and height, then press **Save**, ++cmd+s++, or ++cmd+enter++.
 
 !!! info "Info"
     Clearing a dimension field leaves it empty. Empty fields cannot be saved.
@@ -91,7 +91,7 @@ Settings › Database › **Import CSV** reports the outcome in an alert.
 Check that Width, Height, and Rate are present, that sizes are at least **11 × 1**, and that Rate is one of the rates listed under [Default Rate](/user-guide/settings/#general).
 
 !!! info "Info"
-    Valid rows become new sequences tagged `Imported yyMMdd-HHmm`. Press `⌘` `Z` once to undo the whole import.
+    Valid rows become new sequences tagged `Imported yyMMdd-HHmm`. Press ++cmd+z++ once to undo the whole import.
 
 See also [Import CSV](/user-guide/settings/#import-csv).
 
@@ -164,14 +164,14 @@ Every word in the search field must match. Short codes only search one field.
 
 ## Favourites is empty
 
-Favourites only lists sequences you have starred. Select a sequence and press `⌘` `F`, or use the star in the list / detail.
+Favourites only lists sequences you have starred. Select a sequence and press ++cmd+f++, or use the star in the list / detail.
 
 !!! info "Info"
     Built-in and user sequences can both be favourited.
 
 ## I cannot find built-in sequences
 
-If **View › Hide Default Sequences** (`⌘` `⇧` `H`) is on, built-in sequences are hidden from live lists.
+If **View › Hide Default Sequences** (++cmd+shift+h++) is on, built-in sequences are hidden from live lists.
 
 Turn **Hide Default Sequences** off, or switch the sidebar to **All Sequences**.
 
@@ -182,21 +182,21 @@ Delete moves only **your** sequences to Recently Deleted. Built-in sequences can
 If you emptied Recently Deleted or used **Delete Permanently…**, those sequences cannot be restored.
 
 !!! info "Info"
-    In a live list, Delete (`⌘` `⌫`) asks for no confirmation. Press `⌘` `Z` immediately to put the sequences back.
+    In a live list, Delete (++cmd+backspace++) asks for no confirmation. Press ++cmd+z++ immediately to put the sequences back.
 
 See also [Recently Deleted](/user-guide/sequence-detail/#recently-deleted).
 
-## ⌘Z does not undo what I expected
+## ++cmd+z++ does not undo what I expected
 
-`⌘` `Z` undoes the last registered library change from Delete or Import CSV.
+++cmd+z++ undoes the last registered library change from Delete or Import CSV.
 
 - After Delete, Undo puts the sequences back
 - After Import CSV, Undo removes that import
 
-Editing Cancel / Discard, Favourite, Rename Tag, and similar actions are not undone with `⌘` `Z`.
+Editing Cancel / Discard, Favourite, Rename Tag, and similar actions are not undone with ++cmd+z++.
 
 !!! info "Info"
-    `⌘` `⌫` is disabled while the search field is focused, so the keystroke keeps its text meaning in the field.
+    ++cmd+backspace++ is disabled while the search field is focused, so the keystroke keeps its text meaning in the field.
 
 ## My selection disappeared after changing sidebar or search
 

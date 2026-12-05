@@ -36,7 +36,12 @@ The sequence preset application crafted for [Final Cut Pro](https://www.apple.co
 Main Window
 ///
 
-![Sequence Detail](/assets/ds-main-02.png)
+![Main Window's Aspect Ratio Groups](/assets/ds-main-02.png)
+/// caption
+Main Window's Aspect Ratio Groups
+///
+
+![Sequence Detail](/assets/ds-main-detail.png)
 /// caption
 Sequence Detail
 ///

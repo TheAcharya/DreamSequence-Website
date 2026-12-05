@@ -53,7 +53,7 @@ Import your own sequences from a CSV file.
 - Columns: `Width`, `Height`, `Rate`, `Tags`, `Notes`, `Favourite`
 - Width, Height, and Rate are required
 - Each valid row becomes a new sequence of yours
-- Press `⌘` `Z` once to undo the whole import
+- Press ++cmd+z++ once to undo the whole import
 
 !!! info "Info"
     Imports are tagged `Imported yyMMdd-HHmm`. Imports in the same minute share that tag.

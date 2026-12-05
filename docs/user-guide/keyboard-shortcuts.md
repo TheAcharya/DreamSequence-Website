@@ -13,33 +13,33 @@ You can use keyboard shortcuts to quickly accomplish common tasks in **Dream Seq
 
 | Action | Shortcut |
 |---|---|
-| [New Sequence](/user-guide/sequence-detail/#new-sequence) | `⌘` `N` |
-| [Send Sequence](/user-guide/send-sequence) | `⌥` `⌘` `S` |
-| Save (while editing) | `⌘` `S` |
-| Close | `⌘` `W` |
+| [New Sequence](/user-guide/sequence-detail/#new-sequence) | ++cmd+n++ |
+| [Send Sequence](/user-guide/send-sequence) | ++option+cmd+s++ |
+| Save (while editing) | ++cmd+s++ |
+| Close | ++cmd+w++ |
 
 ## Edit Menu
 
 | Action | Shortcut |
 |---|---|
-| [Edit](/user-guide/sequence-detail/#edit) | `⌘` `E` |
-| [Duplicate](/user-guide/sequence-detail/#duplicate) | `⌘` `D` |
-| [Add to / Remove from Favourite](/user-guide/sequence-detail/#favourite) | `⌘` `F` |
-| Delete / Delete Permanently… | `⌘` `⌫` |
-| Undo (Delete or Import CSV) | `⌘` `Z` |
+| [Edit](/user-guide/sequence-detail/#edit) | ++cmd+e++ |
+| [Duplicate](/user-guide/sequence-detail/#duplicate) | ++cmd+d++ |
+| [Add to / Remove from Favourite](/user-guide/sequence-detail/#favourite) | ++cmd+f++ |
+| Delete / Delete Permanently… | ++cmd+backspace++ |
+| Undo (Delete or Import CSV) | ++cmd+z++ |
 
 ## View Menu
 
 | Action | Shortcut |
 |---|---|
-| [Hide Default Sequences](/user-guide/main-window/#hide-default-sequences) | `⌘` `⇧` `H` |
+| [Hide Default Sequences](/user-guide/main-window/#hide-default-sequences) | ++cmd+shift+h++ |
 
 ## While Editing
 
 | Action | Shortcut |
 |---|---|
-| Save | `⌘` `S` or `⌘` `↩` |
-| Cancel | `Esc` |
+| Save | ++cmd+s++ or ++cmd+enter++ |
+| Cancel | ++esc++ |
 
 !!! info "Info"
-    `⌘` `⌫` is disabled while the search field is focused, so the keystroke keeps its text meaning.
+    ++cmd+backspace++ is disabled while the search field is focused, so the keystroke keeps its text meaning.

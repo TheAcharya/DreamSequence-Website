@@ -18,7 +18,7 @@ Send Sequence
 - Not currently editing
 - Not viewing Recently Deleted
 
-Press **Send Sequence** in the detail footer, or `⌥` `⌘` `S` from the File menu.
+Press **Send Sequence** in the detail footer, or ++option+cmd+s++ from the File menu.
 
 !!! info "Info"
     With several sequences selected, the button reads **Send N Sequences**.

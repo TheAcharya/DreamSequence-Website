@@ -29,7 +29,7 @@ Send Sequence
 
 ## Main app to Final Cut Pro
 
-1. With your sequences selected, press **Send Sequence** in the detail footer, or `⌥` `⌘` `S`.
+1. With your sequences selected, press **Send Sequence** in the detail footer, or ++option+cmd+s++.
 2. **Dream Sequence** prepares empty Custom projects for the selection.
 3. Final Cut Pro opens them inside one event named **Dream Sequence**.
 4. If [Allow Notifications](/user-guide/settings/#notifications) is on, a macOS banner appears after a successful Send.

@@ -22,11 +22,21 @@ The sidebar pins four rows at the top:
 | **User** | Your own sequences only |
 | **Recently Deleted** | Sequences you have deleted |
 
-Below that, **Tags** and **Aspect Ratio** list the groups in your library.
+Below that sit **Tags** and **Aspect Ratio**.
+
+### Tags
+
+**Tags** are labels you create and apply to sequences. Selecting a tag in the sidebar shows every sequence that carries it.
+
+![Creating a New Tag](/assets/ds-main-02.png)
+/// caption
+Creating a New Tag
+///
 
 - Press `+` beside Tags to create a tag.
 - Right-click a tag to **Rename…** or **Delete…**.
-- Drag a sequence onto a tag to apply it.
+- Drag one or more sequences onto a tag to apply it.
+- You can also add or remove tags while [editing a sequence](/user-guide/sequence-detail/#tags).
 
 !!! info "Info"
     Tag names can be up to 28 characters.
@@ -34,20 +44,38 @@ Below that, **Tags** and **Aspect Ratio** list the groups in your library.
 !!! info "Info"
     Built-in sequences can be favourited and tagged. Their frame size, rate, and notes cannot be edited, and they cannot be deleted.
 
+!!! info "Info"
+    Renaming a tag updates it everywhere it appears. Deleting a tag removes the label from sequences; the sequences themselves stay in the library.
+
+### Aspect Ratio
+
+![Aspect Ratio](/assets/ds-main-02.png)
+/// caption
+Aspect Ratio
+///
+
+**Aspect Ratio** groups are built automatically from the sequences currently visible in your library. **Dream Sequence** derives each ratio from frame width and height — for example `1.78:1` or `2.39:1` — and lists them under **Aspect Ratio** in the sidebar.
+
+- Select a ratio to show only sequences that match it.
+- Groups appear and disappear as sequences enter or leave the library — there is nothing to create, rename, or delete.
+
+!!! info "Info"
+    Aspect Ratio groups update from the live library. They are separate from [Tags](#tags), which you manage yourself.
+
 ## List
 
 The middle column shows the sequences for the current sidebar selection.
 
 - Use the search field at the top to narrow the list. Short codes are covered under [Search](#search).
 - Press the ↑↓ control for **Sort By**, **Group By**, and **Order**.
-- Click a row to select it. `⌘`-click adds or removes a row. `⇧`-click selects a range.
+- Click a row to select it. ++cmd++-click adds or removes a row. ++shift++-click selects a range.
 - Right-click a row for Edit, Duplicate, Favourite, or Delete — or Put Back / Delete Permanently… in Recently Deleted.
 
 !!! info "Info"
     Recently Deleted remembers its own sort order and can sort by Date Deleted.
 
 !!! info "Info"
-    Delete moves your sequences to Recently Deleted without asking. Press `⌘` `Z` to put them back. Delete Permanently and Empty always ask first.
+    Delete moves your sequences to Recently Deleted without asking. Press ++cmd+z++ to put them back. Delete Permanently and Empty always ask first.
 
 ### Empty states
 
@@ -96,4 +124,4 @@ Short codes narrow the search to one field:
 
 ## Hide Default Sequences
 
-Choose **View › Hide Default Sequences** (`⌘` `⇧` `H`) to hide the built-in library from the list. Your own sequences and Recently Deleted stay available.
+Choose **View › Hide Default Sequences** (++cmd+shift+h++) to hide the built-in library from the list. Your own sequences and Recently Deleted stay available.

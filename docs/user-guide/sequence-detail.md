@@ -4,7 +4,7 @@ icon: octicons/note-24
 ---
 # Sequence Detail
 
-![Sequence Detail](/assets/ds-main-02.png)
+![Sequence Detail](/assets/ds-main-detail.png)
 /// caption
 Sequence Detail
 ///
@@ -34,7 +34,7 @@ When one sequence is selected, the detail column shows:
 
 ## New Sequence
 
-Press **New Sequence** in the footer, or `⌘` `N`.
+Press **New Sequence** in the footer, or ++cmd+n++.
 
 - Creates a **1920 × 1080** sequence at the [Default Rate](/user-guide/settings/#general) from Settings › General
 - Places it at the top of your User list
@@ -42,32 +42,61 @@ Press **New Sequence** in the footer, or `⌘` `N`.
 
 ## Edit
 
-Press **Edit** in the footer, or `⌘` `E`, with one of your sequences selected.
+Press **Edit** in the footer, or ++cmd+e++, with one of your sequences selected.
 
-You can change:
-
-- Width and height
-- Rate
-- Notes
-- Tags
-
-Save with **Save**, `⌘` `S`, or `⌘` `↩`. Cancel with **Cancel** or `Esc`.
-
-!!! info "Info"
-    Available rates are `23.98p`, `24p`, `25p`, `29.97p`, `30p`, `50p`, `59.94p`, `60p`, `90p`, `100p`, and `120p`.
-
-!!! info "Info"
-    The smallest Custom frame Final Cut Pro allows is **11 × 1**.
+Save with **Save**, ++cmd+s++, or ++cmd+enter++. Cancel with **Cancel** or ++esc++.
 
 !!! info "Info"
     If you leave an edit with unsaved changes — Cancel, clicking another row, Edit on another row, or Duplicate — **Dream Sequence** asks **Discard Changes?** first.
 
+### Width and Height
+
+Set the frame size for the Custom project.
+
+!!! info "Info"
+    The smallest Custom frame Final Cut Pro allows is **11 × 1**.
+
 !!! warning "Warning"
     Save is refused when width or height is empty, or below 11 × 1. An **Invalid Frame Size** alert appears and you stay in edit mode.
 
+### Rate
+
+Choose the progressive rate for the sequence.
+
+!!! info "Info"
+    Available rates are `23.98p`, `24p`, `25p`, `29.97p`, `30p`, `50p`, `59.94p`, `60p`, `90p`, `100p`, and `120p`.
+
+### Notes
+
+Add optional notes for the sequence. Notes appear in the detail viewer and can be matched in [Search](/user-guide/main-window/#search).
+
+### Tags
+
+![Tags](/assets/ds-main-detail-02.png)
+/// caption
+Tags
+///
+
+Tags group sequences in the [sidebar](/user-guide/main-window/#sidebar) and appear in the detail viewer when a sequence has any.
+
+While editing one of your sequences:
+
+1. Press **+** beside Tags to open the tag picker.
+2. Choose an existing tag, or type a name and create a new one.
+3. Remove a tag by pressing the chip’s close control.
+4. Press **Save** to keep the changes.
+
+!!! info "Info"
+    Tag names can be up to 28 characters. New tags created here also appear under Tags in the sidebar.
+
+You can also drag one or more sequences onto a tag in the sidebar to apply it. Press `+` beside Tags to create a tag without opening Edit. Right-click a tag to **Rename…** or **Delete…**.
+
+!!! info "Info"
+    Built-in sequences can be tagged from the sidebar. Their frame size, rate, and notes still cannot be edited — use Edit only on sequences of your own.
+
 ## Duplicate
 
-Press `⌘` `D`, or choose Duplicate from the list or Edit menu.
+Press ++cmd+d++, or choose Duplicate from the list or Edit menu.
 
 - Copies every selected sequence that can be duplicated
 - Each copy is one of your sequences and can be edited
@@ -77,7 +106,7 @@ Press `⌘` `D`, or choose Duplicate from the list or Edit menu.
 
 ## Favourite
 
-Press `⌘` `F`, or use the star / context menu, with one sequence selected.
+Press ++cmd+f++, or use the star / context menu, with one sequence selected.
 
 Built-in and user sequences can both be favourited. Favourites appear under the Favourites row in the sidebar.
 
@@ -93,4 +122,4 @@ Select **Recently Deleted** in the sidebar to review sequences you have deleted.
     Items stay until you put them back, delete them, or empty the list. There is no automatic clean-up.
 
 !!! info "Info"
-    Delete (`⌘` `⌫`) moves your sequences here without asking. Press `⌘` `Z` to undo.
+    Delete (++cmd+backspace++) moves your sequences here without asking. Press ++cmd+z++ to undo.
