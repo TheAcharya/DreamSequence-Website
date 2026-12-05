@@ -1,12 +1,12 @@
 ---
 title: "Welcome"
 icon: octicons/home-24
-description: "Dream Sequence manages Final Cut Pro sequence presets and sends empty Custom projects ready for your media."
+description: "Dream Sequence is a Final Cut Pro sequence preset library you can organise and send straight to Final Cut Pro as timelines."
 ---
 
 # Dream Sequence
 
-Dream Sequence manages Final Cut Pro sequence presets and sends empty Custom projects ready for your media.
+Dream Sequence is a Final Cut Pro sequence preset library you can organise and send straight to Final Cut Pro as timelines.
 
 > [:octicons-desktop-download-24: Available on the Mac App Store for USD $59.99.](https://tech.theacharya.co)
 
@@ -14,16 +14,16 @@ Dream Sequence manages Final Cut Pro sequence presets and sends empty Custom pro
 /// caption
 ///
 
-The sequence preset application crafted for [Final Cut Pro](https://www.apple.com/final-cut-pro/). It serves as a native macOS frontend for browsing a built-in library, creating and organising your own sequences, and sending empty Custom projects with matching frame size and rate — powered by [OpenFCPXMLKit](https://github.com/TheAcharya/OpenFCPXMLKit), a free and open-source, experimental FCPXML engine.
+The comprehensive sequence library application crafted for [Final Cut Pro](https://www.apple.com/final-cut-pro/). It serves as a native macOS frontend for browsing a built-in library, creating and organising your own sequences, and sending empty Custom projects with matching frame size and rate, powered by [OpenFCPXMLKit](https://github.com/TheAcharya/OpenFCPXMLKit), a free and open-source, experimental FCPXML engine.
 
 ## Core Features
 
-- Browse a built-in library of Final Cut Pro sequence presets.
-- Create, edit, favourite, tag, and delete your own sequences.
-- Send one or more sequences to Final Cut Pro as empty Custom projects in a **Dream Sequence** event.
+- Built-in library of over 150 industry and cinema-standard sequence presets.
+- Over 60 predefined tags for organising formats at a glance.
+- Create, edit, favourite, tag, and manage your own sequences.
+- Send one or more sequences straight to Final Cut Pro.
 - Final Cut Pro Workflow Extension for browsing and Send without leaving the editor.
 - Import and export your sequences as CSV for spreadsheets or another Mac.
-- Recently Deleted with Put Back, plus Hide Default Sequences when you want only your library.
 - ShotOnWhat link when a sequence’s aspect ratio is close to a known cinema format.
 - Written in Apple Swift language and SwiftUI framework.
 - No hidden costs, no subscriptions, no in-app purchases.
@@ -60,12 +60,12 @@ Runs only on Apple silicon Macs
 
 ## Use Cases
 
-- Empty Custom projects at a chosen frame size and rate
-- Reusable house sequence presets across shows
-- Browsing cinema and broadcast formats before you start
-- Sending several formats to Final Cut Pro in one go
-- Workflow Extension browsing while you edit
-- Moving your sequences between Macs with CSV
+- Empty Custom projects ready for media at the right frame size and rate
+- House sequence presets shared across shows and teams
+- Cinema and broadcast format scouting before you start
+- Multi-format Send to Final Cut Pro in one go
+- Preset browsing beside the timeline via Workflow Extension
+- Sequence library handoff between Macs with CSV
 
 ## Support
 

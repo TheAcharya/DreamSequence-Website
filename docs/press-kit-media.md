@@ -5,7 +5,7 @@ icon: octicons/megaphone-24
 
 # Press Kit & Media
 
-We would greatly appreciate your support in sharing and promoting **Shot Data**!
+We would greatly appreciate your support in sharing and promoting **Dream Sequence**!
 
 [:octicons-file-zip-24: Press Kit - 20th October 2026](https://github.com/TheAcharya/ShotData-Website/raw/main/press%20kit/press-kit-2026-10-20.zip){ .md-button .md-button--primary target="_blank" }
 
@@ -15,5 +15,5 @@ Feel free to reach out directly [here](https://tech.theacharya.co).
 
 ## Trivia
 
-- **Shot Data** is the third macOS application developed by The Acharya.
-- **Shot Data** is the concluding part of the Data Trilogy.
+- **Dream Sequence** is the fourth macOS application developed by The Acharya.
+- **Dream Sequence** is inspired by [1Password](https://1password.com).

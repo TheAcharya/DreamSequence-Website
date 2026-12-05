@@ -4,7 +4,7 @@
 [project]
 site_name = "Dream Sequence"
 site_url = "http://dreamsequence.theacharya.co"
-site_description = "Dream Sequence manages sequence presets for Final Cut Pro and sends empty Custom projects as FCPXML."
+site_description = "Dream Sequence is a Final Cut Pro sequence preset library you can organise and send straight to Final Cut Pro as timelines."
 site_author = "The Acharya"
 copyright = '&copy; Copyright 2027 <a href="https://tech.theacharya.co">The Acharya</a>. All rights reserved. · <a href="/license/">License</a>'
 docs_dir = "docs"
