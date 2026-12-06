@@ -49,7 +49,7 @@ Creating a New Tag
 
 ### Aspect Ratio
 
-![Aspect Ratio](/assets/ds-main-02.png)
+![Aspect Ratio](/assets/ds-main-03.png)
 /// caption
 Aspect Ratio
 ///
@@ -67,7 +67,7 @@ Aspect Ratio
 The middle column shows the sequences for the current sidebar selection.
 
 - Use the search field at the top to narrow the list. Short codes are covered under [Search](#search).
-- Press the ↑↓ control for **Sort By**, **Group By**, and **Order**.
+- Press the ↑↓ control for **Sort By**, **Group By**, and **Order** — see [Sorting](#sorting).
 - Click a row to select it. ++cmd++-click adds or removes a row. ++shift++-click selects a range.
 - Use ++up++ / ++down++ to move the selection, and ++shift+up++ / ++shift+down++ to extend it. ++cmd+a++ selects every sequence in the current list.
 - Right-click a row for Edit, Duplicate, Favourite, or Delete — or Put Back / Delete Permanently… in Recently Deleted.
@@ -122,7 +122,7 @@ Short codes narrow the search to one field:
 
 ### Search Help
 
-![Search Help](/assets/ds-main-02.png)
+![Search Help](/assets/ds-main-04.png)
 /// caption
 Search Help
 ///
@@ -136,6 +136,27 @@ Press the **i** (info) button beside the search field to open the search help po
 
 !!! info "Info"
     The popover is a quick in-app reminder of the same codes and tips documented on this page.
+
+## Sorting
+
+![Sorting](/assets/ds-main-05.png)
+/// caption
+Sorting
+///
+
+Press the ↑↓ control beside the search field to open the sort popover. It uses the same chrome as [Search Help](#search-help) and stays open while you choose.
+
+| Control | Options |
+|---|---|
+| **Sort By** | Name, Width, Height, Resolution, Rate, Aspect Ratio, Last Edited, Date Created |
+| **Group By** | None, Width, Aspect Ratio, Rate, Orientation, Type |
+| **Order** | Ascending or Descending |
+
+!!! info "Info"
+    Rate sorts by real frames per second, with progressive rates before interlaced. Aspect Ratio uses the display ratio shown in the app.
+
+!!! info "Info"
+    Recently Deleted keeps its own Sort / Group / Order settings and can also sort by **Date Deleted**.
 
 ## Hide Default Sequences
 
