@@ -186,7 +186,7 @@ If you emptied Recently Deleted or used **Delete Permanently…**, those sequenc
 
 See also [Recently Deleted](/user-guide/sequence-detail/#recently-deleted).
 
-## ++cmd+z++ does not undo what I expected
+## Undo does not undo what I expected
 
 ++cmd+z++ undoes the last library change. That includes New Sequence (after Save), Edit, Duplicate, Favourite, Delete, Put Back, tag changes, and Import CSV. ++cmd+shift+z++ redoes.
 
