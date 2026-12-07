@@ -9,7 +9,7 @@ icon: octicons/browser-24
 Main Window
 ///
 
-**Dream Sequence** opens in three columns: **Sidebar**, **List**, and **Detail**. The window stays dark. The menu bar shows the app name.
+**Dream Sequence** opens in three columns: **Sidebar**, **List**, and **Detail**. The window stays dark.
 
 ## Sidebar
 
