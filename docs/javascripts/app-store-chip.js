@@ -6,7 +6,7 @@
     url: "https://tech.theacharya.co",
     name: "Dream Sequence",
     price: "USD $xx.xx",
-  };
+  }
 
   /* fontawesome/brands/apple (Zensical icon pack) */
   var APPLE_ICON =
