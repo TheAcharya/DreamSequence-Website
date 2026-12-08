@@ -5,7 +5,7 @@
   var APP = {
     url: "https://tech.theacharya.co",
     name: "Dream Sequence",
-    price: "USD $xx.xx",
+    price: "USD $9.99",
   }
 
   /* fontawesome/brands/apple (Zensical icon pack) */
