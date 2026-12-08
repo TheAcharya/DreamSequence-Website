@@ -16,4 +16,4 @@ Feel free to reach out directly [here](https://tech.theacharya.co).
 ## Trivia
 
 - **Dream Sequence** is the fourth macOS application developed by The Acharya.
-- **Dream Sequence** is inspired by [1Password](https://1password.com).
+- **Dream Sequence**'s UI design is inspired by 1Password.
