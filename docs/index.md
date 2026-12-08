@@ -18,7 +18,7 @@ The comprehensive sequence library application crafted for [Final Cut Pro](https
 
 ## Core Features
 
-- Built-in library of 190 industry and cinema-standard sequence presets.
+- Built-in library of over 150 industry and cinema-standard sequence presets.
 - Over 60 predefined tags for organising formats at a glance.
 - Create, edit, favourite, tag, and manage your own sequences.
 - Send one or more sequences straight to Final Cut Pro.
@@ -85,7 +85,7 @@ Runs only on Apple silicon Macs
 
 ## Use Cases
 
-- Empty projects ready for media at the right frame size and rate — Custom, or Final Cut Pro’s own NTSC, PAL, 1080i, HDV, and DVCPRO HD formats
+- Empty Custom projects ready for media at the right frame size and rate
 - House sequence presets shared across shows and teams
 - Cinema and broadcast format scouting before you start
 - Multi-format Send to Final Cut Pro in one go

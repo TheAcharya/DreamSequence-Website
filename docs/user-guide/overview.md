@@ -26,9 +26,6 @@ Dream Sequence's Mac App Store Page
 !!! info "Info"
     You can browse without Final Cut Pro installed. Send becomes available once Final Cut Pro is on your Mac.
 
-!!! info "Info"
-    Pricing is listed as USD $59.99 on the Mac App Store for now. The store listing link will be updated when the Dream Sequence App Store page is final.
-
 ## Uninstall
 
 As **Dream Sequence** is distributed through the Mac App Store, you can uninstall it the same way as any other Mac App Store application. Simply locate **Dream Sequence** in your `Applications` folder, then drag its icon to the Trash, or right-click the icon and select Move to Trash.
