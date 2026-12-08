@@ -7,14 +7,20 @@ icon: octicons/key-asterisk-24
 You can use keyboard shortcuts to quickly accomplish common tasks in **Dream Sequence**. To use a keyboard shortcut, press all the keys in the shortcut at the same time.
 
 !!! info "Info"
-    Some keyboard shortcuts can be changed in System Settings (or System Preferences) and may not match what is listed here.
+    Some keyboard shortcuts can be changed in System Settings and may not match what is listed here.
+
+## Dream Sequence Menu
+
+| Action | Shortcut |
+|---|---|
+| [Settings…](/user-guide/settings) | ++cmd+comma++ |
 
 ## File Menu
 
 | Action | Shortcut |
 |---|---|
 | [New Sequence](/user-guide/sequence-detail/#new-sequence) | ++cmd+n++ |
-| [Send Sequence](/user-guide/send-sequence) | ++option+cmd+s++ |
+| [Send to Final Cut Pro](/user-guide/send-sequence) | ++option+cmd+s++ |
 | Save (while editing) | ++cmd+s++ |
 | Close | ++cmd+w++ |
 
@@ -24,7 +30,7 @@ You can use keyboard shortcuts to quickly accomplish common tasks in **Dream Seq
 |---|---|
 | [Edit](/user-guide/sequence-detail/#edit) | ++cmd+e++ |
 | [Duplicate](/user-guide/sequence-detail/#duplicate) | ++cmd+d++ |
-| [Add to / Remove from Favourite](/user-guide/sequence-detail/#favourite) | ++cmd+f++ |
+| [Add to / Remove from Favourites](/user-guide/sequence-detail/#favourite) | ++cmd+f++ |
 | Delete / Delete Permanently… | ++cmd+backspace++ |
 | Undo | ++cmd+z++ |
 | Redo | ++cmd+shift+z++ |

@@ -50,26 +50,48 @@ Your sequences live in the Dream Sequence library folder, which is also used by 
 
 Import your own sequences from a CSV file.
 
-- Columns: `Width`, `Height`, `Rate`, `Tags`, `Notes`, `Favourite`
-- Width, Height, and Rate are required
+- Columns: `Width`, `Height`, `Rate`, `Tags`, `Notes`, `Favourite` — the first row must name them, in any order
+- Width, Height, and Rate are required; the other columns may be left out or empty
 - Each valid row becomes a new sequence of yours
 - Press ++cmd+z++ once to undo the whole import (see [Keyboard Shortcuts](/user-guide/keyboard-shortcuts) for what else Undo covers)
+
+For example, this file imports three sequences — one tagged twice and marked as a favourite:
+
+```text title="my-sequences.csv"
+Width,Height,Rate,Tags,Notes,Favourite
+3840,2160,24p,Client; UHD,Hero plates,Yes
+1080,1920,29.97p,Social,,No
+2048,858,23.98p,,DCI Scope,
+```
+
+| Column | Accepts |
+|---|---|
+| `Width`, `Height` | Whole numbers, at least **11 × 1** |
+| `Rate` | One of the Default Rate values below — written `24p`, `24`, or `24 fps`; `23.976` is read as `23.98p` |
+| `Tags` | Several tags separated by `;` |
+| `Favourite` | `Yes` / `No`, `True` / `False`, `Y` / `N`, `1` / `0`, or empty (No) |
+
+!!! info "Info"
+    Header names ignore capital letters and accept `Favorite`, `Tag`, `Note`, `FPS`, and `Frame Rate`. Files saved with semicolons or tabs instead of commas (as some European spreadsheets do) are read too, and quoted cells may contain commas or line breaks.
 
 !!! info "Info"
     Imports are tagged `Imported yyMMdd-HHmm`. Imports in the same minute share that tag.
 
 !!! info "Info"
-    Only the rates listed under Default Rate are accepted. Rows that cannot be read are skipped and listed in the result.
+    Only the rates listed under Default Rate are accepted — interlaced rates such as `29.97i` are refused. Rows that cannot be read are skipped and listed in the result by their spreadsheet row number (the header is row 1).
 
 !!! info "Info"
     If the file itself cannot be read — for example a missing header or a file larger than 5 MB — nothing is imported.
 
 ### Export CSV
 
-Export every live sequence of yours to a CSV file. Built-in sequences and Recently Deleted are left out. Oldest sequences are listed first.
+Export every live sequence of yours to a CSV file, in the same columns that Import CSV reads. Built-in sequences and Recently Deleted are left out. Oldest sequences are listed first.
 
 !!! info "Info"
-    The suggested file name follows `Dream Sequence User Sequences Exported-yyyyMMdd-HHmmss.csv`.
+    **Export CSV…** is unavailable until you have at least one sequence of your own.
+
+!!! info "Info"
+    The suggested file name follows `Dream Sequence User Sequences Exported-yyyyMMdd-HHmmss.csv` — for example `Dream Sequence User Sequences Exported-20261208-143207.csv`.
 
 ### Open Preference Folder
 
@@ -86,7 +108,7 @@ Notifications Settings
 
 By <span class="md-badge">Default</span>, notifications are on.
 
-When enabled, a macOS banner appears after a successful [Send Sequence](/user-guide/send-sequence).
+When enabled, a macOS banner appears after a successful [Send to Final Cut Pro](/user-guide/send-sequence) from the main app.
 
 ### Open macOS Notification Settings
 

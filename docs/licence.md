@@ -1,8 +1,8 @@
 ---
-title: "License"
+title: "Licence"
 icon: octicons/law-24
 ---
-# Dream Sequence End User License Agreement
+# Dream Sequence End User Licence Agreement
 
 Copyright (c) 2027 The Acharya
 

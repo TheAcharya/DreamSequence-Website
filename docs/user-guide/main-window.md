@@ -35,7 +35,7 @@ Creating a New Tag
 
 - Press `+` beside Tags to create a tag.
 - Right-click a tag to **Rename…** or **Delete…**.
-- Drag one or more sequences onto a tag to apply it.
+- Drag a sequence onto a tag to apply it.
 - You can also add or remove tags while [editing a sequence](/user-guide/sequence-detail/#tags).
 
 !!! info "Info"
@@ -54,7 +54,9 @@ Creating a New Tag
 Aspect Ratio
 ///
 
-**Aspect Ratio** groups are built automatically from the sequences currently visible in your library. **Dream Sequence** derives each ratio from frame width and height — for example `1.78:1` or `2.39:1` — and lists them under **Aspect Ratio** in the sidebar.
+**Aspect Ratio** groups are built automatically from the sequences currently visible in your library. Each sequence is grouped by the picture it makes in Final Cut Pro — for example `1.78:1` or `2.39:1` — and the ratios are listed under **Aspect Ratio** in the sidebar.
+
+For most sequences that is simply width ÷ height. Formats with non-square pixels use the shape Final Cut Pro shows: Anamorphic, HDV `1440 × 1080`, and DVCPRO HD `1280 × 1080` sequences appear under `1.78:1`, and NTSC / PAL 4:3 sequences such as `720 × 480 @ 29.97i` DV appear under `1.33:1`.
 
 - Select a ratio to show only sequences that match it.
 - Groups appear and disappear as sequences enter or leave the library — there is nothing to create, rename, or delete.
@@ -70,7 +72,7 @@ The middle column shows the sequences for the current sidebar selection.
 - Press the ↑↓ control for **Sort By**, **Group By**, and **Order** — see [Sorting](#sorting).
 - Click a row to select it. ++cmd++-click adds or removes a row. ++shift++-click selects a range.
 - Use ++up++ / ++down++ to move the selection, and ++shift+up++ / ++shift+down++ to extend it. ++cmd+a++ selects every sequence in the current list.
-- Right-click a row for Edit, Duplicate, Favourite, or Delete — or Put Back / Delete Permanently… in Recently Deleted.
+- Right-click a row for **Edit**, **Duplicate**, **Add to Favourites**, or **Delete** — or **Put Back** / **Delete Permanently…** in Recently Deleted. With several rows selected, the menu acts on all of them, for example **Duplicate 3 Sequences**.
 
 !!! info "Info"
     Recently Deleted remembers its own sort order and can sort by Date Deleted.
@@ -103,22 +105,24 @@ Short codes narrow the search to one field:
 | Query | What you get |
 |---|---|
 | `1920 24p` | Sequences that mention both `1920` and `24p` |
-| `wd:1920` | Sequences whose width includes `1920` |
+| `wd:1920` | Sequences whose width contains `1920` |
 | `ht:1080 rt:24p` | Height `1080` and rate `24p` |
 | `tg:Film` | Sequences with a tag that includes `Film` |
 | `tg:Full HD` | Tag search across more than one word |
 | `tg:"Full HD"` | The same tag search, written in quotes |
-| `ar:1.78` | Sequences around 1.78:1 (16:9) |
+| `ar:1.78` | Sequences shown as `1.78:1` (16:9) |
+| `ar:2.39` | Scope-shaped sequences shown as `2.39:1` |
 | `rt:24p` | Sequences at 24p |
-| `rt:i` | Interlaced rates such as `25i` or `29.97i` |
+| `rt:i` | Interlaced rates — `25i` and `29.97i` |
 | `nt:plate` | Sequences whose notes mention `plate` |
+| `tg:Anamorphic rt:25i` | PAL Anamorphic sequences |
 | `tg:IMAX ar:1.78 rt:24p` | Must match all three |
 | `-tg:IMAX` | Hide sequences tagged with `IMAX` |
 | `1920 -60p` | Keep `1920`, leave out `60p` |
 | `"Hero plate"` | Match that exact phrase |
 
 !!! info "Info"
-    You can combine short codes in one search. Use quotes when a value has spaces. Search ignores capital letters.
+    You can combine short codes in one search. Use quotes when a value has spaces. Search ignores capital letters. `ar:` matches the ratio text shown in the app (`1.78:1`), not `16:9`, so search `tg:16:9` for the tag.
 
 ### Search Help
 

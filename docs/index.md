@@ -14,11 +14,11 @@ Dream Sequence is a Final Cut Pro sequence preset library you can organise and s
 /// caption
 ///
 
-The comprehensive sequence library application crafted for [Final Cut Pro](https://www.apple.com/final-cut-pro/). It serves as a native macOS frontend for browsing a built-in library, creating and organising your own sequences, and sending empty Custom projects with matching frame size and rate, powered by [OpenFCPXMLKit](https://github.com/TheAcharya/OpenFCPXMLKit), a free and open-source, experimental FCPXML engine.
+The comprehensive sequence library application crafted for [Final Cut Pro](https://www.apple.com/final-cut-pro/). It serves as a native macOS frontend for browsing a built-in library, creating and organising your own sequences, and sending empty projects with matching frame size, rate, and picture shape, powered by [OpenFCPXMLKit](https://github.com/TheAcharya/OpenFCPXMLKit), a free and open-source, experimental FCPXML engine.
 
 ## Core Features
 
-- Built-in library of over 150 industry and cinema-standard sequence presets.
+- Built-in library of 190 industry and cinema-standard sequence presets.
 - Over 60 predefined tags for organising formats at a glance.
 - Create, edit, favourite, tag, and manage your own sequences.
 - Send one or more sequences straight to Final Cut Pro.
@@ -60,7 +60,7 @@ Runs only on Apple silicon Macs
 
 ## Use Cases
 
-- Empty Custom projects ready for media at the right frame size and rate
+- Empty projects ready for media at the right frame size and rate — Custom, or Final Cut Pro’s own NTSC, PAL, 1080i, HDV, and DVCPRO HD formats
 - House sequence presets shared across shows and teams
 - Cinema and broadcast format scouting before you start
 - Multi-format Send to Final Cut Pro in one go

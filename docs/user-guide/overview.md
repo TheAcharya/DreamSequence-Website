@@ -4,7 +4,7 @@ icon: octicons/info-24
 ---
 # Overview
 
-**Dream Sequence** has been crafted with a focus on simplicity, so you can browse, organise, and send Final Cut Pro sequence presets with minimal interaction. A central aim is a clear path from a chosen preset to an empty Custom project in Final Cut Pro.
+**Dream Sequence** has been crafted with a focus on simplicity, so you can browse, organise, and send Final Cut Pro sequence presets with minimal interaction. A central aim is a clear path from a chosen preset to an empty project in Final Cut Pro.
 
 The application is designed to feel intuitive — clear enough to navigate without constantly consulting documentation.
 

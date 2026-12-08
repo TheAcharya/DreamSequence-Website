@@ -17,7 +17,7 @@ When one sequence is selected, the detail column shows:
 
 - The title, such as `2048 × 1080 @ 24p`
 - Width, height, rate, and aspect ratio
-- Format, when the sequence is a DV or Anamorphic variant
+- Format, when the sequence is a DV or Anamorphic variant — for example **DV Anamorphic**
 - Notes and tags, when present
 - An aspect-ratio diagram with Action Safe and Title Safe guides
 - A ShotOnWhat link when a matching film aspect ratio is available
@@ -84,15 +84,15 @@ Tags group sequences in the [sidebar](/user-guide/main-window/#sidebar) and appe
 
 While editing one of your sequences:
 
-1. Press **+** beside Tags to open the tag picker.
-2. Choose an existing tag, or type a name and create a new one.
-3. Remove a tag by pressing the chip’s close control.
+1. Press **Add tag** under Tags to open the tag picker.
+2. Choose an existing tag, or type a name and choose **Create “…”** — or **New Tag…** — to make a new one.
+3. Remove a tag by pressing the **×** on its chip.
 4. Press **Save** to keep the changes.
 
 !!! info "Info"
     Tag names can be up to 28 characters. New tags created here also appear under Tags in the sidebar.
 
-You can also drag one or more sequences onto a tag in the sidebar to apply it. Press `+` beside Tags to create a tag without opening Edit. Right-click a tag to **Rename…** or **Delete…**.
+You can also drag a sequence onto a tag in the sidebar to apply it. Press `+` beside Tags to create a tag without opening Edit. Right-click a tag to **Rename…** or **Delete…**.
 
 !!! info "Info"
     Built-in sequences can be tagged from the sidebar. Their frame size, rate, and notes still cannot be edited — use Edit only on sequences of your own.
@@ -109,7 +109,7 @@ Press ++cmd+d++, or choose Duplicate from the list or Edit menu.
 
 ## Favourite
 
-Press ++cmd+f++, or use the star / context menu, with one sequence selected.
+Press ++cmd+f++ (**Edit › Add to Favourites**), or right-click the row and choose **Add to Favourites**, with one sequence selected. Choose **Remove from Favourites** the same way to take the star off. A star appears beside favourite sequences in the list.
 
 Built-in and user sequences can both be favourited. Favourites appear under the Favourites row in the sidebar.
 

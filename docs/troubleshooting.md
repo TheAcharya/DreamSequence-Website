@@ -21,7 +21,7 @@ See also [Open Preference Folder](/user-guide/settings/#open-preference-folder).
 
 ## Send Failed — Final Cut Pro is not installed
 
-**Send Sequence** needs Final Cut Pro on this Mac. If it is missing, **Dream Sequence** shows **Send Failed** with the message `Final Cut Pro is not installed.`
+Send needs Final Cut Pro on this Mac. If **Dream Sequence** cannot find it when you Send — for example after Final Cut Pro was removed while **Dream Sequence** was open — it shows **Send Failed** with the message `Final Cut Pro is not installed.`
 
 Install Final Cut Pro (Lifetime / Perpetual, Creator Studio, or Trial), launch it once if prompted, then try Send again.
 
@@ -30,7 +30,7 @@ Install Final Cut Pro (Lifetime / Perpetual, Creator Studio, or Trial), launch i
 
 See also [Send Sequence](/user-guide/send-sequence).
 
-## Send Sequence is disabled or greyed out
+## Send to Final Cut Pro is disabled or greyed out
 
 Send stays disabled when:
 
@@ -39,10 +39,29 @@ Send stays disabled when:
 - You are editing a sequence
 - You are viewing **Recently Deleted**
 
-Select one or more sequences in a live list, finish or cancel any edit, and confirm Final Cut Pro is installed. Then press **Send Sequence** or ++option+cmd+s++.
+Select one or more sequences in a live list, finish or cancel any edit, and confirm Final Cut Pro is installed. Then press **Send to Final Cut Pro** or ++option+cmd+s++.
 
 !!! info "Info"
-    With several sequences selected, the button reads **Send N Sequences**.
+    Hold the pointer over the button to see why it is unavailable — for example `Save or cancel editing before sending.` With several sequences selected, the button reads **Send N to Final Cut Pro**.
+
+## Final Cut Pro asks which library to import into
+
+After Send, Final Cut Pro may show **Which library do you want to import … into?** This is Final Cut Pro’s own prompt for opening FCPXML, not an error.
+
+Choose the library for the new projects and press **Choose**. The new **Dream Sequence - yyMMdd-HHmmss** event appears in that library.
+
+!!! info "Info"
+    Press **Cancel** to import nothing. The sequences stay in **Dream Sequence**, so you can Send again.
+
+## The project in Final Cut Pro is not the shape I expected
+
+Open the project in Final Cut Pro, select it in the browser, and look at the Inspector, or click **Modify** to see its format.
+
+- Most sequences arrive as **Custom** projects with square pixels, so the picture is width ÷ height.
+- NTSC, PAL, 1080i, HDV, and DVCPRO HD sequences arrive as Final Cut Pro’s own format, with that format’s pixel shape — for example `1440 × 1080` shows as 16:9.
+- The aspect ratio shown in **Dream Sequence** is the picture you should get. If they differ, send the sequence again and keep the log (`Help` → `Open Logs`) when you contact support.
+
+See also [Formats](/user-guide/send-sequence/#formats).
 
 ## Invalid Frame Size when saving
 
@@ -134,7 +153,7 @@ See also [Workflow Extension](/user-guide/workflow-extension).
 
 1. Confirm **Dream Sequence** is installed in `/Applications`.
 2. Quit and reopen Final Cut Pro.
-3. Open Workflow Extensions again and look for **Dream Sequence**.
+3. Choose **Window › Extensions** and look for **Dream Sequence**.
 
 !!! info "Info"
     The Workflow Extension is embedded inside the app. Reinstalling **Dream Sequence** from the Mac App Store refreshes it.
@@ -164,7 +183,7 @@ Every word in the search field must match. Short codes only search one field.
 
 ## Favourites is empty
 
-Favourites only lists sequences you have starred. Select a sequence and press ++cmd+f++, or use the star in the list / detail.
+Favourites only lists sequences you have starred. Select a sequence and press ++cmd+f++ (**Edit › Add to Favourites**), or right-click it and choose **Add to Favourites**.
 
 !!! info "Info"
     Built-in and user sequences can both be favourited.
@@ -211,11 +230,11 @@ Discarding unsaved edits with Cancel / **Discard Changes?** does not use ++cmd+z
 !!! info "Info"
     The same alert is shown once for a given set of unreadable data. A successful backup is never overwritten; later backups get `-2`, `-3`, and so on in the same second.
 
-## My selection disappeared after changing sidebar or search
+## My selection changed after switching sidebar, search, or tab
 
-Changing sidebar, search, or Hide Default Sequences keeps selections that are still in the library. Rows hidden by the current filter are dropped from the selection.
+In the main app, switching the sidebar, searching, or sorting keeps your selection — even sequences the new list does not show — and the detail column keeps showing them. **Hide Default Sequences** drops only the built-in sequences it hides.
 
-Select the sequences again in the list you are viewing.
+In the [Workflow Extension](/user-guide/workflow-extension), changing tab or search keeps only the selected sequences still shown, so Send never includes a sequence you cannot see.
 
 !!! info "Info"
-    Send and Edit use the current selection. If the detail pane looks empty, check that at least one visible row is selected.
+    Send and Edit use the current selection, including sequences kept from an earlier list. Check the detail column, or the button title (**Send N to Final Cut Pro**), before you Send.

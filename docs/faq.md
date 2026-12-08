@@ -6,18 +6,24 @@ icon: octicons/question-24
 
 ## What does Dream Sequence do?
 
-**Dream Sequence** manages Final Cut Pro sequence presets on your Mac. You can browse a built-in library, create and organise your own sequences, and [send them to Final Cut Pro](/user-guide/send-sequence) to create empty Custom projects ready for your media.
+**Dream Sequence** manages Final Cut Pro sequence presets on your Mac. You can browse a built-in library, create and organise your own sequences, and [send them to Final Cut Pro](/user-guide/send-sequence) to create empty projects ready for your media.
 
 ## Do I need Final Cut Pro installed?
 
 No for browsing, creating, and editing sequences. Yes for Send.
 
 !!! info "Info"
-    Without Final Cut Pro, **Send Sequence** stays unavailable. The rest of the app continues to work.
+    Without Final Cut Pro, **Send to Final Cut Pro** stays unavailable. The rest of the app continues to work.
+
+## Which version of Final Cut Pro do I need?
+
+Send needs Final Cut Pro 12.0 or later — the Lifetime / Perpetual version, Creator Studio, or the trial. **Dream Sequence** writes FCPXML 1.14, the format introduced with Final Cut Pro 12.0.
 
 ## What does Send create in Final Cut Pro?
 
-Each selected sequence becomes an empty Custom project inside a new Final Cut Pro event named **Dream Sequence - yyMMdd-HHmmss**, with matching width, height, and frame rate, and an empty timeline. Every Send creates a fresh event.
+Each selected sequence becomes an empty project inside a new Final Cut Pro event named **Dream Sequence - yyMMdd-HHmmss**, with matching width, height, frame rate, and picture shape, and an empty timeline. Every Send creates a fresh event.
+
+Most sequences arrive as Custom projects. NTSC, PAL, 1080i, HDV, and DVCPRO HD sequences arrive as Final Cut Pro’s own format — for example `720 × 576 @ 25i` DV Anamorphic arrives as **PAL SD › 720x576 DV Anamorphic**. See [Formats](/user-guide/send-sequence/#formats).
 
 !!! info "Info"
     Send is powered by [OpenFCPXMLKit](https://github.com/TheAcharya/OpenFCPXMLKit), a free and open-source, experimental FCPXML engine.
@@ -26,7 +32,7 @@ See also [Send Sequence](/user-guide/send-sequence).
 
 ## Why is the timeline empty after Send?
 
-This is expected behaviour rather than a fault. **Dream Sequence** creates a blank Custom project so you can fill it yourself. There is no starter slate, titles, or media.
+This is expected behaviour rather than a fault. **Dream Sequence** creates a blank project so you can fill it yourself. There is no starter slate, titles, or media.
 
 For render codec, colour space, or audio settings, select the project in Final Cut Pro and click **Modify** in the Inspector.
 
@@ -36,6 +42,10 @@ Built-in sequences ship with the app. You can favourite them and add tags, but y
 
 !!! info "Info"
     Some built-in formats (interlaced, DV, or Anamorphic) are send-only. Duplicate is unavailable for those rows. Duplicate a sequence that allows it, or press **New Sequence**, when you need an editable copy.
+
+## Why does a sequence show a different aspect ratio from its width and height?
+
+Some broadcast formats use non-square pixels, so the picture is a different shape from the pixel grid. **Dream Sequence** shows the picture you get in Final Cut Pro: `720 × 480 @ 29.97i` DV shows **1.33:1** (4:3), Anamorphic formats and HDV `1440 × 1080` show **1.78:1** (16:9). Every other sequence uses square pixels, so its ratio is simply width ÷ height.
 
 ## What is the purpose of Import CSV and Export CSV?
 
@@ -62,7 +72,7 @@ See also [Workflow Extension](/user-guide/workflow-extension).
 When a sequence’s aspect ratio is close to a known cinema format, the detail view can show a ShotOnWhat link. It opens films that use a similar aspect ratio in your browser.
 
 !!! info "Info"
-    The App keeps a local catalog and does not contact ShotOnWhat. Portrait frames do not show a link. See [Disclaimers](/disclaimers/#shotonwhat) and [Privacy Policy](/privacy/#shotonwhat).
+    The App keeps a local catalogue and does not contact ShotOnWhat. Portrait frames do not show a link. See [Disclaimers](/disclaimers/#shotonwhat) and [Privacy Policy](/privacy/#shotonwhat).
 
 ## Is there a trial version of Dream Sequence?
 
@@ -78,7 +88,7 @@ Apple provides a mechanism for requesting refunds on App Store purchases. Please
 
 ## Does Dream Sequence support Intel-based Macs?
 
-No. **Dream Sequence** is built and optimised exclusively for Apple Silicon.
+No. **Dream Sequence** is built and optimised exclusively for Apple silicon.
 
 ## Why is Dream Sequence only available on the latest macOS versions?
 
@@ -86,7 +96,7 @@ No. **Dream Sequence** is built and optimised exclusively for Apple Silicon.
 
 As an independent developer, we have elected to support the current major release of macOS, so as to avoid the complexities and time-consuming nature of such workarounds. This is a matter of practicality and efficiency, and is in no way a reflection of any lack of effort or dedication on our part.
 
-## Was AI and LLMs used in the development of Dream Sequence?
+## Were AI and LLMs used in the development of Dream Sequence?
 
 Yes, though the extent varied across different parts of the application. The Send path relies on [OpenFCPXMLKit](https://github.com/TheAcharya/OpenFCPXMLKit), which was developed with substantial assistance from various large language models. The rest of the application was also developed with AI and LLM tools used alongside conventional review and testing.
 

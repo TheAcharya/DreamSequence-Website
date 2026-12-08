@@ -14,7 +14,7 @@ Dream Sequence's Workflow Extension
 ## Open the Extension
 
 1. Install **Dream Sequence**.
-2. In Final Cut Pro, open Workflow Extensions and choose **Dream Sequence**.
+2. In Final Cut Pro, choose **Window › Extensions › Dream Sequence**.
 3. Choose a tab and browse the list.
 
 !!! info "Info"
@@ -64,6 +64,8 @@ Press the ↑↓ control beside the search field for **Sort By**, **Group By**, 
 ## Browse and Select
 
 - Click, ++cmd++-click, and ++shift++-click work as they do in the main app.
+- Nothing is selected when the extension opens, so pick the sequences you want before Send.
+- The list is mouse-driven; the arrow keys and ++cmd+a++ selection belong to the main app.
 
 ## Refresh
 
@@ -71,7 +73,7 @@ Press **Refresh** after you create or edit sequences in the main app, so the ext
 
 ## Send to Final Cut Pro
 
-Press **Send to Final Cut Pro** (or **Send N to Final Cut Pro**) to create empty Custom projects from your selection, the same way as the main app, including a new **Dream Sequence - yyMMdd-HHmmss** event for each Send.
+Press **Send to Final Cut Pro** (or **Send N to Final Cut Pro**) to create empty projects from your selection, the same way as the main app — including the same [formats](/user-guide/send-sequence/#formats) and a new **Dream Sequence - yyMMdd-HHmmss** event for each Send.
 
 !!! info "Info"
     The extension does not show a notification banner after Send.

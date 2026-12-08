@@ -42,16 +42,17 @@ Send Sequence
 
 <br>
 
-1. With your sequences selected, press **Send Sequence** in the detail footer, or ++option+cmd+s++.
-2. **Dream Sequence** prepares empty Custom projects for the selection.
-3. Final Cut Pro opens them inside a new event named **Dream Sequence - yyMMdd-HHmmss**.
-4. If [Allow Notifications](/user-guide/settings/#notifications) is on, a macOS banner appears after a successful Send.
+1. With your sequences selected, press **Send to Final Cut Pro** in the detail footer, or ++option+cmd+s++.
+2. **Dream Sequence** prepares an empty project for each sequence.
+3. If Final Cut Pro asks which library to import into, choose one and press **Choose**.
+4. Final Cut Pro opens the projects inside a new event named **Dream Sequence - yyMMdd-HHmmss**.
+5. If [Allow Notifications](/user-guide/settings/#notifications) is on, a macOS banner appears after a successful Send.
 
 !!! info "Info"
-    With several sequences selected, the button reads **Send N Sequences**.
+    With several sequences selected, the button reads **Send N to Final Cut Pro**.
 
 !!! info "Info"
-    Each project matches the sequence’s width, height, and frame rate, with an empty timeline ready for your media. Every Send creates a fresh event.
+    Each project matches the sequence’s width, height, frame rate, and picture shape, with an empty timeline ready for your media. Most arrive as Custom projects; NTSC, PAL, 1080i, HDV, and DVCPRO HD sequences arrive as Final Cut Pro’s own format — see [Formats](/user-guide/send-sequence/#formats). Every Send creates a fresh event.
 
 ## After Send
 
@@ -64,4 +65,4 @@ Send Sequence
 
 ## Afterthoughts
 
-Send is meant to be a short path from a chosen preset to a blank Custom project. The sequence library holds the formats you care about; Final Cut Pro holds the edit. Once the empty project is open, the rest of the work — media, structure, delivery — stays where it belongs.
+Send is meant to be a short path from a chosen preset to a blank project. The sequence library holds the formats you care about; Final Cut Pro holds the edit. Once the empty project is open, the rest of the work — media, structure, delivery — stays where it belongs.
