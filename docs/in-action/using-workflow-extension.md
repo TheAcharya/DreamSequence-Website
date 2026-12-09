@@ -4,11 +4,11 @@ icon: octicons/video-24
 social:
   cards_layout: branded-image
   cards_layout_options:
-    background_image: docs/assets/content-banner-notion.png
+    background_image: docs/assets/content-banner-ds-fcp.png
 ---
 # Using Workflow Extension
 
-![](/assets/content-banner-notion.png)
+![](/assets/content-banner-ds-fcp.png)
 /// caption
 ///
 

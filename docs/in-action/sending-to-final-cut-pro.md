@@ -4,11 +4,11 @@ icon: octicons/video-24
 social:
   cards_layout: branded-image
   cards_layout_options:
-    background_image: docs/assets/content-banner-notion.png
+    background_image: docs/assets/content-banner-ds-fcp.png
 ---
 # Sending to Final Cut Pro
 
-![](/assets/content-banner-notion.png)
+![](/assets/content-banner-ds-fcp.png)
 /// caption
 ///
 
@@ -36,7 +36,7 @@ Send Sequence
   preload="auto"
   width="1920"
 >
-  <source src="/assets/ds-videojs-test.mp4" type="video/mp4">
+  <source src="/assets/ds-in-action-send-to-fcp.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 

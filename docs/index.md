@@ -29,6 +29,15 @@ The comprehensive sequence library application crafted for [Final Cut Pro](https
 - No hidden costs, no subscriptions, no in-app purchases.
 - Available on the Mac App Store.
 
+## Demo
+
+??? video "Sending to Final Cut Pro"
+
+    <video class="docs-videojs" controls playsinline preload="auto" width="1920">
+      <source src="/assets/ds-in-action-send-to-fcp.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+    </video>
+
 ## Screenshot
 
 ![Main Window](/assets/ds-main.png)
