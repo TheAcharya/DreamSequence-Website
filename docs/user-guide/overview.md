@@ -12,7 +12,7 @@ That said, this website is ready when you need it: answers to common questions, 
 
 ## Install
 
-![Dream Sequence's Mac App Store Page](/assets/ds-install.png)
+![](/assets/ds-install.png)
 /// caption
 Dream Sequence's Mac App Store Page
 ///

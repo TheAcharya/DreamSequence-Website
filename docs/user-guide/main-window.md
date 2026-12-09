@@ -4,7 +4,7 @@ icon: octicons/browser-24
 ---
 # Main Window
 
-![Main Window](/assets/ds-main.png)
+![](/assets/ds-main.png)
 /// caption
 Main Window
 ///
@@ -28,7 +28,7 @@ Below that sit **Tags** and **Aspect Ratio**.
 
 **Tags** are labels you create and apply to sequences. Selecting a tag in the sidebar shows every sequence that carries it.
 
-![Creating a New Tag](/assets/ds-main-02.png)
+![](/assets/ds-main-02.png)
 /// caption
 Creating a New Tag
 ///
@@ -49,7 +49,7 @@ Creating a New Tag
 
 ### Aspect Ratio
 
-![Aspect Ratio](/assets/ds-main-03.png)
+![](/assets/ds-main-03.png)
 /// caption
 Aspect Ratio
 ///
@@ -126,7 +126,7 @@ Short codes narrow the search to one field:
 
 ### Search Help
 
-![Search Help](/assets/ds-main-04.png)
+![](/assets/ds-main-04.png)
 /// caption
 Search Help
 ///
@@ -143,7 +143,7 @@ Press the **i** (info) button beside the search field to open the search help po
 
 ## Sorting
 
-![Sorting](/assets/ds-main-05.png)
+![](/assets/ds-main-05.png)
 /// caption
 Sorting
 ///

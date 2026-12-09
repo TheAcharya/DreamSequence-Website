@@ -4,7 +4,7 @@ icon: octicons/note-24
 ---
 # Sequence Detail
 
-![Sequence Detail](/assets/ds-main-detail.png)
+![](/assets/ds-main-detail.png)
 /// caption
 Sequence Detail
 ///
@@ -75,7 +75,7 @@ Add optional notes for the sequence. Notes appear in the detail viewer and can b
 
 ### Tags
 
-![Tags](/assets/ds-main-detail-02.png)
+![](/assets/ds-main-detail-02.png)
 /// caption
 Tags
 ///

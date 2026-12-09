@@ -4,7 +4,7 @@ icon: octicons/paper-airplane-24
 ---
 # Send Sequence
 
-![Send Sequence](/assets/ds-main.png)
+![](/assets/ds-main.png)
 /// caption
 Send Sequence
 ///

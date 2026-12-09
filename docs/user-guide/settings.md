@@ -4,7 +4,7 @@ icon: octicons/gear-24
 ---
 # Settings
 
-![General Settings](/assets/ds-general-settings.png)
+![](/assets/ds-general-settings.png)
 /// caption
 General Settings
 ///
@@ -39,7 +39,7 @@ New sequences always start at **1920 × 1080**.
 
 ## Database
 
-![Database Settings](/assets/ds-database-settings.png)
+![](/assets/ds-database-settings.png)
 /// caption
 Database Settings
 ///
@@ -99,7 +99,7 @@ Opens the Dream Sequence library folder in Finder, where your library file and l
 
 ## Notifications
 
-![Notifications Settings](/assets/ds-notifications-settings.png)
+![](/assets/ds-notifications-settings.png)
 /// caption
 Notifications Settings
 ///
