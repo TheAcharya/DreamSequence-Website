@@ -5,7 +5,7 @@ icon: octicons/people-24
 
 # Additional Credits
 
-Dream Sequence is also made possible because of the hard work of these amazing open-source projects and libraries. :heart:
+**Dream Sequence** is also made possible because of the hard work of these amazing open-source projects and libraries. :heart:
 
 | Library | Role |
 |---|---|
