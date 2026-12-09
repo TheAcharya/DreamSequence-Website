@@ -5,17 +5,19 @@ icon: octicons/rocket-24
 
 # Epilogue
 
-## What's happened, happened.
+## You mustn't be afraid to dream a little bigger, darling.
 
-![](assets/tenet_02.gif)
+![](assets/inception_02.gif)
 /// caption
-Neil goes back to the beginning.
+The spinning top keeps turning, leaving the next cut to the storyteller.
 ///
 
-A film begins long before the first take. For some of us, it begins as a stills timeline: storyboard stills created in various applications, assembled and locked in Final Cut Pro as a pre-cut of the scene while the set is still empty and the schedule is still only intention. That sequence is not a rough sketch of post-production; it is the shoot, decided early, held in order, waiting for the day the cameras finally match what was already pictured.
+Every edit begins with an empty timeline. Before a single clip is placed, the frame size, frame rate, and aspect ratio quietly define the space the story will inhabit. Yet across cinema, broadcast, and digital delivery, getting that architecture right still too often means hunting through reference charts and rebuilding the same custom settings by hand.
 
-That is my distinctive workflow as a storyteller. I built **Shot Data** to turn that intention into a Shot List Database: reviewed, shared, and carried into Notion by design. **Shot Data** emerges as a catalyst poised to democratise that shot-list workflow, rendering a clear visualisation of the scene, before it is shot, without hand-built catalogues.
+I built **Dream Sequence** to hold that architecture in one place: a curated library of industry and cinema-standard presets alongside your own custom sequences, organised, searchable, and ready to send straight to Final Cut Pro as empty projects whenever a new idea takes shape.
 
-I trust that **Shot Data** may serve as an invaluable companion throughout that pre-shoot journey. I'll see you at the beginning, friend.
+**Dream Sequence** emerges as a catalyst poised to democratise cinema and broadcast format libraries that were once scattered across studio spec sheets and hand-maintained templates, rendering a clean, repeatable setup available to every editor.
+
+I trust that **Dream Sequence** may serve as an invaluable companion as you build the worlds of your next projects.
 
 Vigneswaran Rajkumar
