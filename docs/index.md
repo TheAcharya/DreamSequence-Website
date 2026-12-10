@@ -18,16 +18,16 @@ The comprehensive sequence library application crafted for [Final Cut Pro](https
 
 ## Core Features
 
-- Built-in library of over 150 industry and cinema-standard sequence presets.
-- Over 60 predefined tags for organising formats at a glance.
-- Create, edit, favourite, tag, and manage your own sequences.
-- Send one or more sequences straight to Final Cut Pro.
-- Final Cut Pro Workflow Extension for browsing and Send without leaving the editor.
-- Import and export your sequences as CSV for spreadsheets or another Mac.
-- ShotOnWhat link when a sequence’s aspect ratio is close to a known cinema format.
-- Written in Apple Swift language and SwiftUI framework.
-- No hidden costs, no subscriptions, no in-app purchases.
-- Available on the Mac App Store.
+- Built-in library of over 150 industry and cinema-standard sequence presets
+- Over 60 predefined tags for organising formats at a glance
+- Create, edit, favourite, tag, and manage your own sequences
+- Send one or more sequences straight to Final Cut Pro
+- Workflow Extension for browsing and sending without leaving Final Cut Pro
+- Import and export your sequences as CSV for spreadsheets or another Mac
+- ShotOnWhat link when a sequence’s aspect ratio is close to a known cinema format
+- Written in Apple Swift language and SwiftUI framework
+- No hidden costs, no subscriptions, no in-app purchases
+- Available on the Mac App Store
 
 ## Demo
 
