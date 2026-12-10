@@ -41,7 +41,7 @@ Getting the sequence right up front also matters. As the Final Cut Pro User Guid
 
     *“Unless the timeline is completely empty, you can’t change the frame rate of an existing project.”*
 
-    **[Apple](https://support.apple.com/guide/final-cut-pro/welcome/mac)** — *Final Cut Pro User Guide for Mac*
+    **[Apple](https://support.apple.com/guide/final-cut-pro/ver1b946a4ff/mac)** — *Final Cut Pro User Guide for Mac*
 
 A small mismatch in frame size or frame rate is easy to overlook when typing settings manually, and costly to untangle once the edit is underway.
 
