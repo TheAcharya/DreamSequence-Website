@@ -14,7 +14,7 @@ Dream Sequence's Workflow Extension
 ## Open the Extension
 
 1. Install **Dream Sequence**.
-2. In Final Cut Pro, choose **Window › Extensions › Dream Sequence**.
+2. In Final Cut Pro, choose `Window` → `Extensions` → `Dream Sequence`.
 3. Choose a tab and browse the list.
 
 !!! info "Info"
@@ -38,7 +38,7 @@ Workflow Extension - Favourites
 Shows sequences you have starred in the main app.
 
 !!! info "Info"
-    Star sequences in **Dream Sequence**, then press **Refresh** in the extension to update Favourites.
+    Star sequences in **Dream Sequence**, then press `Refresh` in the extension to update Favourites.
 
 ### User
 
@@ -50,7 +50,7 @@ Workflow Extension - User
 Shows sequences you have created, duplicated, or imported.
 
 !!! info "Info"
-    Create or import sequences in the main app, then press **Refresh** in the extension to update User.
+    Create or import sequences in the main app, then press `Refresh` in the extension to update User.
 
 !!! info "Info"
     The extension does not include the Tags, Aspect Ratio, or Recently Deleted rows from the main-app sidebar.
@@ -59,14 +59,14 @@ Shows sequences you have created, duplicated, or imported.
 
 The extension uses the same search field behaviour as the main app. Type freely to match name, size, rate, aspect ratio, tags, and notes — every word you type must match. Short codes such as `nm:`, `wd:`, `ht:`, `tg:`, `ar:`, `nt:`, and `rt:` narrow the search to one field.
 
-Press the **i** (info) button beside the search field for the same [Search Help](/user-guide/main-window/#search-help) popover as the main app. See also [Main Window › Search](/user-guide/main-window/#search) for the full short-code table, examples, and tips (quotes, combining filters, and excluding matches with `-`).
+Press the `i` (info) button beside the search field for the same [Search Help](/user-guide/main-window/#search-help) popover as the main app. See also [Main Window › Search](/user-guide/main-window/#search) for the full short-code table, examples, and tips (quotes, combining filters, and excluding matches with `-`).
 
 !!! info "Info"
-    Search is limited to the active tab (**All Sequences**, **Favourites**, or **User**). Changing tab or search keeps only selections you can still see.
+    Search is limited to the active tab (`All Sequences`, `Favourites`, or `User`). Changing tab or search keeps only selections you can still see.
 
 ## Sorting
 
-Press the ↑↓ control beside the search field for **Sort By**, **Group By**, and **Order** — the same options as the main app. See also [Main Window › Sorting](/user-guide/main-window/#sorting) for the full list.
+Press the ↑↓ control beside the search field for `Sort By`, `Group By`, and `Order` — the same options as the main app. See also [Main Window › Sorting](/user-guide/main-window/#sorting) for the full list.
 
 !!! info "Info"
     The extension remembers its own Sort / Group / Order settings, separate from the main app. Date Deleted is not available here (Recently Deleted is main-app only).
@@ -79,11 +79,11 @@ Press the ↑↓ control beside the search field for **Sort By**, **Group By**, 
 
 ## Refresh
 
-Press **Refresh** after you create or edit sequences in the main app, so the extension shows the latest library.
+Press `Refresh` after you create or edit sequences in the main app, so the extension shows the latest library.
 
 ## Send to Final Cut Pro
 
-Press **Send to Final Cut Pro** (or **Send N to Final Cut Pro**) to create empty projects from your selection, the same way as the main app — including the same [formats](/user-guide/send-sequence/#formats) and a new **Dream Sequence - yyMMdd-HHmmss** event for each Send.
+Press `Send to Final Cut Pro` (or `Send N to Final Cut Pro`) to create empty projects from your selection, the same way as the main app — including the same [formats](/user-guide/send-sequence/#formats) and a new `Dream Sequence - yyMMdd-HHmmss` event for each Send.
 
 !!! info "Info"
     The extension does not show a notification banner after Send.
@@ -92,4 +92,4 @@ See also [Send Sequence](/user-guide/send-sequence).
 
 ## Open Dream Sequence
 
-Press **Open Dream Sequence** to launch the main app when you need to create, edit, or manage tags.
+Press `Open Dream Sequence` to launch the main app when you need to create, edit, or manage tags.

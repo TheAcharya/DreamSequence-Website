@@ -20,7 +20,7 @@ Dream Sequence's Workflow Extension
 ///
 
 1. Install **Dream Sequence**.
-2. Optionally favourite or create sequences in the [main app](/user-guide/main-window) so they appear under **Favourites** or **User**.
+2. Optionally favourite or create sequences in the [main app](/user-guide/main-window) so they appear under `Favourites` or `User`.
 3. Open Final Cut Pro.
 
 !!! info "Info"
@@ -28,8 +28,8 @@ Dream Sequence's Workflow Extension
 
 ## Open the Extension
 
-1. In Final Cut Pro, choose **Window › Extensions › Dream Sequence**.
-2. Choose a tab: **All Sequences**, **Favourites**, or **User**.
+1. In Final Cut Pro, choose `Window` → `Extensions` → `Dream Sequence`.
+2. Choose a tab: `All Sequences`, `Favourites`, or `User`.
 3. Browse, search, and select the sequences you need.
 
 !!! info "Info"
@@ -38,7 +38,7 @@ Dream Sequence's Workflow Extension
 ## Refresh After Changes
 
 1. In the main app, create, edit, favourite, or import sequences as needed.
-2. Return to the extension and press **Refresh**.
+2. Return to the extension and press `Refresh`.
 3. Confirm the list matches what you expect under the active tab.
 
 !!! info "Info"
@@ -47,16 +47,16 @@ Dream Sequence's Workflow Extension
 ## Send from Final Cut Pro
 
 1. Select one or more sequences in the extension.
-2. Press **Send to Final Cut Pro** (or **Send N to Final Cut Pro**).
-3. If Final Cut Pro asks which library to import into, choose one and press **Choose**.
-4. The empty projects open in a new **Dream Sequence - yyMMdd-HHmmss** event, the same way as a Send from the main app.
+2. Press `Send to Final Cut Pro` (or `Send N to Final Cut Pro`).
+3. If Final Cut Pro asks which library to import into, choose one and press `Choose`.
+4. The empty projects open in a new `Dream Sequence - yyMMdd-HHmmss` event, the same way as a Send from the main app.
 
 !!! info "Info"
     The extension does not show a notification banner after Send.
 
 ## When You Need the Main App
 
-Press **Open Dream Sequence** in the extension to launch the main app for creating sequences, editing details, managing tags, or CSV import / export.
+Press `Open Dream Sequence` in the extension to launch the main app for creating sequences, editing details, managing tags, or CSV import / export.
 
 !!! info "Info"
     See also [Workflow Extension](/user-guide/workflow-extension) for tabs, browse behaviour, and Send details.

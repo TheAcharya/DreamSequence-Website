@@ -21,7 +21,7 @@ See also [Settings › Open Preference Folder](/user-guide/settings/#open-prefer
 
 ## Send Failed — Final Cut Pro is not installed
 
-Send needs Final Cut Pro on this Mac. If **Dream Sequence** cannot find it when you Send — for example after Final Cut Pro was removed while **Dream Sequence** was open — it shows **Send Failed** with the message `Final Cut Pro is not installed.`
+Send needs Final Cut Pro on this Mac. If **Dream Sequence** cannot find it when you Send — for example after Final Cut Pro was removed while **Dream Sequence** was open — it shows `Send Failed` with the message `Final Cut Pro is not installed.`
 
 Install Final Cut Pro (Lifetime / Perpetual, Creator Studio, or Trial), launch it once if prompted, then try Send again.
 
@@ -37,27 +37,27 @@ Send stays disabled when:
 - Final Cut Pro is not installed
 - Nothing is selected
 - You are editing a sequence
-- You are viewing **Recently Deleted**
+- You are viewing `Recently Deleted`
 
-Select one or more sequences in a live list, finish or cancel any edit, and confirm Final Cut Pro is installed. Then press **Send to Final Cut Pro** or ++option+cmd+s++.
+Select one or more sequences in a live list, finish or cancel any edit, and confirm Final Cut Pro is installed. Then press `Send to Final Cut Pro` or ++option+cmd+s++.
 
 !!! info "Info"
-    Hold the pointer over the button to see why it is unavailable — for example `Save or cancel editing before sending.` With several sequences selected, the button reads **Send N to Final Cut Pro**.
+    Hold the pointer over the button to see why it is unavailable — for example `Save or cancel editing before sending.` With several sequences selected, the button reads `Send N to Final Cut Pro`.
 
 ## Final Cut Pro asks which library to import into
 
-After Send, Final Cut Pro may show **Which library do you want to import … into?** This is Final Cut Pro’s own prompt for opening FCPXML, not an error.
+After Send, Final Cut Pro may show `Which library do you want to import … into?` This is Final Cut Pro’s own prompt for opening FCPXML, not an error.
 
-Choose the library for the new projects and press **Choose**. The new **Dream Sequence - yyMMdd-HHmmss** event appears in that library.
+Choose the library for the new projects and press `Choose`. The new `Dream Sequence - yyMMdd-HHmmss` event appears in that library.
 
 !!! info "Info"
-    Press **Cancel** to import nothing. The sequences stay in **Dream Sequence**, so you can Send again.
+    Press `Cancel` to import nothing. The sequences stay in **Dream Sequence**, so you can Send again.
 
 ## The project in Final Cut Pro is not the shape I expected
 
-Open the project in Final Cut Pro, select it in the browser, and look at the Inspector, or click **Modify** to see its format.
+Open the project in Final Cut Pro, select it in the browser, and look at the Inspector, or click `Modify` to see its format.
 
-- Most sequences arrive as **Custom** projects with square pixels, so the picture is width ÷ height.
+- Most sequences arrive as `Custom` projects with square pixels, so the picture is width ÷ height.
 - NTSC, PAL, 1080i, HDV, and DVCPRO HD sequences arrive as Final Cut Pro’s own format, with that format’s pixel shape — for example `1440 × 1080` shows as 16:9.
 - The aspect ratio shown in **Dream Sequence** is the picture you should get. If they differ, send the sequence again and keep the log (`Help` → `Open Logs`) when you contact support.
 
@@ -65,9 +65,9 @@ See also [Send Sequence › Formats](/user-guide/send-sequence/#formats).
 
 ## Invalid Frame Size when saving
 
-Save is refused when width or height is empty, or below Final Cut Pro’s smallest Custom frame of **11 × 1**. An **Invalid Frame Size** alert appears and you stay in edit mode.
+Save is refused when width or height is empty, or below Final Cut Pro’s smallest Custom frame of `11 × 1`. An `Invalid Frame Size` alert appears and you stay in edit mode.
 
-Enter a valid width and height, then press **Save**, ++cmd+s++, or ++cmd+enter++.
+Enter a valid width and height, then press `Save`, ++cmd+s++, or ++cmd+enter++.
 
 !!! info "Info"
     Clearing a dimension field leaves it empty. Empty fields cannot be saved.
@@ -76,10 +76,10 @@ See also [Sequence Detail › Edit](/user-guide/sequence-detail/#edit).
 
 ## Discard Changes? appears when I leave an edit
 
-If you leave an edit with unsaved changes — Cancel, clicking another row, Edit on another row, or Duplicate — **Dream Sequence** asks **Discard Changes?**
+If you leave an edit with unsaved changes — Cancel, clicking another row, Edit on another row, or Duplicate — **Dream Sequence** asks `Discard Changes?`
 
-- **Discard** cancels the edit and continues with the action you started
-- **Keep Editing** returns you to the draft
+- `Discard` cancels the edit and continues with the action you started
+- `Keep Editing` returns you to the draft
 
 !!! info "Info"
     Clicking the row you are already editing does not ask to discard.
@@ -88,7 +88,7 @@ If you leave an edit with unsaved changes — Cancel, clicking another row, Edit
 
 Built-in sequences ship with the app. You can favourite them and add tags, but you cannot edit their frame size, rate, or notes, and you cannot delete them.
 
-To customise a frame size, [Duplicate](/user-guide/sequence-detail/#duplicate) a sequence that allows it, then edit the copy — or press **New Sequence**.
+To customise a frame size, [Duplicate](/user-guide/sequence-detail/#duplicate) a sequence that allows it, then edit the copy — or press `New Sequence`.
 
 !!! info "Info"
     Some built-in formats (interlaced, DV, or Anamorphic) are send-only. Duplicate is unavailable for those rows.
@@ -97,17 +97,17 @@ To customise a frame size, [Duplicate](/user-guide/sequence-detail/#duplicate) a
 
 When several sequences are selected, Duplicate copies only those that allow it. Locked built-in formats are skipped.
 
-Select a progressive Custom-style sequence, or create a new one with **New Sequence**.
+Select a progressive Custom-style sequence, or create a new one with `New Sequence`.
 
 ## Couldn’t Import CSV / rows were skipped
 
-Settings › Database › **Import CSV** reports the outcome in an alert.
+`Settings` → `Database` → `Import CSV` reports the outcome in an alert.
 
 - File problems (missing header, unreadable text, file larger than 5 MB, and similar) import nothing
 - Individual rows that fail validation are skipped and listed in the result
 - The first few skipped rows appear in the alert; the full list is written to the log
 
-Check that Width, Height, and Rate are present, that sizes are at least **11 × 1**, and that Rate is one of the rates listed under [Default Rate](/user-guide/settings/#general).
+Check that Width, Height, and Rate are present, that sizes are at least `11 × 1`, and that Rate is one of the rates listed under [Default Rate](/user-guide/settings/#general).
 
 !!! info "Info"
     Valid rows become new sequences tagged `Imported yyMMdd-HHmm`. Press ++cmd+z++ once to undo the whole import.
@@ -116,7 +116,7 @@ See also [Settings › Import CSV](/user-guide/settings/#import-csv).
 
 ## Couldn’t Export CSV / Export is disabled
 
-**Export CSV** is disabled when you have no live user sequences to export. Built-in sequences and Recently Deleted are never included.
+`Export CSV` is disabled when you have no live user sequences to export. Built-in sequences and Recently Deleted are never included.
 
 Create or import at least one sequence of your own, then try again.
 
@@ -127,10 +127,10 @@ See also [Settings › Export CSV](/user-guide/settings/#export-csv).
 
 ## An Error alert appears when the library loads or saves
 
-If the library cannot be read or written, **Dream Sequence** shows an **Error** alert with the message from the failure.
+If the library cannot be read or written, **Dream Sequence** shows an `Error` alert with the message from the failure.
 
-1. Press **OK** on the alert.
-2. Open [Settings › Database](/user-guide/settings/#database) → **Open Preference Folder** and confirm the library folder is reachable.
+1. Press `OK` on the alert.
+2. Open [Settings › Database](/user-guide/settings/#database) → `Open Preference Folder` and confirm the library folder is reachable.
 3. Open the logs (`Help` → `Open Logs`) and keep `dreamsequence_log.txt` if you contact support.
 
 !!! info "Info"
@@ -141,8 +141,8 @@ If the library cannot be read or written, **Dream Sequence** shows an **Error** 
 The extension is a read-only browser of the same library as the main app.
 
 1. Create, edit, or favourite sequences in **Dream Sequence**.
-2. In the extension, press **Refresh**.
-3. Check the tab — **All Sequences**, **Favourites**, or **User**.
+2. In the extension, press `Refresh`.
+3. Check the tab — `All Sequences`, `Favourites`, or `User`.
 
 !!! info "Info"
     Favourites and User only show sequences that already exist in the shared library. Star or create them in the main app first.
@@ -153,22 +153,22 @@ See also [Workflow Extension](/user-guide/workflow-extension).
 
 1. Confirm **Dream Sequence** is installed in `/Applications`.
 2. Quit and reopen Final Cut Pro.
-3. Choose **Window › Extensions** and look for **Dream Sequence**.
+3. Choose `Window` → `Extensions` and look for **Dream Sequence**.
 
 !!! info "Info"
     The Workflow Extension is embedded inside the app. Reinstalling **Dream Sequence** from the Mac App Store refreshes it.
 
 ## Notifications do not appear after Send
 
-1. Open Settings › [Notifications](/user-guide/settings/#notifications) and confirm **Allow Notifications** is on.
-2. Press **Open macOS Notification Settings** and allow banners for **Dream Sequence**.
-3. Send again from the main app.
+Under `Settings` → `Notifications`:
+
+1. Confirm `Allow Notifications` is on.
+2. Press `Open macOS Notification Settings` and allow notifications for **Dream Sequence**.
+3. Remember that **Dream Sequence** may only appear in Notification Settings after the first authorisation prompt.
+4. Send again from the main app.
 
 !!! info "Info"
     The [Workflow Extension](/user-guide/workflow-extension) never shows a notification banner after Send. That is expected.
-
-!!! info "Info"
-    **Dream Sequence** only appears in macOS Notification Settings after the first authorisation prompt.
 
 ## Search returns no results
 
@@ -183,22 +183,22 @@ Every word in the search field must match. Short codes only search one field.
 
 ## Favourites is empty
 
-Favourites only lists sequences you have starred. Select a sequence and press ++cmd+f++ (**Edit › Add to Favourites**), or right-click it and choose **Add to Favourites**.
+Favourites only lists sequences you have starred. Select a sequence and press ++cmd+f++ (`Edit` → `Add to Favourites`), or right-click it and choose `Add to Favourites`.
 
 !!! info "Info"
     Built-in and user sequences can both be favourited.
 
 ## I cannot find built-in sequences
 
-If **View › Hide Default Sequences** (++cmd+shift+h++) is on, built-in sequences are hidden from live lists.
+If `View` → `Hide Default Sequences` (++cmd+shift+h++) is on, built-in sequences are hidden from live lists.
 
-Turn **Hide Default Sequences** off, or switch the sidebar to **All Sequences**.
+Turn `Hide Default Sequences` off, or switch the sidebar to `All Sequences`.
 
 ## Recently Deleted does not show a sequence I deleted
 
-Delete moves only **your** sequences to Recently Deleted. Built-in sequences cannot be deleted.
+Delete moves only your sequences to Recently Deleted. Built-in sequences cannot be deleted.
 
-If you emptied Recently Deleted or used **Delete Permanently…**, those sequences cannot be restored.
+If you emptied Recently Deleted or used `Delete Permanently…`, those sequences cannot be restored.
 
 !!! info "Info"
     In a live list, Delete (++cmd+backspace++) asks for no confirmation. Press ++cmd+z++ immediately to put the sequences back.
@@ -212,9 +212,9 @@ See also [Sequence Detail › Recently Deleted](/user-guide/sequence-detail/#rec
 - After Delete, Undo puts the sequences back
 - After Import CSV, Undo removes that import
 - Abandoning an unsaved [New Sequence](/user-guide/sequence-detail/#new-sequence) draft leaves nothing to undo
-- **Delete Permanently…** and **Empty** clear undo history
+- `Delete Permanently…` and `Empty` clear undo history
 
-Discarding unsaved edits with Cancel / **Discard Changes?** does not use ++cmd+z++. That only throws away the in-progress edit.
+Discarding unsaved edits with Cancel / `Discard Changes?` does not use ++cmd+z++. That only throws away the in-progress edit.
 
 !!! info "Info"
     ++cmd+backspace++ is disabled while the search field is focused, so the keystroke keeps its text meaning in the field.
@@ -224,7 +224,7 @@ Discarding unsaved edits with Cancel / **Discard Changes?** does not use ++cmd+z
 **Dream Sequence** keeps a copy of your library file in the preference folder when it cannot fully read the file (for example after data from a newer version).
 
 1. Read the alert message.
-2. Open [Settings › Database](/user-guide/settings/#database) and press **Open Preference Folder** to find the `database-backup-…` copy.
+2. Open [Settings › Database](/user-guide/settings/#database) and press `Open Preference Folder` to find the `database-backup-…` copy.
 3. If the library stayed empty or some sequences are missing, restore from that backup only if you know you need it, or contact [support](https://tech.theacharya.co).
 
 !!! info "Info"
@@ -232,9 +232,9 @@ Discarding unsaved edits with Cancel / **Discard Changes?** does not use ++cmd+z
 
 ## My selection changed after switching sidebar, search, or tab
 
-In the main app, switching the sidebar, searching, or sorting keeps your selection — even sequences the new list does not show — and the detail column keeps showing them. **Hide Default Sequences** drops only the built-in sequences it hides.
+In the main app, switching the sidebar, searching, or sorting keeps your selection — even sequences the new list does not show — and the detail column keeps showing them. `Hide Default Sequences` drops only the built-in sequences it hides.
 
 In the [Workflow Extension](/user-guide/workflow-extension), changing tab or search keeps only the selected sequences still shown, so Send never includes a sequence you cannot see.
 
 !!! info "Info"
-    Send and Edit use the current selection, including sequences kept from an earlier list. Check the detail column, or the button title (**Send N to Final Cut Pro**), before you Send.
+    Send and Edit use the current selection, including sequences kept from an earlier list. Check the detail column, or the button title (`Send N to Final Cut Pro`), before you Send.

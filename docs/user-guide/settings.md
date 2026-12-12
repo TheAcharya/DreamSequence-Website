@@ -9,7 +9,7 @@ icon: octicons/gear-24
 General Settings
 ///
 
-**Dream Sequence** Settings has three tabs: **General**, **Database**, and **Notifications**. Each tab includes a `?` help button.
+**Dream Sequence** Settings has three tabs: `General`, `Database`, and `Notifications`. Each tab includes a `?` help button.
 
 ## General
 
@@ -29,7 +29,7 @@ Select the rate used when you create a [New Sequence](/user-guide/sequence-detai
 - `100p`
 - `120p`
 
-New sequences always start at **1920 × 1080**.
+New sequences always start at `1920 × 1080`.
 
 !!! info "Info"
     This list matches Final Cut Pro’s progressive Custom rates. Interlaced rates appear only on certain built-in formats.
@@ -66,7 +66,7 @@ Width,Height,Rate,Tags,Notes,Favourite
 
 | Column | Accepts |
 |---|---|
-| `Width`, `Height` | Whole numbers, at least **11 × 1** |
+| `Width`, `Height` | Whole numbers, at least `11 × 1` |
 | `Rate` | One of the Default Rate values below — written `24p`, `24`, or `24 fps`; `23.976` is read as `23.98p` |
 | `Tags` | Several tags separated by `;` |
 | `Favourite` | `Yes` / `No`, `True` / `False`, `Y` / `N`, `1` / `0`, or empty (No) |
@@ -88,7 +88,7 @@ Width,Height,Rate,Tags,Notes,Favourite
 Export every live sequence of yours to a CSV file, in the same columns that Import CSV reads. Built-in sequences and Recently Deleted are left out. Oldest sequences are listed first.
 
 !!! info "Info"
-    **Export CSV…** is unavailable until you have at least one sequence of your own.
+    `Export CSV…` is unavailable until you have at least one sequence of your own.
 
 !!! info "Info"
     The suggested file name follows `Dream Sequence User Sequences Exported-yyyyMMdd-HHmmss.csv` — for example `Dream Sequence User Sequences Exported-20261208-143207.csv`.
@@ -117,7 +117,7 @@ When enabled, a macOS banner appears after a successful [Send to Final Cut Pro](
 macOS Notification Settings
 ///
 
-Select Open macOS Notification Settings to manage banners for **Dream Sequence** in System Settings.
+Select the `Open macOS Notification Settings` button to open macOS Notification Settings. Navigate to **Dream Sequence** to manage notification settings.
 
 !!! info "Info"
     If macOS has blocked notifications, turn them on for **Dream Sequence** in System Settings. **Dream Sequence** appears there after you allow notifications the first time.

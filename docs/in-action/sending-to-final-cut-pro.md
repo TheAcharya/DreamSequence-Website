@@ -42,22 +42,22 @@ Send Sequence
 
 <br>
 
-1. With your sequences selected, press **Send to Final Cut Pro** in the detail footer, or ++option+cmd+s++.
+1. With your sequences selected, press `Send to Final Cut Pro` in the detail footer, or ++option+cmd+s++.
 2. **Dream Sequence** prepares an empty project for each sequence.
-3. If Final Cut Pro asks which library to import into, choose one and press **Choose**.
-4. Final Cut Pro opens the projects inside a new event named **Dream Sequence - yyMMdd-HHmmss**.
+3. If Final Cut Pro asks which library to import into, choose one and press `Choose`.
+4. Final Cut Pro opens the projects inside a new event named `Dream Sequence - yyMMdd-HHmmss`.
 5. If [Allow Notifications](/user-guide/settings/#notifications) is on, a macOS banner appears after a successful Send.
 
 !!! info "Info"
-    With several sequences selected, the button reads **Send N to Final Cut Pro**.
+    With several sequences selected, the button reads `Send N to Final Cut Pro`.
 
 !!! info "Info"
     Each project matches the sequence’s width, height, frame rate, and picture shape, with an empty timeline ready for your media. Most arrive as Custom projects; NTSC, PAL, 1080i, HDV, and DVCPRO HD sequences arrive as Final Cut Pro’s own format — see also [Send Sequence › Formats](/user-guide/send-sequence/#formats). Every Send creates a fresh event.
 
 ## After Send
 
-1. In Final Cut Pro, open the new project in that **Dream Sequence - yyMMdd-HHmmss** event.
-2. For render codec, colour space, or audio settings, select the project and click **Modify** in the Inspector.
+1. In Final Cut Pro, open the new project in that `Dream Sequence - yyMMdd-HHmmss` event.
+2. For render codec, colour space, or audio settings, select the project and click `Modify` in the Inspector.
 3. Add your media and start editing.
 
 !!! info "Info"

@@ -9,7 +9,7 @@ icon: octicons/browser-24
 Main Window
 ///
 
-**Dream Sequence** opens in three columns: **Sidebar**, **List**, and **Detail**. The window stays dark.
+**Dream Sequence** opens in three columns: `Sidebar`, `List`, and `Detail`. The window stays dark.
 
 ## Sidebar
 
@@ -17,16 +17,16 @@ The sidebar pins four rows at the top:
 
 | Row | Shows |
 |---|---|
-| **All Sequences** | Every visible sequence |
-| **Favourites** | Sequences you have starred |
-| **User** | Your own sequences only |
-| **Recently Deleted** | Sequences you have deleted |
+| `All Sequences` | Every visible sequence |
+| `Favourites` | Sequences you have starred |
+| `User` | Your own sequences only |
+| `Recently Deleted` | Sequences you have deleted |
 
-Below that sit **Tags** and **Aspect Ratio**.
+Below that sit `Tags` and `Aspect Ratio`.
 
 ### Tags
 
-**Tags** are labels you create and apply to sequences. Selecting a tag in the sidebar shows every sequence that carries it.
+`Tags` are labels you create and apply to sequences. Selecting a tag in the sidebar shows every sequence that carries it.
 
 ![](/assets/ds-main-02.png)
 /// caption
@@ -34,7 +34,7 @@ Creating a New Tag
 ///
 
 - Press `+` beside Tags to create a tag.
-- Right-click a tag to **Rename…** or **Delete…**.
+- Right-click a tag to `Rename…` or `Delete…`.
 - Drag a sequence onto a tag to apply it.
 - You can also add or remove tags while [editing a sequence](/user-guide/sequence-detail/#tags).
 
@@ -54,7 +54,7 @@ Creating a New Tag
 Aspect Ratio
 ///
 
-**Aspect Ratio** groups are built automatically from the sequences currently visible in your library. Each sequence is grouped by the picture it makes in Final Cut Pro — for example `1.78:1` or `2.39:1` — and the ratios are listed under **Aspect Ratio** in the sidebar.
+`Aspect Ratio` groups are built automatically from the sequences currently visible in your library. Each sequence is grouped by the picture it makes in Final Cut Pro — for example `1.78:1` or `2.39:1` — and the ratios are listed under `Aspect Ratio` in the sidebar.
 
 For most sequences that is simply width ÷ height. Formats with non-square pixels use the shape Final Cut Pro shows: Anamorphic, HDV `1440 × 1080`, and DVCPRO HD `1280 × 1080` sequences appear under `1.78:1`, and NTSC / PAL 4:3 sequences such as `720 × 480 @ 29.97i` DV appear under `1.33:1`.
 
@@ -69,10 +69,10 @@ For most sequences that is simply width ÷ height. Formats with non-square pixel
 The middle column shows the sequences for the current sidebar selection.
 
 - Use the search field at the top to narrow the list. Short codes are covered under [Search](#search).
-- Press the ↑↓ control for **Sort By**, **Group By**, and **Order** — see also [Sorting](#sorting).
+- Press the ↑↓ control for `Sort By`, `Group By`, and `Order` — see also [Sorting](#sorting).
 - Click a row to select it. ++cmd++-click adds or removes a row. ++shift++-click selects a range.
 - Use ++up++ / ++down++ to move the selection, and ++shift+up++ / ++shift+down++ to extend it. ++cmd+a++ selects every sequence in the current list.
-- Right-click a row for **Edit**, **Duplicate**, **Add to Favourites**, or **Delete** — or **Put Back** / **Delete Permanently…** in Recently Deleted. With several rows selected, the menu acts on all of them, for example **Duplicate 3 Sequences**.
+- Right-click a row for `Edit`, `Duplicate`, `Add to Favourites`, or `Delete` — or `Put Back` / `Delete Permanently…` in Recently Deleted. With several rows selected, the menu acts on all of them, for example `Duplicate 3 Sequences`.
 
 !!! info "Info"
     Recently Deleted remembers its own sort order and can sort by Date Deleted.
@@ -131,7 +131,7 @@ Short codes narrow the search to one field:
 Search Help
 ///
 
-Press the **i** (info) button beside the search field to open the search help popover. It stays open while you browse and covers:
+Press the `i` (info) button beside the search field to open the search help popover. It stays open while you browse and covers:
 
 - Free text matching
 - The short-code table
@@ -152,16 +152,16 @@ Press the ↑↓ control beside the search field to open the sort popover. It us
 
 | Control | Options |
 |---|---|
-| **Sort By** | Name, Width, Height, Resolution, Rate, Aspect Ratio, Last Edited, Date Created |
-| **Group By** | None, Width, Aspect Ratio, Rate, Orientation, Type |
-| **Order** | Ascending or Descending |
+| `Sort By` | Name, Width, Height, Resolution, Rate, Aspect Ratio, Last Edited, Date Created |
+| `Group By` | None, Width, Aspect Ratio, Rate, Orientation, Type |
+| `Order` | Ascending or Descending |
 
 !!! info "Info"
     Rate sorts by real frames per second, with progressive rates before interlaced. Aspect Ratio uses the display ratio shown in the app.
 
 !!! info "Info"
-    Recently Deleted keeps its own Sort / Group / Order settings and can also sort by **Date Deleted**.
+    Recently Deleted keeps its own Sort / Group / Order settings and can also sort by `Date Deleted`.
 
 ## Hide Default Sequences
 
-Choose **View › Hide Default Sequences** (++cmd+shift+h++) to hide the built-in library from the list. Your own sequences and Recently Deleted stay available.
+Choose `View` → `Hide Default Sequences` (++cmd+shift+h++) to hide the built-in library from the list. Your own sequences and Recently Deleted stay available.

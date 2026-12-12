@@ -13,7 +13,7 @@ icon: octicons/question-24
 No for browsing, creating, and editing sequences. Yes for Send.
 
 !!! info "Info"
-    Without Final Cut Pro, **Send to Final Cut Pro** stays unavailable. The rest of the app continues to work.
+    Without Final Cut Pro, `Send to Final Cut Pro` stays unavailable. The rest of the app continues to work.
 
 ## Which version of Final Cut Pro do I need?
 
@@ -21,9 +21,9 @@ Send needs Final Cut Pro 12.0 or later — the Lifetime / Perpetual version, Cre
 
 ## What does Send create in Final Cut Pro?
 
-Each selected sequence becomes an empty project inside a new Final Cut Pro event named **Dream Sequence - yyMMdd-HHmmss**, with matching width, height, frame rate, and picture shape, and an empty timeline. Every Send creates a fresh event.
+Each selected sequence becomes an empty project inside a new Final Cut Pro event named `Dream Sequence - yyMMdd-HHmmss`, with matching width, height, frame rate, and picture shape, and an empty timeline. Every Send creates a fresh event.
 
-Most sequences arrive as Custom projects. NTSC, PAL, 1080i, HDV, and DVCPRO HD sequences arrive as Final Cut Pro’s own format — for example `720 × 576 @ 25i` DV Anamorphic arrives as **PAL SD › 720x576 DV Anamorphic**. See also [Send Sequence › Formats](/user-guide/send-sequence/#formats).
+Most sequences arrive as Custom projects. NTSC, PAL, 1080i, HDV, and DVCPRO HD sequences arrive as Final Cut Pro’s own format — for example `720 × 576 @ 25i` DV Anamorphic arrives as `PAL SD` → `720x576 DV Anamorphic`. See also [Send Sequence › Formats](/user-guide/send-sequence/#formats).
 
 !!! info "Info"
     Send is powered by [OpenFCPXMLKit](https://github.com/TheAcharya/OpenFCPXMLKit), a free and open-source, experimental FCPXML engine.
@@ -34,22 +34,22 @@ See also [Send Sequence](/user-guide/send-sequence).
 
 This is expected behaviour rather than a fault. **Dream Sequence** creates a blank project so you can fill it yourself. There is no starter slate, titles, or media.
 
-For render codec, colour space, or audio settings, select the project in Final Cut Pro and click **Modify** in the Inspector.
+For render codec, colour space, or audio settings, select the project in Final Cut Pro and click `Modify` in the Inspector.
 
 ## Why can I not edit or delete some sequences?
 
 Built-in sequences ship with the app. You can favourite them and add tags, but you cannot edit their frame size, rate, or notes, and you cannot delete them.
 
 !!! info "Info"
-    Some built-in formats (interlaced, DV, or Anamorphic) are send-only. Duplicate is unavailable for those rows. Duplicate a sequence that allows it, or press **New Sequence**, when you need an editable copy.
+    Some built-in formats (interlaced, DV, or Anamorphic) are send-only. Duplicate is unavailable for those rows. Duplicate a sequence that allows it, or press `New Sequence`, when you need an editable copy.
 
 ## Why does a sequence show a different aspect ratio from its width and height?
 
-Some broadcast formats use non-square pixels, so the picture is a different shape from the pixel grid. **Dream Sequence** shows the picture you get in Final Cut Pro: `720 × 480 @ 29.97i` DV shows **1.33:1** (4:3), Anamorphic formats and HDV `1440 × 1080` show **1.78:1** (16:9). Every other sequence uses square pixels, so its ratio is simply width ÷ height.
+Some broadcast formats use non-square pixels, so the picture is a different shape from the pixel grid. **Dream Sequence** shows the picture you get in Final Cut Pro: `720 × 480 @ 29.97i` DV shows `1.33:1` (4:3), Anamorphic formats and HDV `1440 × 1080` show `1.78:1` (16:9). Every other sequence uses square pixels, so its ratio is simply width ÷ height.
 
 ## What is the purpose of Import CSV and Export CSV?
 
-[Import CSV](/user-guide/settings/#import-csv) and [Export CSV](/user-guide/settings/#export-csv) move **your** sequences between **Dream Sequence** and a spreadsheet or another Mac.
+[Import CSV](/user-guide/settings/#import-csv) and [Export CSV](/user-guide/settings/#export-csv) move your sequences between **Dream Sequence** and a spreadsheet or another Mac.
 
 !!! info "Info"
     Built-in sequences and Recently Deleted are never included in an export. Import creates new user sequences with fresh identities and an `Imported yyMMdd-HHmm` tag.
@@ -60,10 +60,10 @@ Yes. The exported `.csv` file follows a standard comma-separated format, so it o
 
 ## Does Dream Sequence include a Workflow Extension?
 
-Yes. **Dream Sequence** ships a Final Cut Pro Workflow Extension for browsing **All Sequences**, **Favourites**, and **User**, then sending selections to Final Cut Pro.
+Yes. **Dream Sequence** ships a Final Cut Pro Workflow Extension for browsing `All Sequences`, `Favourites`, and `User`, then sending selections to Final Cut Pro.
 
 !!! info "Info"
-    Create, Edit, Delete, and CSV import / export stay in the main app. Press **Refresh** in the extension after you change the library.
+    Create, Edit, Delete, and CSV import / export stay in the main app. Press `Refresh` in the extension after you change the library.
 
 See also [Workflow Extension](/user-guide/workflow-extension).
 
