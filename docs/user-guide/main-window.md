@@ -69,7 +69,7 @@ For most sequences that is simply width ÷ height. Formats with non-square pixel
 The middle column shows the sequences for the current sidebar selection.
 
 - Use the search field at the top to narrow the list. Short codes are covered under [Search](#search).
-- Press the ↑↓ control for **Sort By**, **Group By**, and **Order** — see [Sorting](#sorting).
+- Press the ↑↓ control for **Sort By**, **Group By**, and **Order** — see also [Sorting](#sorting).
 - Click a row to select it. ++cmd++-click adds or removes a row. ++shift++-click selects a range.
 - Use ++up++ / ++down++ to move the selection, and ++shift+up++ / ++shift+down++ to extend it. ++cmd+a++ selects every sequence in the current list.
 - Right-click a row for **Edit**, **Duplicate**, **Add to Favourites**, or **Delete** — or **Put Back** / **Delete Permanently…** in Recently Deleted. With several rows selected, the menu acts on all of them, for example **Duplicate 3 Sequences**.

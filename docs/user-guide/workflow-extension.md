@@ -59,14 +59,14 @@ Shows sequences you have created, duplicated, or imported.
 
 The extension uses the same search field behaviour as the main app. Type freely to match name, size, rate, aspect ratio, tags, and notes — every word you type must match. Short codes such as `nm:`, `wd:`, `ht:`, `tg:`, `ar:`, `nt:`, and `rt:` narrow the search to one field.
 
-Press the **i** (info) button beside the search field for the same [Search Help](/user-guide/main-window/#search-help) popover as the main app. See [Search](/user-guide/main-window/#search) for the full short-code table, examples, and tips (quotes, combining filters, and excluding matches with `-`).
+Press the **i** (info) button beside the search field for the same [Search Help](/user-guide/main-window/#search-help) popover as the main app. See also [Main Window › Search](/user-guide/main-window/#search) for the full short-code table, examples, and tips (quotes, combining filters, and excluding matches with `-`).
 
 !!! info "Info"
     Search is limited to the active tab (**All Sequences**, **Favourites**, or **User**). Changing tab or search keeps only selections you can still see.
 
 ## Sorting
 
-Press the ↑↓ control beside the search field for **Sort By**, **Group By**, and **Order** — the same options as the main app. See [Sorting](/user-guide/main-window/#sorting) for the full list.
+Press the ↑↓ control beside the search field for **Sort By**, **Group By**, and **Order** — the same options as the main app. See also [Main Window › Sorting](/user-guide/main-window/#sorting) for the full list.
 
 !!! info "Info"
     The extension remembers its own Sort / Group / Order settings, separate from the main app. Date Deleted is not available here (Recently Deleted is main-app only).

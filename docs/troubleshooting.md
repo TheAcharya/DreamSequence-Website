@@ -17,7 +17,7 @@ This opens the Logs folder in Finder. Application activity is written to `dreams
 !!! info "Info"
     Both files live in the Dream Sequence library folder. Share them only if you are comfortable doing so when requesting support — they may include sequence names from your machine.
 
-See also [Open Preference Folder](/user-guide/settings/#open-preference-folder).
+See also [Settings › Open Preference Folder](/user-guide/settings/#open-preference-folder).
 
 ## Send Failed — Final Cut Pro is not installed
 
@@ -61,7 +61,7 @@ Open the project in Final Cut Pro, select it in the browser, and look at the Ins
 - NTSC, PAL, 1080i, HDV, and DVCPRO HD sequences arrive as Final Cut Pro’s own format, with that format’s pixel shape — for example `1440 × 1080` shows as 16:9.
 - The aspect ratio shown in **Dream Sequence** is the picture you should get. If they differ, send the sequence again and keep the log (`Help` → `Open Logs`) when you contact support.
 
-See also [Formats](/user-guide/send-sequence/#formats).
+See also [Send Sequence › Formats](/user-guide/send-sequence/#formats).
 
 ## Invalid Frame Size when saving
 
@@ -72,7 +72,7 @@ Enter a valid width and height, then press **Save**, ++cmd+s++, or ++cmd+enter++
 !!! info "Info"
     Clearing a dimension field leaves it empty. Empty fields cannot be saved.
 
-See also [Edit](/user-guide/sequence-detail/#edit).
+See also [Sequence Detail › Edit](/user-guide/sequence-detail/#edit).
 
 ## Discard Changes? appears when I leave an edit
 
@@ -112,7 +112,7 @@ Check that Width, Height, and Rate are present, that sizes are at least **11 × 
 !!! info "Info"
     Valid rows become new sequences tagged `Imported yyMMdd-HHmm`. Press ++cmd+z++ once to undo the whole import.
 
-See also [Import CSV](/user-guide/settings/#import-csv).
+See also [Settings › Import CSV](/user-guide/settings/#import-csv).
 
 ## Couldn’t Export CSV / Export is disabled
 
@@ -123,7 +123,7 @@ Create or import at least one sequence of your own, then try again.
 !!! info "Info"
     If export fails after you choose a location, read the alert message and open the logs (`Help` → `Open Logs`) if you need more detail.
 
-See also [Export CSV](/user-guide/settings/#export-csv).
+See also [Settings › Export CSV](/user-guide/settings/#export-csv).
 
 ## An Error alert appears when the library loads or saves
 
@@ -203,7 +203,7 @@ If you emptied Recently Deleted or used **Delete Permanently…**, those sequenc
 !!! info "Info"
     In a live list, Delete (++cmd+backspace++) asks for no confirmation. Press ++cmd+z++ immediately to put the sequences back.
 
-See also [Recently Deleted](/user-guide/sequence-detail/#recently-deleted).
+See also [Sequence Detail › Recently Deleted](/user-guide/sequence-detail/#recently-deleted).
 
 ## Undo does not undo what I expected
 

@@ -53,7 +53,7 @@ Import your own sequences from a CSV file.
 - Columns: `Width`, `Height`, `Rate`, `Tags`, `Notes`, `Favourite` — the first row must name them, in any order
 - Width, Height, and Rate are required; the other columns may be left out or empty
 - Each valid row becomes a new sequence of yours
-- Press ++cmd+z++ once to undo the whole import (see [Keyboard Shortcuts](/user-guide/keyboard-shortcuts) for what else Undo covers)
+- Press ++cmd+z++ once to undo the whole import (see also [Keyboard Shortcuts](/user-guide/keyboard-shortcuts) for what else Undo covers)
 
 For example, this file imports three sequences — one tagged twice and marked as a favourite:
 

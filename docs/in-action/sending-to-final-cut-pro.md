@@ -52,7 +52,7 @@ Send Sequence
     With several sequences selected, the button reads **Send N to Final Cut Pro**.
 
 !!! info "Info"
-    Each project matches the sequence’s width, height, frame rate, and picture shape, with an empty timeline ready for your media. Most arrive as Custom projects; NTSC, PAL, 1080i, HDV, and DVCPRO HD sequences arrive as Final Cut Pro’s own format — see [Formats](/user-guide/send-sequence/#formats). Every Send creates a fresh event.
+    Each project matches the sequence’s width, height, frame rate, and picture shape, with an empty timeline ready for your media. Most arrive as Custom projects; NTSC, PAL, 1080i, HDV, and DVCPRO HD sequences arrive as Final Cut Pro’s own format — see also [Send Sequence › Formats](/user-guide/send-sequence/#formats). Every Send creates a fresh event.
 
 ## After Send
 

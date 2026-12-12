@@ -23,7 +23,7 @@ Send needs Final Cut Pro 12.0 or later — the Lifetime / Perpetual version, Cre
 
 Each selected sequence becomes an empty project inside a new Final Cut Pro event named **Dream Sequence - yyMMdd-HHmmss**, with matching width, height, frame rate, and picture shape, and an empty timeline. Every Send creates a fresh event.
 
-Most sequences arrive as Custom projects. NTSC, PAL, 1080i, HDV, and DVCPRO HD sequences arrive as Final Cut Pro’s own format — for example `720 × 576 @ 25i` DV Anamorphic arrives as **PAL SD › 720x576 DV Anamorphic**. See [Formats](/user-guide/send-sequence/#formats).
+Most sequences arrive as Custom projects. NTSC, PAL, 1080i, HDV, and DVCPRO HD sequences arrive as Final Cut Pro’s own format — for example `720 × 576 @ 25i` DV Anamorphic arrives as **PAL SD › 720x576 DV Anamorphic**. See also [Send Sequence › Formats](/user-guide/send-sequence/#formats).
 
 !!! info "Info"
     Send is powered by [OpenFCPXMLKit](https://github.com/TheAcharya/OpenFCPXMLKit), a free and open-source, experimental FCPXML engine.
@@ -72,7 +72,7 @@ See also [Workflow Extension](/user-guide/workflow-extension).
 When a sequence’s aspect ratio is close to a known cinema format, the detail view can show a ShotOnWhat link. It opens films that use a similar aspect ratio in your browser.
 
 !!! info "Info"
-    The App keeps a local catalogue and does not contact ShotOnWhat. Portrait frames do not show a link. See [Disclaimers](/disclaimers/#shotonwhat) and [Privacy Policy](/privacy/#shotonwhat).
+    The App keeps a local catalogue and does not contact ShotOnWhat. Portrait frames do not show a link. See also [Disclaimers](/disclaimers/#shotonwhat) and [Privacy Policy](/privacy/#shotonwhat).
 
 ## Is there a trial version of Dream Sequence?
 
