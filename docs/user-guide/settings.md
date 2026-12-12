@@ -117,7 +117,7 @@ When enabled, a macOS banner appears after a successful [Send to Final Cut Pro](
 macOS Notification Settings
 ///
 
-Select **Open macOS Notification Settings** to manage banners for **Dream Sequence** in System Settings.
+Select Open macOS Notification Settings to manage banners for **Dream Sequence** in System Settings.
 
 !!! info "Info"
     If macOS has blocked notifications, turn them on for **Dream Sequence** in System Settings. **Dream Sequence** appears there after you allow notifications the first time.
