@@ -45,10 +45,10 @@ Creating a New Tag
     Built-in sequences can be favourited and tagged. Their frame size, rate, and notes cannot be edited, and they cannot be deleted.
 
 !!! info "Info"
-    Renaming a tag updates it everywhere it appears. Renaming it to the name of another tag merges the two into one. Deleting a tag removes the label from sequences; the sequences themselves stay in the library.
+    Renaming a tag updates it everywhere it appears. Deleting a tag removes the label from sequences; the sequences themselves stay in the library.
 
 !!! info "Info"
-    Tag names ignore capital letters: applying `client` when a tag `Client` already exists uses `Client`, so the sidebar never shows the same tag twice.
+    Each tag name can be used once, whatever the capitals — `Client`, `CLIENT` and `client` are the same tag. If you create or rename a tag to a name that already exists, Dream Sequence tells you and lets you choose another name. To change only the capitals of a tag — `client` to `Client` — rename it; the new spelling appears everywhere the tag is used. Dragging a sequence onto a tag always uses the tag's own spelling.
 
 ### Aspect Ratio
 

@@ -90,7 +90,7 @@ While editing one of your sequences:
 4. Press `Save` to keep the changes.
 
 !!! info "Info"
-    Tag names can be up to 28 characters. New tags created here also appear under Tags in the sidebar. Typing the name of a tag that already exists, in any capitals, uses that tag instead of making a new one.
+    Tag names can be up to 28 characters. New tags created here also appear under Tags in the sidebar. If you type the name of a tag that already exists, in any capitals — `client` when `Client` exists — Dream Sequence tells you and offers to use the existing tag instead.
 
 You can also drag a sequence onto a tag in the sidebar to apply it. Press `+` beside Tags to create a tag without opening Edit. Right-click a tag to `Rename…` or `Delete…`.
 
