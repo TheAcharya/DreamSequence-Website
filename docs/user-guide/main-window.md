@@ -45,7 +45,10 @@ Creating a New Tag
     Built-in sequences can be favourited and tagged. Their frame size, rate, and notes cannot be edited, and they cannot be deleted.
 
 !!! info "Info"
-    Renaming a tag updates it everywhere it appears. Deleting a tag removes the label from sequences; the sequences themselves stay in the library.
+    Renaming a tag updates it everywhere it appears. Renaming it to the name of another tag merges the two into one. Deleting a tag removes the label from sequences; the sequences themselves stay in the library.
+
+!!! info "Info"
+    Tag names ignore capital letters: applying `client` when a tag `Client` already exists uses `Client`, so the sidebar never shows the same tag twice.
 
 ### Aspect Ratio
 
