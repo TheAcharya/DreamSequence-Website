@@ -15,6 +15,19 @@ No for browsing, creating, and editing sequences. Yes for Send.
 !!! info "Info"
     Without Final Cut Pro, `Send to Final Cut Pro` stays unavailable. The rest of the app continues to work.
 
+## I have two editions of Final Cut Pro. Which one does Send use?
+
+If you have both Final Cut Pro and Final Cut Pro Creator Studio installed, **Dream Sequence** sends to the one you are working in, so there is nothing to set. From the Workflow Extension, Send always goes to the Final Cut Pro you opened it in.
+
+| When you click `Send to Final Cut Pro` in the app | Send opens |
+|------|------|
+| One edition is open | That edition |
+| Both are open | The one you used last |
+| Neither is open | Your Mac's default app for Final Cut Pro XML files |
+| Neither is open, and the default app is not Final Cut Pro | Final Cut Pro, then Final Cut Pro Creator Studio, then the trial |
+
+To choose which edition opens when neither is running, select any `.fcpxml` file in Finder, choose `File` → `Get Info`, pick the edition under `Open with`, and click `Change All`.
+
 ## Which version of Final Cut Pro do I need?
 
 Send needs Final Cut Pro 12.0 or later — the Lifetime / Perpetual version, Creator Studio, or the trial. **Dream Sequence** writes FCPXML 1.14, the format introduced with Final Cut Pro 12.0.
