@@ -29,7 +29,7 @@ Each selected sequence becomes an empty project inside a new Final Cut Pro event
 
 ```mermaid
 flowchart LR
-    Pick["Two selected sequences"] -->|"Send to Final Cut Pro"| Event["New event<br/>Dream Sequence - 261208-143207"]
+    Pick["Two selected<br/>sequences"] -->|"Send"| Event["New event<br/>Dream Sequence -<br/>261208-143207"]
     Event --> First["Empty project<br/>1920 x 1080 @ 24p"]
     Event --> Second["Empty project<br/>3840 x 2160 @ 25p"]
 ```

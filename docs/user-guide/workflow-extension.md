@@ -23,16 +23,16 @@ Dream Sequence's Workflow Extension
 ```mermaid
 flowchart LR
     subgraph App["Dream Sequence"]
-        Manage["Create · Edit · Delete<br/>Favourites · Tags · CSV"]
+        Manage["Create · Edit<br/>Favourites · Tags"]
     end
-    Library[("Your sequence library")]
+    Library[("Sequence<br/>library")]
     subgraph Host["Final Cut Pro"]
-        Extension["Workflow Extension<br/>browse · search · sort"]
+        Extension["Workflow<br/>Extension"]
     end
     Manage -->|"saves"| Library
     Library -->|"Refresh"| Extension
-    Extension -->|"Send to Final Cut Pro"| Event["New event in this Final Cut Pro"]
-    Extension -->|"Open Dream Sequence"| Manage
+    Extension -->|"Send"| Event["New event in<br/>this Final Cut Pro"]
+    Extension -->|"Open app"| Manage
 ```
 
 ## Tabs
