@@ -20,6 +20,21 @@ Dream Sequence's Workflow Extension
 !!! info "Info"
     Create, Edit, Delete, and CSV import / export stay in the main app.
 
+```mermaid
+flowchart LR
+    subgraph App["Dream Sequence"]
+        Manage["Create · Edit · Delete<br/>Favourites · Tags · CSV"]
+    end
+    Library[("Your sequence library")]
+    subgraph Host["Final Cut Pro"]
+        Extension["Workflow Extension<br/>browse · search · sort"]
+    end
+    Manage -->|"saves"| Library
+    Library -->|"Refresh"| Extension
+    Extension -->|"Send to Final Cut Pro"| Event["New event in this Final Cut Pro"]
+    Extension -->|"Open Dream Sequence"| Manage
+```
+
 ## Tabs
 
 The extension has three tabs across the top of the list.

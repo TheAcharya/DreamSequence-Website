@@ -27,6 +27,13 @@ Press `Send to Final Cut Pro` in the detail footer, or choose `File` → `Send t
 
 Each selected sequence becomes an empty project inside a new Final Cut Pro event named `Dream Sequence - yyMMdd-HHmmss` (your Mac’s local time) — for example `Dream Sequence - 261208-143207` for a Send at 14:32:07 on 8 December 2026.
 
+```mermaid
+flowchart LR
+    Pick["Two selected sequences"] -->|"Send to Final Cut Pro"| Event["New event<br/>Dream Sequence - 261208-143207"]
+    Event --> First["Empty project<br/>1920 x 1080 @ 24p"]
+    Event --> Second["Empty project<br/>3840 x 2160 @ 25p"]
+```
+
 - Matching width, height, and frame rate
 - The same picture shape that **Dream Sequence** shows
 - An empty timeline ready for your media
