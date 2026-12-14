@@ -47,6 +47,6 @@ A small mismatch in frame size or frame rate is easy to overlook when typing set
 
 ## The Missing Piece
 
-Final Cut Pro is capable of editing in virtually any custom resolution and frame rate—it simply lacks a fast, searchable library for the formats editors actually work in. Setting up a project should not require memorising pixel dimensions, hunting through nested pop-up menus, or rebuilding the same custom settings from scratch.
+Final Cut Pro is capable of editing in virtually any custom resolution and frame rate—it simply lacks a fast, searchable library for the formats users actually work in. Setting up a project should not require memorising pixel dimensions, hunting through nested pop-up menus, or rebuilding the same custom settings from scratch.
 
 **Is it conceivable to craft an application that gathers industry and cinema-standard sequence formats into a searchable library, ready to send straight to Final Cut Pro as empty projects?**
