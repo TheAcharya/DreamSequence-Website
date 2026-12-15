@@ -138,6 +138,21 @@ Short codes narrow the search to one field:
 | `nt:` | Notes | `nt:hero` |
 | `rt:` | Rate | `rt:24p` |
 
+### Free Text or Short Code
+
+Free text looks in every field. A short code looks in one field only, so it leaves out matches from the others:
+
+| Query | What you get |
+|---|---|
+| `720` | Sequences with `720` in the width, the height, or a tag |
+| `ht:720` | Only sequences with `720` in the height |
+| `tg:720` | Only sequences with `720` in a tag, such as `720p` |
+| `70` | Tags such as `70mm`, and also sizes that contain `70` |
+| `tg:70` | Only tags such as `70mm` and `Ultra Panavision 70` |
+
+!!! info "Info"
+    Sometimes both give the same result. In the built-in library `DCI` appears only in tags, so `dci` and `tg:dci` find the same sequences. If you write `DCI` in the notes of one of your own sequences, `dci` finds it too, but `tg:dci` does not.
+
 ### Examples
 
 | Query | What you get |
