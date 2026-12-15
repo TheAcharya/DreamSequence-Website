@@ -188,11 +188,11 @@ Sorting
 
 Press the ↑↓ control above the list to open the sort popover. It stays open while you choose.
 
-| Control | Options | Starts as |
-|---|---|---|
-| `Sort By` | Name, Width, Height, Resolution, Rate, Aspect Ratio, Last Edited, Date Created | Name |
-| `Group By` | None, Width, Aspect Ratio, Rate, Orientation, Type | Width |
-| `Order` | Ascending or Descending | Ascending |
+| Control | Options |
+|---|---|
+| `Sort By` | Name <span class="md-badge">Default</span>, Width, Height, Resolution, Rate, Aspect Ratio, Last Edited, Date Created |
+| `Group By` | None, Width <span class="md-badge">Default</span>, Aspect Ratio, Rate, Orientation, Type |
+| `Order` | Ascending <span class="md-badge">Default</span> or Descending |
 
 - Resolution sorts by the total number of pixels.
 - Rate sorts by real frames per second, with progressive rates before interlaced.
@@ -200,11 +200,11 @@ Press the ↑↓ control above the list to open the sort popover. It stays open 
 - Orientation groups sequences as Landscape, Square, and Portrait. Type groups them as Built-in and User.
 
 !!! info "Info"
-    Recently Deleted keeps its own settings and can also sort by `Date Deleted`. It starts with the latest deletion first and no groups.
+    Recently Deleted keeps its own settings and can also sort by `Date Deleted` <span class="md-badge">Default</span>, latest first, with no groups.
 
 ## Hide Default Sequences
 
-Choose `View` → `Hide Default Sequences` (++cmd+shift+h++) to hide the built-in library from the list. Your own sequences and Recently Deleted stay available. Choose it again to bring the built-in library back.
+Off <span class="md-badge">Default</span>. Choose `View` → `Hide Default Sequences` (++cmd+shift+h++) to hide the built-in library from the list. Your own sequences and Recently Deleted stay available. Choose it again to bring the built-in library back.
 
 ## Footer
 

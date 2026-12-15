@@ -123,7 +123,9 @@ Notifications Settings
 
 ### Allow Notifications
 
-On <span class="md-badge">Default</span>. When on, a macOS banner appears after a successful [Send to Final Cut Pro](/user-guide/send-sequence) from the main app. The [Workflow Extension](/user-guide/workflow-extension) never shows one.
+By <span class="md-badge">Default</span>, notifications are on.
+
+When enabled, a macOS banner appears after a successful [Send to Final Cut Pro](/user-guide/send-sequence) from the main app. The [Workflow Extension](/user-guide/workflow-extension) never shows one.
 
 ### Open macOS Notification Settings
 
