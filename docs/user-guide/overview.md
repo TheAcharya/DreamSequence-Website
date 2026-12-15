@@ -19,18 +19,18 @@ Dream Sequence's Mac App Store Page
 
 1. Download **Dream Sequence** from the [Mac App Store](https://tech.theacharya.co).
 2. Launch **Dream Sequence**.
-3. Browse the built-in sequences, or create your first [user sequence](/user-guide/sequence-detail/#new-sequence).
+3. Browse the built-in sequences in the [main window](/user-guide/main-window), or create your first [user sequence](/user-guide/sequence-detail/#new-sequence).
 4. Select one or more sequences and [send them to Final Cut Pro](/user-guide/send-sequence).
 5. Start using **Dream Sequence** and have fun!
 
 !!! info "Info"
-    You can browse without Final Cut Pro installed. Send becomes available once Final Cut Pro is on your Mac.
+    You can browse, create, and organise sequences without Final Cut Pro installed. Send becomes available once Final Cut Pro is on your Mac.
 
 ## Uninstall
 
 As **Dream Sequence** is distributed through the Mac App Store, you can uninstall it the same way as any other Mac App Store application. Simply locate **Dream Sequence** in your `Applications` folder, then drag its icon to the Trash, or right-click the icon and select Move to Trash.
 
-Should you wish to remove any residual application data, caches, or preference files that may remain afterwards, you may find a third-party uninstaller helpful. Two well-regarded options are [Pearcleaner](https://github.com/alienator88/Pearcleaner), a free and open-source uninstaller, and [AppCleaner](https://freemacsoft.net/appcleaner/), a free, long-established utility. Either of these can scan for and remove any leftover files associated with Dream Sequence beyond the standard uninstall process.
+Should you wish to remove any residual application data, caches, or preference files that may remain afterwards, you may find a third-party uninstaller helpful. Two well-regarded options are [Pearcleaner](https://github.com/alienator88/Pearcleaner), a free and open-source uninstaller, and [AppCleaner](https://freemacsoft.net/appcleaner/), a free, long-established utility. Either of these can scan for and remove any leftover files associated with **Dream Sequence** beyond the standard uninstall process.
 
 !!! info "Info"
     Your sequences, favourites, tags, and Recently Deleted are kept in the Dream Sequence library folder. Open it from [Settings › Database](/user-guide/settings/#database) if you want to back up or clear that data yourself.

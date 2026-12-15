@@ -10,7 +10,13 @@ icon: octicons/question-24
 
 ## Do I need Final Cut Pro installed?
 
-No for browsing, creating, and editing sequences. Yes for Send.
+| Task | Needs Final Cut Pro? |
+|------|----------------------|
+| Browse, search, and sort sequences | No |
+| Create, edit, duplicate, tag, and favourite | No |
+| Import and export CSV | No |
+| Send to Final Cut Pro | Yes |
+| Use the Workflow Extension | Yes |
 
 !!! info "Info"
     Without Final Cut Pro, `Send to Final Cut Pro` stays unavailable. The rest of the app continues to work.
@@ -51,10 +57,24 @@ For render codec, colour space, or audio settings, select the project in Final C
 
 ## Why can I not edit or delete some sequences?
 
-Built-in sequences ship with the app. You can favourite them and add tags, but you cannot edit their frame size, rate, or notes, and you cannot delete them.
+Built-in sequences ship with the app. You can favourite them and add tags, but you cannot edit their frame size, rate, or notes, and you cannot delete them. To customise one, [duplicate](/user-guide/sequence-detail/#duplicate) it and edit the copy.
 
 !!! info "Info"
-    Some built-in formats (interlaced, DV, or Anamorphic) are send-only. Duplicate is unavailable for those rows. Duplicate a sequence that allows it, or press `New Sequence`, when you need an editable copy.
+    Built-in interlaced, DV, and Anamorphic sequences are send-only, so they cannot be duplicated. To hide every built-in sequence, choose `View` → `Hide Default Sequences`.
+
+## Can I get a built-in sequence at another frame rate?
+
+Yes. Most built-in sequences are 24p. Select one, press ++cmd+d++ to duplicate it, then ++cmd+e++ to edit the copy and choose another [rate](/user-guide/sequence-detail/#rate).
+
+If you often work at another rate, set it as the [Default Rate](/user-guide/settings/#default-rate) for new sequences.
+
+## Can I rename a sequence?
+
+No. A sequence is named after its width, height, and rate, such as `1920 × 1080 @ 24p`, so the name always matches what Send creates. Use [notes](/user-guide/sequence-detail/#notes) and [tags](/user-guide/sequence-detail/#tags) to say what it is for. Once sent, you can rename the project in Final Cut Pro.
+
+## Can I create an interlaced sequence?
+
+No. New sequences are progressive, like Final Cut Pro’s own Custom projects. Use the built-in `25i` and `29.97i` sequences instead; search `rt:i` to list them.
 
 ## Why does a sequence show a different aspect ratio from its width and height?
 
@@ -65,7 +85,16 @@ Some broadcast formats use non-square pixels, so the picture is a different shap
 [Import CSV](/user-guide/settings/#import-csv) and [Export CSV](/user-guide/settings/#export-csv) move your sequences between **Dream Sequence** and a spreadsheet or another Mac.
 
 !!! info "Info"
-    Built-in sequences and Recently Deleted are never included in an export. Import creates new user sequences with fresh identities and an `Imported yyMMdd-HHmm` tag.
+    Built-in sequences and Recently Deleted are never included in an export. Import always adds new sequences, tagged `Imported yyMMdd-HHmm`; it does not update the ones you have.
+
+## How do I back up my sequences?
+
+Open `Settings` → `Database` and choose either way:
+
+- `Export CSV…` saves your own sequences, with their tags, notes, and favourites.
+- `Open Preference Folder` shows the library folder. Quit **Dream Sequence** and copy the folder to keep everything, including favourites and tags on built-in sequences.
+
+See also [Settings › Database](/user-guide/settings/#database).
 
 ## Is the exported CSV compatible with spreadsheet applications like Apple Numbers?
 
@@ -73,7 +102,7 @@ Yes. The exported `.csv` file follows a standard comma-separated format, so it o
 
 ## Does Dream Sequence include a Workflow Extension?
 
-Yes. **Dream Sequence** ships a Final Cut Pro Workflow Extension for browsing `All Sequences`, `Favourites`, and `User`, then sending selections to Final Cut Pro.
+Yes. **Dream Sequence** includes a Final Cut Pro Workflow Extension for browsing `All Sequences`, `Favourites`, and `User`, then sending selections to Final Cut Pro.
 
 !!! info "Info"
     Create, Edit, Delete, and CSV import / export stay in the main app. Press `Refresh` in the extension after you change the library.
@@ -85,7 +114,7 @@ See also [Workflow Extension](/user-guide/workflow-extension).
 When a sequence’s aspect ratio is close to a known cinema format, the detail view can show a ShotOnWhat link. It opens films that use a similar aspect ratio in your browser.
 
 !!! info "Info"
-    The App keeps a local catalogue and does not contact ShotOnWhat. Portrait frames do not show a link. See also [Disclaimers](/disclaimers/#shotonwhat) and [Privacy Policy](/privacy/#shotonwhat).
+    **Dream Sequence** keeps a local catalogue and does not contact ShotOnWhat. Portrait frames do not show a link. See also [Disclaimers](/disclaimers/#shotonwhat) and [Privacy Policy](/privacy/#shotonwhat).
 
 ## Is there a trial version of Dream Sequence?
 

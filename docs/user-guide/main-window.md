@@ -9,7 +9,15 @@ icon: octicons/browser-24
 Main Window
 ///
 
-**Dream Sequence** opens in three columns: `Sidebar`, `List`, and `Detail`. The window stays dark.
+**Dream Sequence** opens as a single dark window in three columns:
+
+| Column | What it is for |
+|---|---|
+| [Sidebar](#sidebar) | Choose which sequences to show — all, favourites, your own, a tag, or an aspect ratio |
+| [List](#list) | Search, sort, and select sequences |
+| [Detail](/user-guide/sequence-detail) | View or edit the selected sequence |
+
+The [footer](#footer) under the detail column holds New Sequence, Edit, and Send. The window remembers its size and position between launches.
 
 ## Sidebar
 
@@ -20,7 +28,7 @@ The sidebar pins four rows at the top:
 | `All Sequences` | Every visible sequence |
 | `Favourites` | Sequences you have starred |
 | `User` | Your own sequences only |
-| `Recently Deleted` | Sequences you have deleted |
+| `Recently Deleted` | Sequences you have deleted, with a count — see [Recently Deleted](/user-guide/sequence-detail/#recently-deleted) |
 
 Below that sit `Tags` and `Aspect Ratio`.
 
@@ -34,21 +42,22 @@ Creating a New Tag
 ///
 
 - Press `+` beside Tags to create a tag.
-- Right-click a tag to `Rename…` or `Delete…`.
 - Drag a sequence onto a tag to apply it.
+- Right-click a tag to `Rename…` or `Delete…`.
 - You can also add or remove tags while [editing a sequence](/user-guide/sequence-detail/#tags).
 
-!!! info "Info"
-    Tag names can be up to 28 characters.
+| Rule | Detail |
+|---|---|
+| Length | Up to 28 characters |
+| One name, one tag | `Client`, `CLIENT`, and `client` are the same tag. If a name is already in use, **Dream Sequence** tells you and lets you choose another |
+| Rename | Updates the tag everywhere it appears. To change only its capitals, rename `client` to `Client` |
+| Delete | Asks first, then removes the label. The sequences themselves stay in the library |
 
 !!! info "Info"
     Built-in sequences can be favourited and tagged. Their frame size, rate, and notes cannot be edited, and they cannot be deleted.
 
 !!! info "Info"
-    Renaming a tag updates it everywhere it appears. Deleting a tag removes the label from sequences; the sequences themselves stay in the library.
-
-!!! info "Info"
-    Each tag name can be used once, whatever the capitals — `Client`, `CLIENT` and `client` are the same tag. If you create or rename a tag to a name that already exists, Dream Sequence tells you and lets you choose another name. To change only the capitals of a tag — `client` to `Client` — rename it; the new spelling appears everywhere the tag is used. Dragging a sequence onto a tag always uses the tag's own spelling.
+    The tags that come with **Dream Sequence** can be renamed or deleted too. To bring a deleted one back, press ++cmd+z++ straight away, or create a tag with the same name: it returns on every built-in sequence that had it.
 
 ### Aspect Ratio
 
@@ -69,27 +78,53 @@ For most sequences that is simply width ÷ height. Formats with non-square pixel
 
 ## List
 
-The middle column shows the sequences for the current sidebar selection.
+The middle column shows the sequences for the current sidebar selection. Each row shows:
 
-- Use the search field at the top to narrow the list. Short codes are covered under [Search](#search).
-- Press the ↑↓ control for `Sort By`, `Group By`, and `Order` — see also [Sorting](#sorting).
-- Click a row to select it. ++cmd++-click adds or removes a row. ++shift++-click selects a range.
-- Use ++up++ / ++down++ to move the selection, and ++shift+up++ / ++shift+down++ to extend it. ++cmd+a++ selects every sequence in the current list.
-- Right-click a row for `Edit`, `Duplicate`, `Add to Favourites`, or `Delete` — or `Put Back` / `Delete Permanently…` in Recently Deleted. With several rows selected, the menu acts on all of them, for example `Duplicate 3 Sequences`.
+| Part | Meaning |
+|---|---|
+| Title | Frame size and rate, such as `1920 × 1080 @ 24p` |
+| Subtitle | The aspect ratio, after the format for DV and Anamorphic sequences, such as `DV Anamorphic · 1.78:1` |
+| Person icon | A sequence of your own |
+| Star | A favourite |
 
-!!! info "Info"
-    Recently Deleted remembers its own sort order and can sort by Date Deleted.
+### Select
+
+| Action | Result |
+|---|---|
+| Click | Selects one sequence |
+| ++cmd++-click | Adds or removes a sequence |
+| ++shift++-click | Selects a range |
+| ++up++ / ++down++ | Moves the selection |
+| ++shift+up++ / ++shift+down++ | Extends the selection |
+| ++cmd+a++ | Selects every sequence in the current list |
+
+Click a row first, so that the keys act on the list rather than the search field.
+
+!!! warning "Warning"
+    Your selection stays when you change the sidebar, search, or sort, even if the new list does not show it. Edit and Send act on that selection, so check the detail column, or the number in `Send N to Final Cut Pro`, before you Send.
+
+### Right-click menu
+
+| Where | Commands |
+|---|---|
+| Any live list | `Edit`, `Duplicate`, `Add to Favourites`, `Delete` |
+| Recently Deleted | `Put Back`, `Delete Permanently…` |
+
+With several sequences selected, `Duplicate`, `Delete`, `Put Back`, and `Delete Permanently…` act on all of them, for example `Duplicate 3 Sequences`. `Edit` and `Add to Favourites` act only on the row you right-clicked.
 
 !!! info "Info"
     Delete moves your sequences to Recently Deleted without asking. Press ++cmd+z++ to put them back. Delete Permanently and Empty always ask first, and they clear undo history.
 
 ### Empty States
 
-When the list has nothing to show, **Dream Sequence** explains why — for example no favourites yet, no user sequences, or no search matches.
+When the list has nothing to show, **Dream Sequence** explains why — for example `No Favourites`, `No User Sequences`, or `No Results` when a search finds nothing.
 
 ## Search
 
-Type freely to match name, size, rate, aspect ratio, tags, and notes. Every word you type must match.
+Use the search field at the top of the list. Type freely to match name, size, rate, aspect ratio, tags, and notes. Every word you type must match.
+
+!!! info "Info"
+    Search looks only inside the current sidebar selection. Choose `All Sequences` to search the whole library.
 
 Short codes narrow the search to one field:
 
@@ -151,20 +186,36 @@ Press the `i` (info) button beside the search field to open the search help popo
 Sorting
 ///
 
-Press the ↑↓ control beside the search field to open the sort popover. It uses the same chrome as [Search Help](#search-help) and stays open while you choose.
+Press the ↑↓ control above the list to open the sort popover. It stays open while you choose.
 
-| Control | Options |
-|---|---|
-| `Sort By` | Name, Width, Height, Resolution, Rate, Aspect Ratio, Last Edited, Date Created |
-| `Group By` | None, Width, Aspect Ratio, Rate, Orientation, Type |
-| `Order` | Ascending or Descending |
+| Control | Options | Starts as |
+|---|---|---|
+| `Sort By` | Name, Width, Height, Resolution, Rate, Aspect Ratio, Last Edited, Date Created | Name |
+| `Group By` | None, Width, Aspect Ratio, Rate, Orientation, Type | Width |
+| `Order` | Ascending or Descending | Ascending |
+
+- Resolution sorts by the total number of pixels.
+- Rate sorts by real frames per second, with progressive rates before interlaced.
+- Aspect Ratio uses the ratio shown in the app.
+- Orientation groups sequences as Landscape, Square, and Portrait. Type groups them as Built-in and User.
 
 !!! info "Info"
-    Rate sorts by real frames per second, with progressive rates before interlaced. Aspect Ratio uses the display ratio shown in the app.
-
-!!! info "Info"
-    Recently Deleted keeps its own Sort / Group / Order settings and can also sort by `Date Deleted`.
+    Recently Deleted keeps its own settings and can also sort by `Date Deleted`. It starts with the latest deletion first and no groups.
 
 ## Hide Default Sequences
 
-Choose `View` → `Hide Default Sequences` (++cmd+shift+h++) to hide the built-in library from the list. Your own sequences and Recently Deleted stay available.
+Choose `View` → `Hide Default Sequences` (++cmd+shift+h++) to hide the built-in library from the list. Your own sequences and Recently Deleted stay available. Choose it again to bring the built-in library back.
+
+## Footer
+
+The footer sits under the detail column.
+
+| Control | Shortcut | What it does |
+|---|---|---|
+| `New Sequence` | ++cmd+n++ | Opens the editor on a [new sequence](/user-guide/sequence-detail/#new-sequence) |
+| `Edit` | ++cmd+e++ | [Edits](/user-guide/sequence-detail/#edit) the selected sequence, when it is one of your own |
+| `Send to Final Cut Pro` | ++option+cmd+s++ | [Sends](/user-guide/send-sequence) every selected sequence to Final Cut Pro |
+| `?` | | Opens the help page for Send |
+
+!!! info "Info"
+    When a button is unavailable, hold the pointer over it to see why — for example `Duplicate a built-in sequence to customise it.`

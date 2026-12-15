@@ -9,7 +9,7 @@ icon: octicons/paper-airplane-24
 Send Sequence
 ///
 
-Send creates an empty Final Cut Pro project for each selected sequence and opens them in Final Cut Pro.
+Send creates an empty project for each selected sequence and opens them in Final Cut Pro, ready for your media.
 
 ## Requirements
 
@@ -21,7 +21,7 @@ Send creates an empty Final Cut Pro project for each selected sequence and opens
 Press `Send to Final Cut Pro` in the detail footer, or choose `File` → `Send to Final Cut Pro` (++option+cmd+s++).
 
 !!! info "Info"
-    With several sequences selected, the button reads `Send N to Final Cut Pro` — for example `Send 3 to Final Cut Pro`.
+    With several sequences selected, the button reads `Send N to Final Cut Pro` — for example `Send 3 to Final Cut Pro`. The projects are created in the order the list shows.
 
 ## What You Get
 
@@ -33,6 +33,8 @@ flowchart LR
     Event --> First["Empty project<br/>1920 x 1080 @ 24p"]
     Event --> Second["Empty project<br/>3840 x 2160 @ 25p"]
 ```
+
+Each project has:
 
 - Matching width, height, and frame rate
 - The same picture shape that **Dream Sequence** shows
@@ -63,11 +65,14 @@ Most sequences arrive as a Final Cut Pro `Custom` project with square pixels. Se
 ## How Send Works
 
 1. **Dream Sequence** prepares the projects for your selection.
-2. Final Cut Pro opens them. Final Cut Pro may first ask `Which library do you want to import … into?` — choose a library and press `Choose`.
+2. Final Cut Pro comes to the front, and opens first if it is not running. It may ask `Which library do you want to import … into?` — choose a library and press `Choose`.
 3. If [Allow Notifications](/user-guide/settings/#notifications) is on, a macOS banner appears after a successful Send.
 
 !!! info "Info"
     The [Workflow Extension](/user-guide/workflow-extension) uses the same Send action, without a notification banner.
+
+!!! info "Info"
+    If you have both Final Cut Pro and Final Cut Pro Creator Studio installed, Send uses the one you are working in. See also [FAQ › Two editions of Final Cut Pro](/faq/#i-have-two-editions-of-final-cut-pro-which-one-does-send-use).
 
 ## After Send
 
@@ -76,5 +81,5 @@ For render codec, colour space, or audio settings, select the project in Final C
 !!! info "Info"
     The tip under the detail footer in **Dream Sequence** reminds you of this once a sequence is selected.
 
-!!! warning "Warning"
-    If Final Cut Pro is not installed, Send cannot finish. Install Final Cut Pro, then try again.
+!!! info "Info"
+    If Send is unavailable, or a project is not the shape you expected, see [Troubleshooting](/troubleshooting/#send-to-final-cut-pro-is-disabled-or-greyed-out).

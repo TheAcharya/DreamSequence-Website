@@ -9,7 +9,13 @@ icon: octicons/gear-24
 General Settings
 ///
 
-**Dream Sequence** Settings has three tabs: `General`, `Database`, and `Notifications`. Each tab includes a `?` help button.
+Open `Dream Sequence` → `Settings…` (++cmd+comma++). **Dream Sequence** Settings has three tabs, each with a `?` help button:
+
+| Tab | What it holds |
+|---|---|
+| [General](#general) | The rate a new sequence starts with |
+| [Database](#database) | CSV import and export, and the library folder |
+| [Notifications](#notifications) | The banner after Send |
 
 ## General
 
@@ -32,10 +38,7 @@ Select the rate used when you create a [New Sequence](/user-guide/sequence-detai
 New sequences always start at `1920 × 1080`.
 
 !!! info "Info"
-    This list matches Final Cut Pro’s progressive Custom rates. Interlaced rates appear only on certain built-in formats.
-
-!!! info "Info"
-    Some built-in formats (including interlaced, DV, and Anamorphic) are send-only — they cannot be edited or duplicated.
+    This list matches Final Cut Pro’s progressive Custom rates. Interlaced rates appear only on certain built-in sequences. Changing the Default Rate does not affect sequences you already have.
 
 ## Database
 
@@ -48,7 +51,7 @@ Your sequences live in the Dream Sequence library folder, which is also used by 
 
 ### Import CSV
 
-Import your own sequences from a CSV file.
+Press `Import CSV…` to add sequences from a CSV file.
 
 - Columns: `Width`, `Height`, `Rate`, `Tags`, `Notes`, `Favourite` — the first row must name them, in any order
 - Width, Height, and Rate are required; the other columns may be left out or empty
@@ -67,12 +70,15 @@ Width,Height,Rate,Tags,Notes,Favourite
 | Column | Accepts |
 |---|---|
 | `Width`, `Height` | Whole numbers, at least `11 × 1` |
-| `Rate` | One of the Default Rate values below — written `24p`, `24`, or `24 fps`; `23.976` is read as `23.98p` |
+| `Rate` | One of the [Default Rate](#default-rate) values — written `24p`, `24`, or `24 fps`; `23.976` is read as `23.98p` |
 | `Tags` | Several tags separated by `;` |
 | `Favourite` | `Yes` / `No`, `True` / `False`, `Y` / `N`, `1` / `0`, or empty (No) |
 
 !!! info "Info"
     Header names ignore capital letters and accept `Favorite`, `Tag`, `Note`, `FPS`, and `Frame Rate`. Files saved with semicolons or tabs instead of commas (as some European spreadsheets do) are read too, and quoted cells may contain commas or line breaks.
+
+!!! info "Info"
+    Import always adds new sequences; it never updates the ones you have. If you import a file you exported from the same library, you get a second copy of each sequence.
 
 !!! info "Info"
     Imports are tagged `Imported yyMMdd-HHmm`. Imports in the same minute share that tag.
@@ -85,7 +91,7 @@ Width,Height,Rate,Tags,Notes,Favourite
 
 ### Export CSV
 
-Export every live sequence of yours to a CSV file, in the same columns that Import CSV reads. Built-in sequences and Recently Deleted are left out. Oldest sequences are listed first.
+Press `Export CSV…` to save your own sequences to a CSV file, in the same columns that Import CSV reads. Built-in sequences and Recently Deleted are left out. Oldest sequences are listed first.
 
 !!! info "Info"
     `Export CSV…` is unavailable until you have at least one sequence of your own.
@@ -93,9 +99,20 @@ Export every live sequence of yours to a CSV file, in the same columns that Impo
 !!! info "Info"
     The suggested file name follows `Dream Sequence User Sequences Exported-yyyyMMdd-HHmmss.csv` — for example `Dream Sequence User Sequences Exported-20261208-143207.csv`.
 
+### Move sequences to another Mac
+
+1. On the first Mac, press `Export CSV…` and save the file.
+2. Copy the file to the other Mac.
+3. On the other Mac, press `Import CSV…` and choose it.
+
+Your sequences arrive with their tags, notes, and favourites, plus the `Imported` tag. Favourites and tags you gave to built-in sequences are not part of the CSV.
+
 ### Open Preference Folder
 
 Opens the Dream Sequence library folder in Finder, where your library file and logs are kept.
+
+!!! info "Info"
+    To keep a full backup, including favourites and tags on built-in sequences, quit **Dream Sequence** and copy this folder somewhere safe.
 
 ## Notifications
 
@@ -106,9 +123,7 @@ Notifications Settings
 
 ### Allow Notifications
 
-By <span class="md-badge">Default</span>, notifications are on.
-
-When enabled, a macOS banner appears after a successful [Send to Final Cut Pro](/user-guide/send-sequence) from the main app.
+On <span class="md-badge">Default</span>. When on, a macOS banner appears after a successful [Send to Final Cut Pro](/user-guide/send-sequence) from the main app. The [Workflow Extension](/user-guide/workflow-extension) never shows one.
 
 ### Open macOS Notification Settings
 

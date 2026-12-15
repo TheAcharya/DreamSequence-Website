@@ -31,7 +31,7 @@ You can use keyboard shortcuts to quickly accomplish common tasks in **Dream Seq
 | [Edit](/user-guide/sequence-detail/#edit) | ++cmd+e++ |
 | [Duplicate](/user-guide/sequence-detail/#duplicate) | ++cmd+d++ |
 | [Add to / Remove from Favourites](/user-guide/sequence-detail/#favourite) | ++cmd+f++ |
-| Delete / Delete Permanently… | ++cmd+backspace++ |
+| [Delete / Delete Permanently…](/user-guide/sequence-detail/#recently-deleted) | ++cmd+backspace++ |
 | Undo | ++cmd+z++ |
 | Redo | ++cmd+shift+z++ |
 | Select All (in the list) | ++cmd+a++ |
@@ -46,8 +46,13 @@ You can use keyboard shortcuts to quickly accomplish common tasks in **Dream Seq
 
 | Action | Shortcut |
 |---|---|
+| Add or remove one sequence | ++cmd++-click |
+| Select a range | ++shift++-click |
 | Move selection up / down | ++up++ / ++down++ |
 | Extend selection up / down | ++shift+up++ / ++shift+down++ |
+
+!!! info "Info"
+    Click a row first, so that the arrow keys and ++cmd+a++ act on the list. In the [Workflow Extension](/user-guide/workflow-extension/#browse-and-select), only the two click shortcuts apply.
 
 ## While Editing
 

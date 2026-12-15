@@ -9,13 +9,21 @@ icon: octicons/note-24
 Sequence Detail
 ///
 
-The detail column shows the sequence you have selected. With nothing selected, or with more than one sequence selected, it shows a short empty state. Select several sequences when you want to [Send Sequence](/user-guide/send-sequence), Duplicate, or Delete. Editing needs a single sequence of your own.
+The detail column shows the sequence you have selected. What you can do depends on the kind of sequence:
+
+| Sequence | Edit | Duplicate | Favourite and tag | Delete | Send |
+|---|---|---|---|---|---|
+| Your own | Yes | Yes | Yes | Yes | Yes |
+| Built-in | No | Yes | Yes | No | Yes |
+| Built-in interlaced, DV, or Anamorphic | No | No | Yes | No | Yes |
+
+With several sequences selected, the column shows how many. You can then Duplicate, Delete, or [Send](/user-guide/send-sequence) them together. Edit and Favourite need a single sequence.
 
 ## Viewer
 
 When one sequence is selected, the detail column shows:
 
-- The title, such as `2048 × 1080 @ 24p`
+- The title, such as `2048 × 1080 @ 24p`, with a star when it is a favourite
 - Width, height, rate, and aspect ratio
 - Format, when the sequence is a DV or Anamorphic variant — for example `DV Anamorphic`
 - Notes and tags, when present
@@ -28,9 +36,6 @@ When one sequence is selected, the detail column shows:
 
 !!! info "Info"
     The ShotOnWhat link opens films that use a similar aspect ratio in your browser. It appears when the ratio is close to a known cinema format. Portrait frames do not show a link.
-
-!!! info "Info"
-    Some built-in formats (interlaced, DV, or Anamorphic) are send-only — Edit and Duplicate stay unavailable.
 
 ## New Sequence
 
@@ -45,7 +50,10 @@ Press `New Sequence` in the footer, or ++cmd+n++.
 
 ## Edit
 
-Press `Edit` in the footer, or ++cmd+e++, with one of your sequences selected.
+Press `Edit` in the footer, or ++cmd+e++, with one of your sequences selected. To customise a built-in sequence, [Duplicate](#duplicate) it first, then edit the copy.
+
+!!! info "Info"
+    Sequences are named for you. The title and aspect ratio follow the width, height, and rate as you type. Use [Notes](#notes) and [Tags](#tags) to say what a sequence is for.
 
 Save with `Save`, ++cmd+s++, or ++cmd+enter++. Cancel with `Cancel` or ++esc++.
 
@@ -54,10 +62,7 @@ Save with `Save`, ++cmd+s++, or ++cmd+enter++. Cancel with `Cancel` or ++esc++.
 
 ### Width and Height
 
-Set the frame size for the Custom project.
-
-!!! info "Info"
-    The smallest Custom frame Final Cut Pro allows is `11 × 1`.
+Set the frame size for the project. The smallest frame Final Cut Pro allows is `11 × 1`.
 
 !!! warning "Warning"
     Save is refused when width or height is empty, or below 11 × 1. An `Invalid Frame Size` alert appears and you stay in edit mode.
@@ -71,7 +76,7 @@ Choose the progressive rate for the sequence.
 
 ### Notes
 
-Add optional notes for the sequence. Notes appear in the detail viewer and can be matched in [Search](/user-guide/main-window/#search).
+Add optional notes for the sequence, such as the show or the delivery. Notes appear in the detail viewer and can be found with [Search](/user-guide/main-window/#search), for example `nt:hero`.
 
 ### Tags
 
@@ -90,22 +95,20 @@ While editing one of your sequences:
 4. Press `Save` to keep the changes.
 
 !!! info "Info"
-    Tag names can be up to 28 characters. New tags created here also appear under Tags in the sidebar. If you type the name of a tag that already exists, in any capitals — `client` when `Client` exists — Dream Sequence tells you and offers to use the existing tag instead.
+    Tag names can be up to 28 characters. New tags created here also appear under Tags in the sidebar. If you type the name of a tag that already exists, in any capitals — `client` when `Client` exists — **Dream Sequence** tells you and offers to use the existing tag instead.
 
-You can also drag a sequence onto a tag in the sidebar to apply it. Press `+` beside Tags to create a tag without opening Edit. Right-click a tag to `Rename…` or `Delete…`.
-
-!!! info "Info"
-    Built-in sequences can be tagged from the sidebar. Their frame size, rate, and notes still cannot be edited — use Edit only on sequences of your own.
+You can also tag a sequence without opening Edit: drag it onto a tag in the sidebar. This is how you tag a built-in sequence. See also [Main Window › Tags](/user-guide/main-window/#tags) for creating, renaming, and deleting tags.
 
 ## Duplicate
 
 Press ++cmd+d++, or choose Duplicate from the list or Edit menu.
 
-- Copies every selected sequence that can be duplicated
-- Each copy is one of your sequences and can be edited
+- Copies every selected sequence that can be duplicated, then selects the copies
+- Each copy is one of your sequences, so it can be edited
+- Notes and tags are copied; the star is not
 
 !!! info "Info"
-    Some built-in formats cannot be duplicated and are skipped.
+    Built-in interlaced, DV, and Anamorphic sequences cannot be duplicated and are skipped.
 
 ## Favourite
 
@@ -117,9 +120,13 @@ Built-in and user sequences can both be favourited. Favourites appear under the 
 
 Select `Recently Deleted` in the sidebar to review sequences you have deleted.
 
-- `Put Back` restores a sequence to your library
-- `Delete Permanently…` and `Empty` ask first; those sequences cannot be restored
-- Edit, Duplicate, Favourite, and Send are unavailable here
+| Control | What it does |
+|---|---|
+| `Put Back` | Restores the selected sequences to your library |
+| `Delete Permanently…` | Asks first, then removes the selected sequences for good |
+| `Empty` | Asks first, then removes every sequence in Recently Deleted for good |
+
+The detail column shows when the sequence was deleted. Edit, Duplicate, Favourite, and Send are unavailable until you put it back.
 
 !!! info "Info"
     Items stay until you put them back, delete them, or empty the list. There is no automatic clean-up.

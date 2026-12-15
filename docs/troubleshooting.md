@@ -44,6 +44,20 @@ Select one or more sequences in a live list, finish or cancel any edit, and conf
 !!! info "Info"
     Hold the pointer over the button to see why it is unavailable — for example `Save or cancel editing before sending.` With several sequences selected, the button reads `Send N to Final Cut Pro`.
 
+## Final Cut Pro opens, but no projects arrive
+
+Check these in order:
+
+1. Choose `Final Cut Pro` → `About Final Cut Pro`. Send needs version 12.0 or later, because earlier versions cannot read the FCPXML 1.14 that **Dream Sequence** writes.
+2. Look for the `Which library do you want to import … into?` prompt. Nothing arrives until you choose a library.
+3. Look for a new `Dream Sequence - yyMMdd-HHmmss` event in the library you chose, not the event you were working in.
+
+## Send opens the wrong Final Cut Pro
+
+If you have two editions installed, Send uses the one you are working in, or the one you used last. Click the edition you want, return to **Dream Sequence**, and Send again. From the [Workflow Extension](/user-guide/workflow-extension), Send always goes to the edition you opened it in.
+
+See also [FAQ › Two editions of Final Cut Pro](/faq/#i-have-two-editions-of-final-cut-pro-which-one-does-send-use) for what happens when neither is open.
+
 ## Final Cut Pro asks which library to import into
 
 After Send, Final Cut Pro may show `Which library do you want to import … into?` This is Final Cut Pro’s own prompt for opening FCPXML, not an error.
@@ -88,16 +102,28 @@ If you leave an edit with unsaved changes — Cancel, clicking another row, Edit
 
 Built-in sequences ship with the app. You can favourite them and add tags, but you cannot edit their frame size, rate, or notes, and you cannot delete them.
 
-To customise a frame size, [Duplicate](/user-guide/sequence-detail/#duplicate) a sequence that allows it, then edit the copy — or press `New Sequence`.
+To customise one, [duplicate](/user-guide/sequence-detail/#duplicate) it and edit the copy, or press `New Sequence`.
 
 !!! info "Info"
-    Some built-in formats (interlaced, DV, or Anamorphic) are send-only. Duplicate is unavailable for those rows.
+    Built-in interlaced, DV, and Anamorphic sequences are send-only, so Duplicate is unavailable for them.
 
 ## Duplicate skips some sequences
 
-When several sequences are selected, Duplicate copies only those that allow it. Locked built-in formats are skipped.
+When several sequences are selected, Duplicate copies only those that allow it. Built-in interlaced, DV, and Anamorphic sequences are skipped.
 
-Select a progressive Custom-style sequence, or create a new one with `New Sequence`.
+Select a progressive sequence, or create a new one with `New Sequence`.
+
+## Tag Already Exists when adding or renaming a tag
+
+Each tag name can be used once, whatever the capitals, so `client` and `Client` are the same tag.
+
+- In the sidebar, press `Choose Another Name` and type a different one.
+- While editing a sequence, press `Use Existing Tag` to apply the tag you already have.
+
+!!! info "Info"
+    To change only the capitals, right-click the tag in the sidebar, choose `Rename…`, and type the new spelling.
+
+See also [Main Window › Tags](/user-guide/main-window/#tags).
 
 ## Couldn’t Import CSV / rows were skipped
 
@@ -107,10 +133,10 @@ Select a progressive Custom-style sequence, or create a new one with `New Sequen
 - Individual rows that fail validation are skipped and listed in the result
 - The first few skipped rows appear in the alert; the full list is written to the log
 
-Check that Width, Height, and Rate are present, that sizes are at least `11 × 1`, and that Rate is one of the rates listed under [Default Rate](/user-guide/settings/#general).
+Check that Width, Height, and Rate are present, that sizes are at least `11 × 1`, and that Rate is one of the rates listed under [Default Rate](/user-guide/settings/#default-rate).
 
 !!! info "Info"
-    Valid rows become new sequences tagged `Imported yyMMdd-HHmm`. Press ++cmd+z++ once to undo the whole import.
+    Valid rows become new sequences tagged `Imported yyMMdd-HHmm`. Import always adds, so a file you exported from the same library gives you a second copy of each sequence. Press ++cmd+z++ once to undo the whole import.
 
 See also [Settings › Import CSV](/user-guide/settings/#import-csv).
 
@@ -179,7 +205,7 @@ Every word in the search field must match. Short codes only search one field.
 - Review the short-code examples under [Search](/user-guide/main-window/#search)
 
 !!! info "Info"
-    Prefix a word or code with `-` to exclude matches. An exclude-only query can leave the list empty.
+    A word or code that starts with `-` hides what it matches. `ar:` matches the ratio as shown, so type `ar:1.78`, not `ar:16:9`.
 
 ## Favourites is empty
 
@@ -192,7 +218,9 @@ Favourites only lists sequences you have starred. Select a sequence and press ++
 
 If `View` → `Hide Default Sequences` (++cmd+shift+h++) is on, built-in sequences are hidden from live lists.
 
-Turn `Hide Default Sequences` off, or switch the sidebar to `All Sequences`.
+1. Choose `View` → `Hide Default Sequences` again to turn it off.
+2. Select `All Sequences` in the sidebar. `User` never shows built-in sequences, and `Favourites` shows only those you have starred.
+3. Clear the search field.
 
 ## Recently Deleted does not show a sequence I deleted
 
