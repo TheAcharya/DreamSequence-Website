@@ -26,7 +26,7 @@ Send Sequence
 !!! info "Info"
     You can browse and organise sequences without Final Cut Pro. Only Send needs it.
 
-## Demo
+## Dream Sequence to Final Cut Pro
 
 <video
   class="docs-videojs"
@@ -41,9 +41,7 @@ Send Sequence
 
 <br>
 
-## Step by Step
-
-### Send a 4K Scope sequence
+For example, to send a 4K Scope sequence:
 
 1. Select `All Sequences` in the sidebar.
 2. In the search field, type `tg:DCI ar:2.39` to list the DCI Scope sequences.

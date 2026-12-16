@@ -26,7 +26,7 @@ Dream Sequence's Workflow Extension
 !!! info "Info"
     Create, Edit, Delete, and CSV import / export stay in the main app. The extension is a read-only browser plus Send.
 
-## Step by Step
+## Workflow Extension to Final Cut Pro
 
 ### Open the Extension
 
