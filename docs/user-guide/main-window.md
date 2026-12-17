@@ -108,9 +108,9 @@ Click a row first, so that the keys act on the list rather than the search field
 | Where | Commands |
 |---|---|
 | Any live list | `Edit`, `Duplicate`, `Add to Favourites`, `Delete` |
-| Recently Deleted | `Put Back`, `Delete Permanently…` |
+| Recently Deleted | `Put Back`, `Delete Permanently` |
 
-With several sequences selected, `Duplicate`, `Delete`, `Put Back`, and `Delete Permanently…` act on all of them, for example `Duplicate 3 Sequences`. `Edit` and `Add to Favourites` act only on the row you right-clicked.
+With several sequences selected, `Duplicate`, `Delete`, `Put Back`, and `Delete Permanently` act on all of them, for example `Duplicate 3 Sequences` or `Delete 3 Sequences Permanently`. `Edit` and `Add to Favourites` act only on the row you right-clicked.
 
 !!! info "Info"
     Delete moves your sequences to Recently Deleted without asking. Press ++cmd+z++ to put them back. Delete Permanently and Empty always ask first, and they clear undo history.

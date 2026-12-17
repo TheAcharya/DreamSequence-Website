@@ -226,7 +226,7 @@ If `View` → `Hide Default Sequences` (++cmd+shift+h++) is on, built-in sequenc
 
 Delete moves only your sequences to Recently Deleted. Built-in sequences cannot be deleted.
 
-If you emptied Recently Deleted or used `Delete Permanently…`, those sequences cannot be restored.
+If you emptied Recently Deleted or used `Delete Permanently`, those sequences cannot be restored.
 
 !!! info "Info"
     In a live list, Delete (++cmd+backspace++) asks for no confirmation. Press ++cmd+z++ immediately to put the sequences back.
@@ -240,7 +240,7 @@ See also [Sequence Detail › Recently Deleted](/user-guide/sequence-detail/#rec
 - After Delete, Undo puts the sequences back
 - After Import CSV, Undo removes that import
 - Abandoning an unsaved [New Sequence](/user-guide/sequence-detail/#new-sequence) draft leaves nothing to undo
-- `Delete Permanently…` and `Empty` clear undo history
+- `Delete Permanently` and `Empty` clear undo history
 
 Discarding unsaved edits with Cancel / `Discard Changes?` does not use ++cmd+z++. That only throws away the in-progress edit.
 

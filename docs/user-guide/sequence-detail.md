@@ -123,7 +123,7 @@ Select `Recently Deleted` in the sidebar to review sequences you have deleted.
 | Control | What it does |
 |---|---|
 | `Put Back` | Restores the selected sequences to your library |
-| `Delete Permanently…` | Asks first, then removes the selected sequences for good |
+| `Delete Permanently` | Asks first, then removes the selected sequences for good |
 | `Empty` | Asks first, then removes every sequence in Recently Deleted for good |
 
 The detail column shows when the sequence was deleted. Edit, Duplicate, Favourite, and Send are unavailable until you put it back.
@@ -132,7 +132,7 @@ The detail column shows when the sequence was deleted. Edit, Duplicate, Favourit
     Items stay until you put them back, delete them, or empty the list. There is no automatic clean-up.
 
 !!! info "Info"
-    Delete (++cmd+backspace++) moves your sequences here without asking. Press ++cmd+z++ to undo. `Delete Permanently…` and `Empty` also clear the undo history for library changes.
+    Delete (++cmd+backspace++) moves your sequences here without asking. Press ++cmd+z++ to undo. `Delete Permanently` and `Empty` also clear the undo history for library changes.
 
 !!! info "Info"
     An unsaved New Sequence draft never lands here. Only sequences that were saved to your library can be deleted.

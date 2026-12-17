@@ -31,7 +31,7 @@ You can use keyboard shortcuts to quickly accomplish common tasks in **Dream Seq
 | [Edit](/user-guide/sequence-detail/#edit) | ++cmd+e++ |
 | [Duplicate](/user-guide/sequence-detail/#duplicate) | ++cmd+d++ |
 | [Add to / Remove from Favourites](/user-guide/sequence-detail/#favourite) | ++cmd+f++ |
-| [Delete / Delete Permanently…](/user-guide/sequence-detail/#recently-deleted) | ++cmd+backspace++ |
+| [Delete / Delete Permanently](/user-guide/sequence-detail/#recently-deleted) | ++cmd+backspace++ |
 | Undo | ++cmd+z++ |
 | Redo | ++cmd+shift+z++ |
 | Select All (in the list) | ++cmd+a++ |
@@ -62,7 +62,7 @@ You can use keyboard shortcuts to quickly accomplish common tasks in **Dream Seq
 | Cancel | ++esc++ |
 
 !!! info "Info"
-    Undo covers library changes such as New Sequence (after Save), Edit, Duplicate, Favourite, Delete, Put Back, tag changes, and Import CSV. `Delete Permanently…` and `Empty` clear undo history. Abandoning an unsaved New Sequence draft does not create an undo step.
+    Undo covers library changes such as New Sequence (after Save), Edit, Duplicate, Favourite, Delete, Put Back, tag changes, and Import CSV. `Delete Permanently` and `Empty` clear undo history. Abandoning an unsaved New Sequence draft does not create an undo step.
 
 !!! info "Info"
     ++cmd+backspace++ is disabled while the search field is focused, so the keystroke keeps its text meaning.
