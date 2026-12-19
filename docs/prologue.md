@@ -6,7 +6,7 @@ icon: octicons/goal-24
 
 ## We create the world of the dream.
 
-![](assets/inception_01.gif)
+![In Inception, Ariadne designs the dream's architecture before anyone enters it. Similarly, Dream Sequence builds the empty project first, with frame size, rate, and picture shape already in place for the edit.](assets/inception_01.gif)
 /// caption
 In Inception, Ariadne designs the dream's architecture before anyone enters it. Similarly, Dream Sequence builds the empty project first, with frame size, rate, and picture shape already in place for the edit.
 ///

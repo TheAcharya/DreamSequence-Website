@@ -7,7 +7,7 @@ icon: octicons/rocket-24
 
 ## You mustn't be afraid to dream a little bigger, darling.
 
-![](assets/inception_02.gif)
+![The spinning top keeps turning, leaving the next cut to the storyteller.](assets/inception_02.gif)
 /// caption
 The spinning top keeps turning, leaving the next cut to the storyteller.
 ///

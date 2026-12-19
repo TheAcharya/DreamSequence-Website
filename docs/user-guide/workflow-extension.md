@@ -4,7 +4,7 @@ icon: octicons/project-symlink-24
 ---
 # Workflow Extension
 
-![](/assets/ds-workflow-extension.png)
+![Dream Sequence's Workflow Extension](/assets/ds-workflow-extension.png)
 /// caption
 Dream Sequence's Workflow Extension
 ///
@@ -52,7 +52,7 @@ Shows every sequence in the shared library — built-in sequences and your own.
 
 ### Favourites
 
-![](/assets/ds-workflow-extension-02.png)
+![Workflow Extension - Favourites](/assets/ds-workflow-extension-02.png)
 /// caption
 Workflow Extension - Favourites
 ///
@@ -64,7 +64,7 @@ Shows sequences you have starred in the main app.
 
 ### User
 
-![](/assets/ds-workflow-extension-03.png)
+![Workflow Extension - User](/assets/ds-workflow-extension-03.png)
 /// caption
 Workflow Extension - User
 ///

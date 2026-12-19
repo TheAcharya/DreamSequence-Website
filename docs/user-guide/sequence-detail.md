@@ -4,7 +4,7 @@ icon: octicons/note-24
 ---
 # Sequence Detail
 
-![](/assets/ds-main-detail.png)
+![Sequence Detail](/assets/ds-main-detail.png)
 /// caption
 Sequence Detail
 ///
@@ -80,7 +80,7 @@ Add optional notes for the sequence, such as the show or the delivery. Notes app
 
 ### Tags
 
-![](/assets/ds-main-detail-02.png)
+![Tags](/assets/ds-main-detail-02.png)
 /// caption
 Tags
 ///

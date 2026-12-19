@@ -14,7 +14,7 @@ social:
 
 ## Before You Send
 
-![](/assets/ds-main.png)
+![Send Sequence](/assets/ds-main.png)
 /// caption
 Send Sequence
 ///

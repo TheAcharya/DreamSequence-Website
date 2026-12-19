@@ -14,7 +14,7 @@ social:
 
 ## Before You Begin
 
-![](/assets/ds-workflow-extension.png)
+![Dream Sequence's Workflow Extension](/assets/ds-workflow-extension.png)
 /// caption
 Dream Sequence's Workflow Extension
 ///

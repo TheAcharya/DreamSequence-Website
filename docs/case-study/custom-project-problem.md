@@ -4,7 +4,7 @@ icon: octicons/file-24
 ---
 # Custom Project Problem
 
-![](/assets/fcp_project_settings.png)
+![Final Cut Pro's Project Settings](/assets/fcp_project_settings.png)
 /// caption
 Final Cut Pro's Project Settings
 ///

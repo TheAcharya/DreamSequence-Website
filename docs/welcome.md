@@ -40,47 +40,47 @@ The comprehensive sequence library application crafted for [Final Cut Pro](https
 
 ## Screenshot
 
-![](/assets/ds-main.png)
+![Main Window](/assets/ds-main.png)
 /// caption
 Main Window
 ///
 
-![](/assets/ds-main-03.png)
+![Main Window's Aspect Ratio Groups](/assets/ds-main-03.png)
 /// caption
 Main Window's Aspect Ratio Groups
 ///
 
-![](/assets/ds-main-04.png)
+![Search Help](/assets/ds-main-04.png)
 /// caption
 Search Help
 ///
 
-![](/assets/ds-main-05.png)
+![Sorting](/assets/ds-main-05.png)
 /// caption
 Sorting
 ///
 
-![](/assets/ds-main-detail.png)
+![Sequence Detail](/assets/ds-main-detail.png)
 /// caption
 Sequence Detail
 ///
 
-![](/assets/ds-main-detail-02.png)
+![Tags](/assets/ds-main-detail-02.png)
 /// caption
 Tags
 ///
 
-![](/assets/ds-workflow-extension.png)
+![Dream Sequence's Workflow Extension](/assets/ds-workflow-extension.png)
 /// caption
 Dream Sequence's Workflow Extension
 ///
 
-![](/assets/ds-workflow-extension-02.png)
+![Workflow Extension - Favourites](/assets/ds-workflow-extension-02.png)
 /// caption
 Workflow Extension - Favourites
 ///
 
-![](/assets/ds-workflow-extension-03.png)
+![Workflow Extension - User](/assets/ds-workflow-extension-03.png)
 /// caption
 Workflow Extension - User
 ///

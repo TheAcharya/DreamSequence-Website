@@ -4,7 +4,7 @@ icon: octicons/gear-24
 ---
 # Settings
 
-![](/assets/ds-general-settings.png)
+![General Settings](/assets/ds-general-settings.png)
 /// caption
 General Settings
 ///
@@ -42,7 +42,7 @@ New sequences always start at `1920 × 1080`.
 
 ## Database
 
-![](/assets/ds-database-settings.png)
+![Database Settings](/assets/ds-database-settings.png)
 /// caption
 Database Settings
 ///
@@ -116,7 +116,7 @@ Opens the Dream Sequence library folder in Finder, where your library file and l
 
 ## Notifications
 
-![](/assets/ds-notifications-settings.png)
+![Notifications Settings](/assets/ds-notifications-settings.png)
 /// caption
 Notifications Settings
 ///
@@ -129,7 +129,7 @@ When enabled, a macOS banner appears after a successful [Send to Final Cut Pro](
 
 ### Open macOS Notification Settings
 
-![](/assets/ds-general-settings-notifications_macOS.png)
+![macOS Notification Settings](/assets/ds-general-settings-notifications_macOS.png)
 /// caption
 macOS Notification Settings
 ///
