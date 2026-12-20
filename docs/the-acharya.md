@@ -3,8 +3,8 @@ title: "The Acharya"
 icon: octicons/star-24
 ---
 
-![](/static/the-acharya-black.png#only-light)
-![](/static/the-acharya-white.png#only-dark)
+![](/static/the-acharya-black.png#only-light){ .off-glb }
+![](/static/the-acharya-white.png#only-dark){ .off-glb }
 /// caption
 ///
 
@@ -12,7 +12,7 @@ The Acharya is an independent production company based in Singapore, founded by 
 
 While software development is not our core business, we are passionate about building solutions that enhance production workflows and address the challenges filmmakers face. We are also strong advocates of open source, and many of our tools and libraries are freely available for anyone to use, adapt and build upon.
 
-![](/static/vr-logo-black.png#only-light){ width="60" }
-![](/static/vr-logo-white.png#only-dark){ width="60" }
+![](/static/vr-logo-black.png#only-light){ .off-glb width="60" }
+![](/static/vr-logo-white.png#only-dark){ .off-glb width="60" }
 /// caption
 ///
