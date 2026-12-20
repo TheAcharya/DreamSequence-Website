@@ -8,7 +8,7 @@ icon: octicons/star-24
 /// caption
 ///
 
-The Acharya is an independent production company based in Singapore, founded by [Vigneswaran Rajkumar](https://vigneswaranrajkumar.com/). It develops and produces feature films for a distinctive global audience. With a clear focus on Asian cinema, it builds production opportunities and brings together artistic disciplines across Asia and the wider international landscape.
+The Acharya is an independent production company based in Singapore, founded by [Vigneswaran&nbsp;Rajkumar](https://vigneswaranrajkumar.com/). It develops and produces feature films for a distinctive global audience. With a clear focus on Asian cinema, it builds production opportunities and brings together artistic disciplines across Asia and the wider international landscape.
 
 While software development is not our core business, we are passionate about building solutions that enhance production workflows and address the challenges filmmakers face. We are also strong advocates of open source, and many of our tools and libraries are freely available for anyone to use, adapt and build upon.
 
