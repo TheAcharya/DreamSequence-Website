@@ -12,7 +12,7 @@ The Acharya is an independent production company based in Singapore, founded by 
 
 While software development is not our core business, we are passionate about building solutions that enhance production workflows and address the challenges filmmakers face. We are also strong advocates of open source, and many of our tools and libraries are freely available for anyone to use, adapt and build upon.
 
-![](/static/vr-logo-black.png#only-light){ width="50" }
-![](/static/vr-logo-white.png#only-dark){ width="50" }
+![](/static/vr-logo-black.png#only-light){ width="60" }
+![](/static/vr-logo-white.png#only-dark){ width="60" }
 /// caption
 ///
