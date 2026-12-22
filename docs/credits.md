@@ -13,7 +13,7 @@ Created by [Vigneswaran Rajkumar](https://github.com/IAmVigneswaran) ([1.0.0 ...
 Icon Design by [Bor Jen Goh](https://www.artstation.com/borjengoh)
 
 ### Aspect Ratio Links
-Aspect ratio links in Dream Sequence open the [distributed aspect ratio pages](https://shotonwhat.com/browse-index/distributed-aspect-ratio) on [ShotOnWhat](https://shotonwhat.com/). Thank you to the ShotOnWhat team for this resource.
+Each aspect ratio link in Dream Sequence opens its [distributed aspect ratio page](https://shotonwhat.com/browse-index/distributed-aspect-ratio) on [ShotOnWhat](https://shotonwhat.com/), with thanks to their team for this resource.
 
 ### Additional Credits
 Dream Sequence also utilises other [open-source projects and libraries](/additional-credits/).
